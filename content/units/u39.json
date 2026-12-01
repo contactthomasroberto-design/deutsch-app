@@ -1,0 +1,450 @@
+{
+ "id": "u39",
+ "level": "B2",
+ "title": "La réglementation suisse",
+ "desc": "LEFin, LSFin, blanchiment",
+ "lessons": [
+  {
+   "id": "u39l1",
+   "title": "Le cadre légal",
+   "tip": {
+    "title": "LEFin et LSFin",
+    "body": "<p>Depuis le 1er janvier 2020, deux lois encadrent la gestion de fortune en Suisse :</p><ul><li><span class=\"de\">FINIG</span> (<span class=\"de\">Finanzinstitutsgesetz</span>) = LEFin : les gérants indépendants ont besoin d'une <b>autorisation</b> de la FINMA et sont suivis par un organisme de surveillance.</li><li><span class=\"de\">FIDLEG</span> (<span class=\"de\">Finanzdienstleistungsgesetz</span>) = LSFin : règles de conduite envers les clients.</li></ul><p><span class=\"de\">in Kraft treten</span> = entrer en vigueur.</p>"
+   },
+   "words": [
+    {
+     "de": "Gesetz",
+     "art": "das",
+     "fr": "la loi",
+     "pl": "die Gesetze",
+     "ex": "Das Gesetz gilt für alle.",
+     "exfr": "La loi s'applique à tous."
+    },
+    {
+     "de": "Verordnung",
+     "art": "die",
+     "fr": "l'ordonnance",
+     "ex": "Die neue Verordnung ist kompliziert.",
+     "exfr": "La nouvelle ordonnance est compliquée."
+    },
+    {
+     "de": "Bewilligung",
+     "art": "die",
+     "fr": "l'autorisation (CH)",
+     "ex": "Wir haben die Bewilligung erhalten.",
+     "exfr": "Nous avons obtenu l'autorisation."
+    },
+    {
+     "de": "Aufsichtsorganisation",
+     "art": "die",
+     "fr": "l'organisme de surveillance",
+     "ex": "Die Aufsichtsorganisation prüft jedes Jahr.",
+     "exfr": "L'organisme de surveillance contrôle chaque année."
+    },
+    {
+     "de": "FINIG",
+     "art": "das",
+     "fr": "la LEFin (loi sur les établissements financiers)",
+     "ex": "Das FINIG regelt die Bewilligungspflicht.",
+     "exfr": "La LEFin règle l'obligation d'autorisation."
+    },
+    {
+     "de": "FIDLEG",
+     "art": "das",
+     "fr": "la LSFin (loi sur les services financiers)",
+     "ex": "Das FIDLEG schützt die Kunden.",
+     "exfr": "La LSFin protège les clients."
+    },
+    {
+     "de": "in Kraft treten",
+     "fr": "entrer en vigueur",
+     "ex": "Die Regel tritt im Januar in Kraft.",
+     "exfr": "La règle entre en vigueur en janvier."
+    },
+    {
+     "de": "unterstellt",
+     "fr": "soumis à / assujetti",
+     "ex": "Die Firma ist der FINMA unterstellt.",
+     "exfr": "L'entreprise est soumise à la FINMA."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Seit 2020 brauchen Vermögensverwalter eine Bewilligung der FINMA.",
+     "fr": "Depuis 2020, les gérants de fortune ont besoin d'une autorisation de la FINMA."
+    },
+    {
+     "de": "Das FIDLEG ist am 1. Januar 2020 in Kraft getreten.",
+     "fr": "La LSFin est entrée en vigueur le 1er janvier 2020."
+    },
+    {
+     "de": "Vermögensverwalter sind einer Aufsichtsorganisation unterstellt.",
+     "fr": "Les gérants de fortune sont soumis à un organisme de surveillance."
+    },
+    {
+     "de": "Die Verordnung regelt die Details.",
+     "fr": "L'ordonnance règle les détails."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Das Gesetz ist 2020 in Kraft ___.",
+     "answer": "getreten",
+     "options": [
+      "getreten",
+      "getritten",
+      "tretet"
+     ],
+     "fr": "La loi est entrée en vigueur en 2020."
+    },
+    {
+     "de": "Vermögensverwalter sind der Aufsicht ___.",
+     "answer": "unterstellt",
+     "options": [
+      "unterstellt",
+      "untergestellt",
+      "unterstellen"
+     ],
+     "fr": "Les gérants sont soumis à la surveillance."
+    },
+    {
+     "de": "Sie brauchen eine ___ der FINMA.",
+     "answer": "Bewilligung",
+     "options": [
+      "Bewilligung",
+      "Verordnung",
+      "Vorschrift"
+     ],
+     "fr": "Il leur faut une autorisation de la FINMA."
+    },
+    {
+     "de": "Die Verordnung ___ die Details.",
+     "answer": "regelt",
+     "options": [
+      "regelt",
+      "regeln",
+      "geregelt"
+     ],
+     "fr": "L'ordonnance règle les détails."
+    }
+   ]
+  },
+  {
+   "id": "u39l2",
+   "title": "Protéger le client",
+   "tip": {
+    "title": "Les règles de conduite (LSFin)",
+    "body": "<p>Avant de conseiller, le gérant vérifie l'<span class=\"de\">Angemessenheit</span> (caractère approprié) et l'<span class=\"de\">Eignung</span> (adéquation) selon le profil du client.</p><p>Les clients privés reçoivent une <span class=\"de\">Basisinformationsblatt</span> (FIB) pour les produits. Les <span class=\"de\">Interessenkonflikte</span> doivent être divulgués (<span class=\"de\">offenlegen</span>).</p>"
+   },
+   "words": [
+    {
+     "de": "Privatkunde",
+     "art": "der",
+     "fr": "le client privé",
+     "pl": "die Privatkunden",
+     "ex": "Privatkunden sind am besten geschützt.",
+     "exfr": "Les clients privés sont les mieux protégés."
+    },
+    {
+     "de": "Kundensegmentierung",
+     "art": "die",
+     "fr": "la segmentation de la clientèle",
+     "ex": "Die Kundensegmentierung ist Pflicht.",
+     "exfr": "La segmentation de la clientèle est obligatoire."
+    },
+    {
+     "de": "Eignung",
+     "art": "die",
+     "fr": "l'adéquation",
+     "ex": "Die Eignung muss geprüft werden.",
+     "exfr": "L'adéquation doit être vérifiée."
+    },
+    {
+     "de": "Angemessenheit",
+     "art": "die",
+     "fr": "le caractère approprié",
+     "ex": "Wir prüfen die Angemessenheit des Produkts.",
+     "exfr": "Nous vérifions le caractère approprié du produit."
+    },
+    {
+     "de": "Basisinformationsblatt",
+     "art": "das",
+     "fr": "la feuille d'information de base",
+     "ex": "Hier ist das Basisinformationsblatt zum Fonds.",
+     "exfr": "Voici la feuille d'information de base du fonds."
+    },
+    {
+     "de": "Interessenkonflikt",
+     "art": "der",
+     "fr": "le conflit d'intérêts",
+     "pl": "die Interessenkonflikte",
+     "ex": "Es gibt keinen Interessenkonflikt.",
+     "exfr": "Il n'y a pas de conflit d'intérêts."
+    },
+    {
+     "de": "offenlegen",
+     "fr": "divulguer / déclarer",
+     "ex": "Wir legen alle Gebühren offen.",
+     "exfr": "Nous divulguons tous les frais."
+    },
+    {
+     "de": "Ombudsstelle",
+     "art": "die",
+     "fr": "l'organe de médiation",
+     "ex": "Die Ombudsstelle hilft bei Streitigkeiten.",
+     "exfr": "L'organe de médiation aide en cas de litige."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Vor jeder Empfehlung muss die Eignung geprüft werden.",
+     "fr": "Avant toute recommandation, l'adéquation doit être vérifiée."
+    },
+    {
+     "de": "Privatkunden erhalten ein Basisinformationsblatt.",
+     "fr": "Les clients privés reçoivent une feuille d'information de base."
+    },
+    {
+     "de": "Interessenkonflikte müssen offengelegt werden.",
+     "fr": "Les conflits d'intérêts doivent être divulgués."
+    },
+    {
+     "de": "Bei Streitigkeiten kann sich der Kunde an die Ombudsstelle wenden.",
+     "fr": "En cas de litige, le client peut s'adresser à l'organe de médiation."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Die Eignung muss geprüft ___.",
+     "answer": "werden",
+     "options": [
+      "werden",
+      "worden",
+      "wird"
+     ],
+     "fr": "L'adéquation doit être vérifiée."
+    },
+    {
+     "de": "Interessenkonflikte müssen ___ werden.",
+     "answer": "offengelegt",
+     "options": [
+      "offengelegt",
+      "geoffenlegt",
+      "offenlegen"
+     ],
+     "fr": "Les conflits d'intérêts doivent être divulgués."
+    },
+    {
+     "de": "Der Kunde wendet sich ___ die Ombudsstelle.",
+     "answer": "an",
+     "options": [
+      "an",
+      "zu",
+      "auf"
+     ],
+     "fr": "Le client s'adresse à l'organe de médiation.",
+     "why": "sich wenden an + accusatif."
+    },
+    {
+     "de": "___ Privatkunde",
+     "answer": "der",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "fr": "le client privé"
+    }
+   ]
+  },
+  {
+   "id": "u39l3",
+   "title": "Blanchiment et KYC",
+   "tip": {
+    "title": "La lutte contre le blanchiment",
+    "body": "<p>En cas de <span class=\"de\">begründeter Verdacht</span> (soupçon fondé), le gérant doit informer le bureau de communication en matière de blanchiment (<span class=\"de\">MROS</span>, <span class=\"de\">die Meldestelle</span>).</p><p>Les <span class=\"de\">politisch exponierten Personen (PEP)</span> exigent des <span class=\"de\">Abklärungen</span> renforcées.</p>"
+   },
+   "words": [
+    {
+     "de": "Meldestelle",
+     "art": "die",
+     "fr": "le bureau de communication",
+     "ex": "Die Meldestelle wurde informiert.",
+     "exfr": "Le bureau de communication a été informé."
+    },
+    {
+     "de": "Verdacht",
+     "art": "der",
+     "fr": "le soupçon",
+     "ex": "Es besteht ein Verdacht auf Geldwäscherei.",
+     "exfr": "Il y a un soupçon de blanchiment."
+    },
+    {
+     "de": "Abklärung",
+     "art": "die",
+     "fr": "la clarification / l'investigation",
+     "pl": "die Abklärungen",
+     "ex": "Die Abklärung dauert noch an.",
+     "exfr": "L'investigation est toujours en cours."
+    },
+    {
+     "de": "Plausibilität",
+     "art": "die",
+     "fr": "la plausibilité",
+     "ex": "Wir prüfen die Plausibilität der Transaktion.",
+     "exfr": "Nous vérifions la plausibilité de la transaction."
+    },
+    {
+     "de": "Hintergrund",
+     "art": "der",
+     "fr": "le contexte / l'arrière-plan",
+     "ex": "Was ist der wirtschaftliche Hintergrund?",
+     "exfr": "Quel est le contexte économique ?"
+    },
+    {
+     "de": "politisch exponierte Person",
+     "art": "die",
+     "fr": "la personne politiquement exposée (PEP)",
+     "ex": "Der Kunde ist eine politisch exponierte Person.",
+     "exfr": "Le client est une personne politiquement exposée."
+    },
+    {
+     "de": "Sanktion",
+     "art": "die",
+     "fr": "la sanction",
+     "pl": "die Sanktionen",
+     "ex": "Die Firma steht auf einer Sanktionsliste.",
+     "exfr": "L'entreprise figure sur une liste de sanctions."
+    },
+    {
+     "de": "sperren",
+     "fr": "bloquer",
+     "ex": "Die Bank hat das Konto gesperrt.",
+     "exfr": "La banque a bloqué le compte."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Bei einem begründeten Verdacht muss die Meldestelle informiert werden.",
+     "fr": "En cas de soupçon fondé, le bureau de communication doit être informé."
+    },
+    {
+     "de": "Wir führen zusätzliche Abklärungen durch.",
+     "fr": "Nous procédons à des clarifications complémentaires."
+    },
+    {
+     "de": "Der wirtschaftliche Hintergrund der Transaktion ist nicht plausibel.",
+     "fr": "Le contexte économique de la transaction n'est pas plausible."
+    },
+    {
+     "de": "Das Konto wurde vorsorglich gesperrt.",
+     "fr": "Le compte a été bloqué à titre préventif."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Wir führen Abklärungen ___.",
+     "answer": "durch",
+     "options": [
+      "durch",
+      "an",
+      "aus"
+     ],
+     "fr": "Nous procédons à des clarifications.",
+     "why": "durchführen."
+    },
+    {
+     "de": "Das Konto wurde ___.",
+     "answer": "gesperrt",
+     "options": [
+      "gesperrt",
+      "gespert",
+      "sperrt"
+     ],
+     "fr": "Le compte a été bloqué."
+    },
+    {
+     "de": "Bei ___ begründeten Verdacht …",
+     "answer": "einem",
+     "options": [
+      "einem",
+      "einen",
+      "ein"
+     ],
+     "fr": "En cas de soupçon fondé…",
+     "why": "bei + datif."
+    },
+    {
+     "de": "Der Kunde ist eine politisch ___ Person.",
+     "answer": "exponierte",
+     "options": [
+      "exponierte",
+      "exponierter",
+      "exponiert"
+     ],
+     "fr": "Le client est une personne politiquement exposée."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Un nouveau client sensible",
+  "context": "Réunion compliance avant d'accepter un client.",
+  "lines": [
+   {
+    "who": "Frau Graf",
+    "de": "Der neue Kunde ist ein ehemaliger Minister. Er ist also eine politisch exponierte Person.",
+    "fr": "Le nouveau client est un ancien ministre. C'est donc une personne politiquement exposée."
+   },
+   {
+    "who": "Thomas",
+    "de": "Was bedeutet das für uns konkret?",
+    "fr": "Qu'est-ce que cela implique concrètement pour nous ?"
+   },
+   {
+    "who": "Frau Graf",
+    "de": "Wir müssen die Herkunft des Vermögens besonders genau abklären.",
+    "fr": "Nous devons clarifier l'origine du patrimoine de façon particulièrement approfondie."
+   },
+   {
+    "who": "Thomas",
+    "de": "Und wer entscheidet am Ende?",
+    "fr": "Et qui décide au final ?"
+   },
+   {
+    "who": "Frau Graf",
+    "de": "Die Geschäftsleitung muss die Geschäftsbeziehung genehmigen. Bis dahin nehmen wir kein Geld an.",
+    "fr": "La direction doit approuver la relation d'affaires. D'ici là, nous n'acceptons aucun fonds."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Pourquoi le client est-il sensible ?",
+    "options": [
+     "C'est un ancien ministre (PEP)",
+     "Il est sous sanctions",
+     "Il vit à l'étranger"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Que faut-il vérifier en particulier ?",
+    "options": [
+     "L'origine du patrimoine",
+     "Son adresse",
+     "Sa date de naissance"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Qui doit approuver la relation ?",
+    "options": [
+     "La direction",
+     "La FINMA",
+     "Thomas"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

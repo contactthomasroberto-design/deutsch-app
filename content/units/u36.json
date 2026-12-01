@@ -1,0 +1,422 @@
+{
+ "id": "u36",
+ "level": "B1",
+ "title": "Comprendre le suisse allemand",
+ "desc": "Dialecte et helvétismes",
+ "lessons": [
+  {
+   "id": "u36l1",
+   "title": "Grüezi !",
+   "tip": {
+    "title": "Le suisse allemand",
+    "body": "<p>En Suisse alémanique, tout le monde parle <b>dialecte</b> à l'oral (<span class=\"de\">Schweizerdeutsch</span>), et écrit en allemand standard. Au travail, si tu réponds en allemand standard, on passera volontiers à l'allemand standard avec toi.</p><p>Objectif réaliste : <b>comprendre</b> le dialecte, <b>parler</b> l'allemand standard.</p><p>Les mots de cette leçon sont en dialecte ; la voix les lit à l'allemande, la vraie prononciation est un peu différente.</p>"
+   },
+   "words": [
+    {
+     "de": "Grüezi",
+     "fr": "Bonjour (poli) = Guten Tag",
+     "ex": "Grüezi mitenand!",
+     "exfr": "Bonjour à tous !"
+    },
+    {
+     "de": "Grüessech",
+     "fr": "Bonjour (poli, Berne)",
+     "ex": "Grüessech, Frau Meier.",
+     "exfr": "Bonjour, Madame Meier."
+    },
+    {
+     "de": "Merci vilmal",
+     "fr": "Merci beaucoup = Vielen Dank",
+     "ex": "Merci vilmal für d Hilf.",
+     "exfr": "Merci beaucoup pour l'aide."
+    },
+    {
+     "de": "Uf Widerluege",
+     "fr": "Au revoir = Auf Wiedersehen",
+     "ex": "Uf Widerluege, Herr Keller!",
+     "exfr": "Au revoir, Monsieur Keller !"
+    },
+    {
+     "de": "Ciao zäme",
+     "fr": "Salut tout le monde",
+     "ex": "Ciao zäme, bis morn!",
+     "exfr": "Salut tout le monde, à demain !"
+    },
+    {
+     "de": "Hoi",
+     "fr": "Salut = Hallo",
+     "ex": "Hoi, wie gahts?",
+     "exfr": "Salut, ça va ?"
+    },
+    {
+     "de": "Sali",
+     "fr": "Salut = Hallo",
+     "ex": "Sali Marco!",
+     "exfr": "Salut Marco !"
+    },
+    {
+     "de": "Adie",
+     "fr": "Au revoir (familier)",
+     "ex": "Adie, bis bald!",
+     "exfr": "Au revoir, à bientôt !"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Grüezi, wie gaht's Ihne?",
+     "fr": "Bonjour, comment allez-vous ?"
+    },
+    {
+     "de": "Hoi zäme!",
+     "fr": "Salut tout le monde !"
+    },
+    {
+     "de": "Merci vilmal und en schöne Tag!",
+     "fr": "Merci beaucoup et bonne journée !"
+    },
+    {
+     "de": "Isch guet.",
+     "fr": "C'est bon."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Grüezi = ___",
+     "answer": "Guten Tag",
+     "options": [
+      "Guten Tag",
+      "Gute Nacht",
+      "Tschüss"
+     ]
+    },
+    {
+     "de": "Merci vilmal = ___",
+     "answer": "Vielen Dank",
+     "options": [
+      "Vielen Dank",
+      "Bitte sehr",
+      "Entschuldigung"
+     ]
+    },
+    {
+     "de": "Uf Widerluege = ___",
+     "answer": "Auf Wiedersehen",
+     "options": [
+      "Auf Wiedersehen",
+      "Bis gleich",
+      "Guten Appetit"
+     ]
+    },
+    {
+     "de": "Hoi = ___",
+     "answer": "Hallo",
+     "options": [
+      "Hallo",
+      "Ja",
+      "Nein"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u36l2",
+   "title": "Mots du quotidien",
+   "tip": {
+    "title": "Différences fréquentes",
+    "body": "<table><tr><th>dialecte</th><th>allemand standard</th><th>français</th></tr><tr><td>luege</td><td>schauen</td><td>regarder</td></tr><tr><td>schaffe</td><td>arbeiten</td><td>travailler</td></tr><tr><td>poschte</td><td>einkaufen</td><td>faire les courses</td></tr><tr><td>Znüni</td><td>Pause um 9 Uhr</td><td>collation de 9 h</td></tr><tr><td>Zmittag</td><td>Mittagessen</td><td>déjeuner</td></tr><tr><td>Zvieri</td><td>Imbiss um 16 Uhr</td><td>goûter</td></tr></table><p>Le diminutif suisse est <b>-li</b> : <span class=\"de\">Gipfeli, Müesli, Chäschtli</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "luege",
+     "fr": "regarder = schauen",
+     "ex": "Lueg mal!",
+     "exfr": "Regarde !"
+    },
+    {
+     "de": "schaffe",
+     "fr": "travailler = arbeiten",
+     "ex": "Ich schaffe in Züri.",
+     "exfr": "Je travaille à Zurich."
+    },
+    {
+     "de": "poschte",
+     "fr": "faire les courses = einkaufen",
+     "ex": "Ich gang go poschte.",
+     "exfr": "Je vais faire les courses."
+    },
+    {
+     "de": "Znüni",
+     "art": "der",
+     "fr": "la collation de 9 h",
+     "ex": "Hesch Znüni debi?",
+     "exfr": "Tu as pris ta collation ?"
+    },
+    {
+     "de": "Zmittag",
+     "art": "der",
+     "fr": "le déjeuner = Mittagessen",
+     "ex": "Wo gömmer go Zmittag ässe?",
+     "exfr": "On va déjeuner où ?"
+    },
+    {
+     "de": "Zvieri",
+     "art": "der",
+     "fr": "le goûter de 16 h",
+     "ex": "Zum Zvieri gits Kafi und Chueche.",
+     "exfr": "Pour le goûter, il y a café et gâteau."
+    },
+    {
+     "de": "Velo",
+     "art": "das",
+     "fr": "le vélo (CH) = das Fahrrad",
+     "ex": "Ich fahre mit dem Velo zur Arbeit.",
+     "exfr": "Je vais au travail à vélo."
+    },
+    {
+     "de": "Trottoir",
+     "art": "das",
+     "fr": "le trottoir (CH) = der Gehweg",
+     "ex": "Das Trottoir ist schmal.",
+     "exfr": "Le trottoir est étroit."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich gange go schaffe.",
+     "fr": "Je vais travailler."
+    },
+    {
+     "de": "Chunsch mit go Zmittag ässe?",
+     "fr": "Tu viens déjeuner ?"
+    },
+    {
+     "de": "Ich fahre jeden Tag mit dem Velo.",
+     "fr": "Je fais du vélo tous les jours."
+    },
+    {
+     "de": "Am Samstag gang ich go poschte.",
+     "fr": "Samedi, je vais faire les courses."
+    }
+   ],
+   "drills": [
+    {
+     "de": "schaffe = ___",
+     "answer": "arbeiten",
+     "options": [
+      "arbeiten",
+      "schaffen",
+      "schlafen"
+     ],
+     "why": "En allemand standard, schaffen = réussir."
+    },
+    {
+     "de": "poschte = ___",
+     "answer": "einkaufen",
+     "options": [
+      "einkaufen",
+      "posten",
+      "Post holen"
+     ]
+    },
+    {
+     "de": "das Velo = das ___",
+     "answer": "Fahrrad",
+     "options": [
+      "Fahrrad",
+      "Auto",
+      "Motorrad"
+     ]
+    },
+    {
+     "de": "der Zmittag = das ___",
+     "answer": "Mittagessen",
+     "options": [
+      "Mittagessen",
+      "Frühstück",
+      "Abendessen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u36l3",
+   "title": "L'allemand standard suisse",
+   "tip": {
+    "title": "Les helvétismes à l'écrit",
+    "body": "<p>Même à l'écrit, l'allemand de Suisse a ses mots : <span class=\"de\">parkieren</span> (parken), <span class=\"de\">das Billett</span> (die Fahrkarte), <span class=\"de\">allfällig</span> (eventuell), <span class=\"de\">das Nachtessen</span> (das Abendessen).</p><p>Et pas de <span class=\"de\">ß</span> : on écrit <span class=\"de\">Strasse, Grüsse, gross</span>.</p><p>Tu peux les utiliser en Suisse : ils sont corrects et même attendus.</p>"
+   },
+   "words": [
+    {
+     "de": "parkieren",
+     "fr": "se garer (CH) = parken",
+     "ex": "Hier darf man nicht parkieren.",
+     "exfr": "On n'a pas le droit de se garer ici."
+    },
+    {
+     "de": "Natel",
+     "art": "das",
+     "fr": "le portable (CH, familier) = Handy",
+     "ex": "Hast du dein Natel dabei?",
+     "exfr": "Tu as ton portable sur toi ?"
+    },
+    {
+     "de": "Coiffeur",
+     "art": "der",
+     "fr": "le coiffeur (CH) = Friseur",
+     "ex": "Ich gehe morgen zum Coiffeur.",
+     "exfr": "Je vais chez le coiffeur demain."
+    },
+    {
+     "de": "Glace",
+     "art": "die",
+     "fr": "la glace (CH) = Eis",
+     "ex": "Eine Glace, bitte!",
+     "exfr": "Une glace, s'il vous plaît !"
+    },
+    {
+     "de": "Billett",
+     "art": "das",
+     "fr": "le billet (CH) = Fahrkarte",
+     "ex": "Haben Sie ein Billett?",
+     "exfr": "Avez-vous un billet ?"
+    },
+    {
+     "de": "allfällig",
+     "fr": "éventuel (CH)",
+     "ex": "Allfällige Fragen beantworte ich gern.",
+     "exfr": "Je réponds volontiers aux éventuelles questions."
+    },
+    {
+     "de": "Abwart",
+     "art": "der",
+     "fr": "le concierge (CH) = Hausmeister",
+     "ex": "Der Abwart wohnt im Erdgeschoss.",
+     "exfr": "Le concierge habite au rez-de-chaussée."
+    },
+    {
+     "de": "Nachtessen",
+     "art": "das",
+     "fr": "le dîner (CH) = Abendessen",
+     "ex": "Was gibt es zum Nachtessen?",
+     "exfr": "Qu'est-ce qu'on mange ce soir ?"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Für allfällige Fragen stehe ich Ihnen zur Verfügung.",
+     "fr": "Je reste à votre disposition pour d'éventuelles questions."
+    },
+    {
+     "de": "Das Billett nach Bern kostet mit Halbtax 25 Franken.",
+     "fr": "Le billet pour Berne coûte 25 francs avec le demi-tarif."
+    },
+    {
+     "de": "Bitte nicht vor der Garage parkieren.",
+     "fr": "Merci de ne pas vous garer devant le garage."
+    },
+    {
+     "de": "Nach dem Nachtessen gehen wir eine Glace essen.",
+     "fr": "Après le dîner, on va manger une glace."
+    }
+   ],
+   "drills": [
+    {
+     "de": "parkieren (CH) = ___ (DE)",
+     "answer": "parken",
+     "options": [
+      "parken",
+      "parkieren gehen",
+      "packen"
+     ]
+    },
+    {
+     "de": "das Billett (CH) = die ___",
+     "answer": "Fahrkarte",
+     "options": [
+      "Fahrkarte",
+      "Rechnung",
+      "Speisekarte"
+     ]
+    },
+    {
+     "de": "das Nachtessen (CH) = das ___",
+     "answer": "Abendessen",
+     "options": [
+      "Abendessen",
+      "Mittagessen",
+      "Frühstück"
+     ]
+    },
+    {
+     "de": "allfällig (CH) = ___",
+     "answer": "eventuell",
+     "options": [
+      "eventuell",
+      "allerdings",
+      "fällig"
+     ]
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Le déjeuner en dialecte",
+  "context": "Des collègues zurichois invitent Thomas à déjeuner.",
+  "lines": [
+   {
+    "who": "Marco",
+    "de": "Hoi Thomas! Chunsch au mit go Zmittag ässe?",
+    "fr": "Salut Thomas ! Tu viens aussi déjeuner ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Gern! Aber können wir Hochdeutsch sprechen? Ich verstehe Schweizerdeutsch noch nicht so gut.",
+    "fr": "Volontiers ! Mais on peut parler allemand standard ? Je ne comprends pas encore très bien le suisse allemand."
+   },
+   {
+    "who": "Marco",
+    "de": "Klar, kein Problem! Wir gehen ins Restaurant an der Ecke.",
+    "fr": "Bien sûr, pas de problème ! On va au restaurant du coin."
+   },
+   {
+    "who": "Lea",
+    "de": "Und danach gibt es noch einen Kaffee. Das Billett für den Tram zahle ich!",
+    "fr": "Et après, on prend encore un café. Le billet de tram, c'est moi qui paie !"
+   },
+   {
+    "who": "Thomas",
+    "de": "Merci vilmal! Das habe ich verstanden.",
+    "fr": "Merci beaucoup ! Ça, je l'ai compris."
+   }
+  ],
+  "questions": [
+   {
+    "q": "À quoi Marco invite-t-il Thomas ?",
+    "options": [
+     "À déjeuner",
+     "À un café le soir",
+     "À une réunion"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Que demande Thomas ?",
+    "options": [
+     "De parler allemand standard",
+     "De parler anglais",
+     "De reporter"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Que dit Thomas à la fin ?",
+    "options": [
+     "« Merci beaucoup » en suisse allemand",
+     "Qu'il ne vient pas",
+     "Qu'il paie le café"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,423 @@
+{
+ "id": "u42",
+ "level": "B2",
+ "title": "Nuances et expressions",
+ "desc": "Idiomes, particules, faux amis",
+ "lessons": [
+  {
+   "id": "u42l1",
+   "title": "Expressions idiomatiques",
+   "tip": {
+    "title": "Parler comme au bureau",
+    "body": "<p>Ces expressions sont très fréquentes au travail. Elles rendent ton allemand naturel, mais elles s'apprennent en bloc, sans les traduire mot à mot.</p><p><span class=\"de\">Ich drücke dir die Daumen.</span> = littéralement « je te presse les pouces » → je croise les doigts.</p>"
+   },
+   "words": [
+    {
+     "de": "Daumen drücken",
+     "art": "die",
+     "fr": "croiser les doigts (pour qqn)",
+     "ex": "Ich drücke dir die Daumen!",
+     "exfr": "Je croise les doigts pour toi !"
+    },
+    {
+     "de": "auf dem Laufenden halten",
+     "fr": "tenir au courant",
+     "ex": "Halte mich auf dem Laufenden.",
+     "exfr": "Tiens-moi au courant."
+    },
+    {
+     "de": "unter vier Augen",
+     "fr": "en tête-à-tête",
+     "ex": "Können wir unter vier Augen sprechen?",
+     "exfr": "Pouvons-nous parler en tête-à-tête ?"
+    },
+    {
+     "de": "ins Fettnäpfchen treten",
+     "fr": "faire une gaffe",
+     "ex": "Da bin ich wohl ins Fettnäpfchen getreten.",
+     "exfr": "Là, j'ai fait une gaffe, je crois."
+    },
+    {
+     "de": "auf Nummer sicher gehen",
+     "fr": "jouer la sécurité",
+     "ex": "Wir gehen lieber auf Nummer sicher.",
+     "exfr": "Nous préférons jouer la sécurité."
+    },
+    {
+     "de": "auf die lange Bank schieben",
+     "fr": "remettre à plus tard",
+     "ex": "Das dürfen wir nicht auf die lange Bank schieben.",
+     "exfr": "Nous ne devons pas remettre ça à plus tard."
+    },
+    {
+     "de": "den Nagel auf den Kopf treffen",
+     "fr": "mettre le doigt dessus",
+     "ex": "Damit hast du den Nagel auf den Kopf getroffen.",
+     "exfr": "Là, tu as mis le doigt dessus."
+    },
+    {
+     "de": "alles im grünen Bereich",
+     "fr": "tout va bien",
+     "ex": "Keine Sorge, alles im grünen Bereich.",
+     "exfr": "Pas d'inquiétude, tout va bien."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich drücke dir die Daumen für das Gespräch!",
+     "fr": "Je croise les doigts pour ton entretien !"
+    },
+    {
+     "de": "Halten Sie mich bitte auf dem Laufenden.",
+     "fr": "Tenez-moi au courant, s'il vous plaît."
+    },
+    {
+     "de": "Können wir kurz unter vier Augen sprechen?",
+     "fr": "Pouvons-nous parler en tête-à-tête un instant ?"
+    },
+    {
+     "de": "Mit dieser Analyse hast du den Nagel auf den Kopf getroffen.",
+     "fr": "Avec cette analyse, tu as mis le doigt dessus."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich drücke dir die ___.",
+     "answer": "Daumen",
+     "options": [
+      "Daumen",
+      "Finger",
+      "Hände"
+     ],
+     "fr": "Je croise les doigts pour toi."
+    },
+    {
+     "de": "Halten Sie mich auf dem ___.",
+     "answer": "Laufenden",
+     "options": [
+      "Laufenden",
+      "Laufend",
+      "Lauf"
+     ],
+     "fr": "Tenez-moi au courant."
+    },
+    {
+     "de": "Wir gehen lieber auf Nummer ___.",
+     "answer": "sicher",
+     "options": [
+      "sicher",
+      "eins",
+      "gut"
+     ],
+     "fr": "Nous préférons jouer la sécurité."
+    },
+    {
+     "de": "Keine Sorge, alles im ___ Bereich.",
+     "answer": "grünen",
+     "options": [
+      "grünen",
+      "roten",
+      "guten"
+     ],
+     "fr": "Pas d'inquiétude, tout va bien."
+    }
+   ]
+  },
+  {
+   "id": "u42l2",
+   "title": "Les particules",
+   "tip": {
+    "title": "doch, mal, halt, eben, schon",
+    "body": "<p>Ces petits mots ne se traduisent pas, mais ils changent le ton :</p><ul><li><span class=\"de\">doch</span> : insiste ou contredit — <span class=\"de\">Komm doch mit!</span> ; « si ! » après une question négative.</li><li><span class=\"de\">mal</span> : adoucit une demande — <span class=\"de\">Kannst du mal helfen?</span></li><li><span class=\"de\">halt / eben</span> : « c'est comme ça » — <span class=\"de\">Das ist halt so.</span></li><li><span class=\"de\">schon</span> : rassure — <span class=\"de\">Das wird schon klappen.</span></li></ul>"
+   },
+   "words": [
+    {
+     "de": "doch",
+     "fr": "si ! / donc (insistance)",
+     "ex": "Komm doch mit!",
+     "exfr": "Viens donc avec nous !"
+    },
+    {
+     "de": "mal",
+     "fr": "adoucit une demande",
+     "ex": "Schau mal!",
+     "exfr": "Regarde un peu !"
+    },
+    {
+     "de": "halt",
+     "fr": "c'est comme ça (oral)",
+     "ex": "Das ist halt so.",
+     "exfr": "C'est comme ça."
+    },
+    {
+     "de": "eben",
+     "fr": "justement / tout simplement",
+     "ex": "Das ist eben das Problem.",
+     "exfr": "C'est justement le problème."
+    },
+    {
+     "de": "schon",
+     "fr": "déjà / bien (rassure)",
+     "ex": "Das wird schon klappen.",
+     "exfr": "Ça va bien marcher."
+    },
+    {
+     "de": "na ja",
+     "fr": "bof / enfin",
+     "ex": "Na ja, es war okay.",
+     "exfr": "Bof, c'était correct."
+    },
+    {
+     "de": "quasi",
+     "fr": "pour ainsi dire",
+     "ex": "Das Projekt ist quasi fertig.",
+     "exfr": "Le projet est pour ainsi dire terminé."
+    },
+    {
+     "de": "Mahlzeit!",
+     "fr": "Bon appétit ! (salut de midi au bureau)",
+     "ex": "Mahlzeit, Kollegen!",
+     "exfr": "Bon appétit, les collègues !"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Kannst du mir mal kurz helfen?",
+     "fr": "Tu peux m'aider deux secondes ?"
+    },
+    {
+     "de": "Das wird schon klappen.",
+     "fr": "Ça va bien marcher."
+    },
+    {
+     "de": "Du kommst nicht? Doch, ich komme!",
+     "fr": "Tu ne viens pas ? Si, je viens !"
+    },
+    {
+     "de": "So ist das halt in der Finanzbranche.",
+     "fr": "C'est comme ça dans la finance."
+    }
+   ],
+   "drills": [
+    {
+     "de": "„Kommst du nicht?“ – „___, ich komme!“",
+     "answer": "Doch",
+     "options": [
+      "Doch",
+      "Ja",
+      "Nein"
+     ],
+     "fr": "« Tu ne viens pas ? » – « Si, je viens ! »",
+     "why": "Réponse positive à une question négative : doch."
+    },
+    {
+     "de": "Kannst du ___ kurz helfen?",
+     "answer": "mal",
+     "options": [
+      "mal",
+      "halt",
+      "eben"
+     ],
+     "fr": "Tu peux m'aider deux secondes ?"
+    },
+    {
+     "de": "Das ist ___ so. (c'est comme ça)",
+     "answer": "halt",
+     "options": [
+      "halt",
+      "mal",
+      "doch"
+     ]
+    },
+    {
+     "de": "Mittags sagt man im Büro: „___!“",
+     "answer": "Mahlzeit",
+     "options": [
+      "Mahlzeit",
+      "Gute Nacht",
+      "Prost"
+     ],
+     "fr": "À midi, on dit au bureau…"
+    }
+   ]
+  },
+  {
+   "id": "u42l3",
+   "title": "Les faux amis",
+   "tip": {
+    "title": "Attention aux faux amis",
+    "body": "<table><tr><th>allemand</th><th>veut dire</th><th>et pas</th></tr><tr><td>bekommen</td><td>recevoir</td><td>devenir</td></tr><tr><td>eventuell</td><td>peut-être</td><td>finalement</td></tr><tr><td>das Gymnasium</td><td>le lycée</td><td>la salle de sport</td></tr><tr><td>konsequent</td><td>cohérent, rigoureux</td><td>conséquent (important)</td></tr><tr><td>brav</td><td>sage</td><td>brave (courageux)</td></tr><tr><td>die Kaution</td><td>la caution (dépôt de garantie)</td><td>—</td></tr></table>"
+   },
+   "words": [
+    {
+     "de": "bekommen",
+     "fr": "recevoir",
+     "ex": "Ich bekomme morgen meinen Lohn.",
+     "exfr": "Je reçois mon salaire demain."
+    },
+    {
+     "de": "eventuell",
+     "fr": "peut-être / éventuellement",
+     "ex": "Eventuell komme ich später.",
+     "exfr": "Je viendrai peut-être plus tard."
+    },
+    {
+     "de": "Gymnasium",
+     "art": "das",
+     "fr": "le lycée",
+     "ex": "Sie geht aufs Gymnasium.",
+     "exfr": "Elle va au lycée."
+    },
+    {
+     "de": "konsequent",
+     "fr": "cohérent / rigoureux",
+     "ex": "Wir müssen konsequent bleiben.",
+     "exfr": "Nous devons rester cohérents."
+    },
+    {
+     "de": "brav",
+     "fr": "sage (enfant)",
+     "ex": "Die Kinder waren sehr brav.",
+     "exfr": "Les enfants ont été très sages."
+    },
+    {
+     "de": "Konkurrenz",
+     "art": "die",
+     "fr": "la concurrence",
+     "ex": "Die Konkurrenz ist groß.",
+     "exfr": "La concurrence est forte."
+    },
+    {
+     "de": "Lokal",
+     "art": "das",
+     "fr": "le bistrot / le restaurant",
+     "ex": "Kennst du ein gutes Lokal?",
+     "exfr": "Tu connais un bon bistrot ?"
+    },
+    {
+     "de": "Kaution",
+     "art": "die",
+     "fr": "la caution (dépôt de garantie)",
+     "ex": "Die Kaution beträgt drei Monatsmieten.",
+     "exfr": "La caution s'élève à trois mois de loyer."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich habe gestern eine E-Mail vom Chef bekommen.",
+     "fr": "J'ai reçu hier un e-mail du chef."
+    },
+    {
+     "de": "Eventuell verschieben wir das Meeting.",
+     "fr": "Nous reporterons peut-être la réunion."
+    },
+    {
+     "de": "Wir müssen unsere Strategie konsequent umsetzen.",
+     "fr": "Nous devons mettre en œuvre notre stratégie de manière rigoureuse."
+    },
+    {
+     "de": "Für die Wohnung zahlen wir eine Kaution.",
+     "fr": "Pour l'appartement, nous payons une caution."
+    }
+   ],
+   "drills": [
+    {
+     "de": "bekommen veut dire…",
+     "answer": "recevoir",
+     "options": [
+      "recevoir",
+      "devenir",
+      "convenir"
+     ]
+    },
+    {
+     "de": "eventuell veut dire…",
+     "answer": "peut-être",
+     "options": [
+      "peut-être",
+      "finalement",
+      "évidemment"
+     ]
+    },
+    {
+     "de": "das Gymnasium, c'est…",
+     "answer": "le lycée",
+     "options": [
+      "le lycée",
+      "la salle de sport",
+      "le gymnase municipal"
+     ]
+    },
+    {
+     "de": "konsequent veut dire…",
+     "answer": "cohérent, rigoureux",
+     "options": [
+      "cohérent, rigoureux",
+      "important (conséquent)",
+      "par conséquent"
+     ]
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Un entretien informel",
+  "context": "Lea et Thomas discutent avant une réunion importante.",
+  "lines": [
+   {
+    "who": "Lea",
+    "de": "Morgen hast du das Gespräch mit dem Kunden, oder? Ich drücke dir die Daumen!",
+    "fr": "Demain, tu as l'entretien avec le client, c'est ça ? Je croise les doigts !"
+   },
+   {
+    "who": "Thomas",
+    "de": "Danke! Ich bin etwas nervös. Gestern bin ich bei ihm ins Fettnäpfchen getreten.",
+    "fr": "Merci ! Je suis un peu nerveux. Hier, j'ai fait une gaffe avec lui."
+   },
+   {
+    "who": "Lea",
+    "de": "Ach, das wird schon klappen. Er ist halt etwas empfindlich.",
+    "fr": "Bah, ça va bien se passer. Il est juste un peu susceptible."
+   },
+   {
+    "who": "Thomas",
+    "de": "Eventuell spreche ich das Thema unter vier Augen an.",
+    "fr": "Je vais peut-être aborder le sujet en tête-à-tête."
+   },
+   {
+    "who": "Lea",
+    "de": "Gute Idee. Und halt mich auf dem Laufenden!",
+    "fr": "Bonne idée. Et tiens-moi au courant !"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Que souhaite Lea à Thomas ?",
+    "options": [
+     "Bonne chance (elle croise les doigts)",
+     "Bon appétit",
+     "Bon voyage"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Que s'est-il passé hier ?",
+    "options": [
+     "Thomas a fait une gaffe",
+     "Le client a annulé",
+     "Thomas était malade"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Que compte faire Thomas ?",
+    "options": [
+     "Aborder le sujet en tête-à-tête",
+     "Annuler l'entretien",
+     "Envoyer un e-mail d'excuse"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

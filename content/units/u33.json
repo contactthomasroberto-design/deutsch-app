@@ -1,0 +1,438 @@
+{
+ "id": "u33",
+ "level": "B1",
+ "title": "L'entretien d'embauche",
+ "desc": "Verbes à préposition, darauf / worauf",
+ "lessons": [
+  {
+   "id": "u33l1",
+   "title": "Attendre quoi, compter sur qui",
+   "tip": {
+    "title": "Verbes à préposition fixe",
+    "body": "<p>Beaucoup de verbes ont une préposition fixe, qu'il faut apprendre avec le verbe :</p><table><tr><th>verbe</th><th>sens</th></tr><tr><td>warten auf + acc.</td><td>attendre</td></tr><tr><td>sich kümmern um + acc.</td><td>s'occuper de</td></tr><tr><td>teilnehmen an + dat.</td><td>participer à</td></tr><tr><td>sich gewöhnen an + acc.</td><td>s'habituer à</td></tr><tr><td>sich verlassen auf + acc.</td><td>compter sur</td></tr><tr><td>abhängen von + dat.</td><td>dépendre de</td></tr><tr><td>sich beschäftigen mit + dat.</td><td>travailler sur</td></tr><tr><td>sich bedanken für + acc.</td><td>remercier pour</td></tr></table>"
+   },
+   "words": [
+    {
+     "de": "warten",
+     "fr": "attendre",
+     "ex": "Ich warte auf den Bus.",
+     "exfr": "J'attends le bus."
+    },
+    {
+     "de": "sich kümmern",
+     "fr": "s'occuper (de)",
+     "ex": "Ich kümmere mich um die Kunden.",
+     "exfr": "Je m'occupe des clients."
+    },
+    {
+     "de": "teilnehmen",
+     "fr": "participer",
+     "ex": "Ich nehme an der Konferenz teil.",
+     "exfr": "Je participe à la conférence."
+    },
+    {
+     "de": "sich gewöhnen",
+     "fr": "s'habituer",
+     "ex": "Ich habe mich an das Wetter gewöhnt.",
+     "exfr": "Je me suis habitué au temps."
+    },
+    {
+     "de": "sich verlassen",
+     "fr": "compter (sur)",
+     "ex": "Du kannst dich auf mich verlassen.",
+     "exfr": "Tu peux compter sur moi."
+    },
+    {
+     "de": "abhängen",
+     "fr": "dépendre",
+     "ex": "Das hängt vom Preis ab.",
+     "exfr": "Ça dépend du prix."
+    },
+    {
+     "de": "sich beschäftigen",
+     "fr": "s'occuper de / travailler sur",
+     "ex": "Ich beschäftige mich mit Fonds.",
+     "exfr": "Je travaille sur les fonds."
+    },
+    {
+     "de": "sich bedanken",
+     "fr": "remercier",
+     "ex": "Ich bedanke mich für Ihre Hilfe.",
+     "exfr": "Je vous remercie pour votre aide."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich kümmere mich um die Betreuung neuer Mitglieder.",
+     "fr": "Je m'occupe du suivi des nouveaux membres."
+    },
+    {
+     "de": "Wir warten noch auf die Antwort des Kunden.",
+     "fr": "Nous attendons encore la réponse du client."
+    },
+    {
+     "de": "Ich habe an einem Seminar über Nachhaltigkeit teilgenommen.",
+     "fr": "J'ai participé à un séminaire sur la durabilité."
+    },
+    {
+     "de": "Das hängt davon ab, wie sich der Markt entwickelt.",
+     "fr": "Ça dépend de l'évolution du marché."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich warte ___ deine Antwort.",
+     "answer": "auf",
+     "options": [
+      "auf",
+      "an",
+      "für"
+     ],
+     "fr": "J'attends ta réponse."
+    },
+    {
+     "de": "Ich kümmere mich ___ die Kunden.",
+     "answer": "um",
+     "options": [
+      "um",
+      "für",
+      "an"
+     ],
+     "fr": "Je m'occupe des clients."
+    },
+    {
+     "de": "Das hängt ___ Preis ab.",
+     "answer": "vom",
+     "options": [
+      "vom",
+      "zum",
+      "beim"
+     ],
+     "fr": "Ça dépend du prix.",
+     "why": "abhängen von + datif."
+    },
+    {
+     "de": "Kann ich mich ___ dich verlassen?",
+     "answer": "auf",
+     "options": [
+      "auf",
+      "an",
+      "um"
+     ],
+     "fr": "Je peux compter sur toi ?"
+    }
+   ]
+  },
+  {
+   "id": "u33l2",
+   "title": "darauf, worauf",
+   "tip": {
+    "title": "da- et wo- + préposition",
+    "body": "<p>Pour remplacer une <b>chose</b> après une préposition : <span class=\"de\">da(r)- + préposition</span> : <span class=\"de\">Ich freue mich darauf.</span> (je m'en réjouis).</p><p>Pour poser la question : <span class=\"de\">wo(r)- + préposition</span> : <span class=\"de\">Worauf wartest du?</span></p><p>On ajoute un -r- devant une voyelle : <span class=\"de\">darauf, daran, worüber</span>. Pour une <b>personne</b>, on garde préposition + pronom : <span class=\"de\">Auf wen wartest du?</span></p>"
+   },
+   "words": [
+    {
+     "de": "darauf",
+     "fr": "là-dessus / à cela",
+     "ex": "Ich freue mich darauf.",
+     "exfr": "Je m'en réjouis."
+    },
+    {
+     "de": "daran",
+     "fr": "à cela",
+     "ex": "Denk daran!",
+     "exfr": "Penses-y !"
+    },
+    {
+     "de": "dafür",
+     "fr": "pour cela",
+     "ex": "Ich bin dafür.",
+     "exfr": "Je suis pour."
+    },
+    {
+     "de": "darüber",
+     "fr": "à ce sujet",
+     "ex": "Wir sprechen später darüber.",
+     "exfr": "Nous en reparlerons plus tard."
+    },
+    {
+     "de": "worüber",
+     "fr": "de quoi / sur quoi",
+     "ex": "Worüber sprecht ihr?",
+     "exfr": "De quoi parlez-vous ?"
+    },
+    {
+     "de": "worauf",
+     "fr": "à quoi / sur quoi",
+     "ex": "Worauf wartest du?",
+     "exfr": "Qu'est-ce que tu attends ?"
+    },
+    {
+     "de": "wofür",
+     "fr": "pour quoi",
+     "ex": "Wofür interessierst du dich?",
+     "exfr": "À quoi t'intéresses-tu ?"
+    },
+    {
+     "de": "stolz",
+     "fr": "fier",
+     "ex": "Ich bin stolz auf dich.",
+     "exfr": "Je suis fier de toi."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich freue mich sehr darauf, Sie kennenzulernen.",
+     "fr": "Je me réjouis beaucoup de faire votre connaissance."
+    },
+    {
+     "de": "Worauf sind Sie in Ihrer Karriere besonders stolz?",
+     "fr": "De quoi êtes-vous particulièrement fier dans votre carrière ?"
+    },
+    {
+     "de": "Ich bin stolz darauf, dass ich das Projekt allein geleitet habe.",
+     "fr": "Je suis fier d'avoir dirigé ce projet seul."
+    },
+    {
+     "de": "Wofür sind Sie in Ihrer jetzigen Stelle zuständig?",
+     "fr": "De quoi êtes-vous responsable dans votre poste actuel ?"
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich freue mich ___. (là-dessus)",
+     "answer": "darauf",
+     "options": [
+      "darauf",
+      "daran",
+      "dafür"
+     ],
+     "fr": "Je m'en réjouis."
+    },
+    {
+     "de": "___ wartest du? (après quoi)",
+     "answer": "Worauf",
+     "options": [
+      "Worauf",
+      "Wofür",
+      "Worüber"
+     ],
+     "fr": "Qu'est-ce que tu attends ?"
+    },
+    {
+     "de": "Ich bin stolz ___ mein Team.",
+     "answer": "auf",
+     "options": [
+      "auf",
+      "für",
+      "über"
+     ],
+     "fr": "Je suis fier de mon équipe."
+    },
+    {
+     "de": "Denk ___, die Datei zu speichern!",
+     "answer": "daran",
+     "options": [
+      "daran",
+      "darauf",
+      "dafür"
+     ],
+     "fr": "Pense à enregistrer le fichier !",
+     "why": "denken an → daran."
+    }
+   ]
+  },
+  {
+   "id": "u33l3",
+   "title": "Questions d'entretien",
+   "tip": {
+    "title": "Questions classiques",
+    "body": "<p><span class=\"de\">Erzählen Sie mir von …</span> (parlez-moi de…), <span class=\"de\">Wie gehen Sie mit … um?</span> (comment gérez-vous…), <span class=\"de\">Was ist Ihre Gehaltsvorstellung?</span></p><p>En Suisse, les salaires se discutent en brut annuel, souvent sur 13 mois (<span class=\"de\">der 13. Monatslohn</span>).</p>"
+   },
+   "words": [
+    {
+     "de": "Herausforderung",
+     "art": "die",
+     "fr": "le défi",
+     "pl": "die Herausforderungen",
+     "ex": "Das ist eine große Herausforderung.",
+     "exfr": "C'est un grand défi."
+    },
+    {
+     "de": "lösen",
+     "fr": "résoudre",
+     "ex": "Wie haben Sie das Problem gelöst?",
+     "exfr": "Comment avez-vous résolu le problème ?"
+    },
+    {
+     "de": "Konflikt",
+     "art": "der",
+     "fr": "le conflit",
+     "pl": "die Konflikte",
+     "ex": "Wie gehen Sie mit Konflikten um?",
+     "exfr": "Comment gérez-vous les conflits ?"
+    },
+    {
+     "de": "Verantwortung",
+     "art": "die",
+     "fr": "la responsabilité",
+     "ex": "Ich übernehme gern Verantwortung.",
+     "exfr": "J'aime prendre des responsabilités."
+    },
+    {
+     "de": "belastbar",
+     "fr": "résistant au stress",
+     "ex": "Ich bin sehr belastbar.",
+     "exfr": "Je résiste très bien au stress."
+    },
+    {
+     "de": "teamfähig",
+     "fr": "qui sait travailler en équipe",
+     "ex": "Sind Sie teamfähig?",
+     "exfr": "Savez-vous travailler en équipe ?"
+    },
+    {
+     "de": "Gehaltsvorstellung",
+     "art": "die",
+     "fr": "la prétention salariale",
+     "ex": "Was ist Ihre Gehaltsvorstellung?",
+     "exfr": "Quelle est votre prétention salariale ?"
+    },
+    {
+     "de": "Kündigungsfrist",
+     "art": "die",
+     "fr": "le délai de préavis",
+     "ex": "Meine Kündigungsfrist beträgt drei Monate.",
+     "exfr": "Mon délai de préavis est de trois mois."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Erzählen Sie mir von einer Herausforderung, die Sie gelöst haben.",
+     "fr": "Parlez-moi d'un défi que vous avez relevé."
+    },
+    {
+     "de": "Ich arbeite gern im Team und übernehme Verantwortung.",
+     "fr": "J'aime travailler en équipe et prendre des responsabilités."
+    },
+    {
+     "de": "Meine Gehaltsvorstellung liegt bei 95 000 Franken pro Jahr.",
+     "fr": "Ma prétention salariale est de 95 000 francs par an."
+    },
+    {
+     "de": "Wann könnten Sie bei uns anfangen?",
+     "fr": "Quand pourriez-vous commencer chez nous ?"
+    }
+   ],
+   "drills": [
+    {
+     "de": "Wie gehen Sie ___ Konflikten um?",
+     "answer": "mit",
+     "options": [
+      "mit",
+      "bei",
+      "für"
+     ],
+     "fr": "Comment gérez-vous les conflits ?",
+     "why": "umgehen mit + datif."
+    },
+    {
+     "de": "Ich übernehme gern ___.",
+     "answer": "Verantwortung",
+     "options": [
+      "Verantwortung",
+      "Herausforderung",
+      "Konflikt"
+     ],
+     "fr": "J'aime prendre des responsabilités."
+    },
+    {
+     "de": "Meine Kündigungsfrist ___ drei Monate.",
+     "answer": "beträgt",
+     "options": [
+      "beträgt",
+      "betragt",
+      "betragen"
+     ],
+     "fr": "Mon préavis est de trois mois."
+    },
+    {
+     "de": "Erzählen Sie ___ von Ihrem Projekt.",
+     "answer": "mir",
+     "options": [
+      "mir",
+      "mich",
+      "ich"
+     ],
+     "fr": "Parlez-moi de votre projet.",
+     "why": "erzählen + datif."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Le deuxième entretien",
+  "context": "Le responsable d'équipe pose des questions plus difficiles.",
+  "lines": [
+   {
+    "who": "Herr Frei",
+    "de": "Erzählen Sie mir von einer Herausforderung in Ihrem Praktikum.",
+    "fr": "Parlez-moi d'un défi rencontré pendant votre stage."
+   },
+   {
+    "who": "Thomas",
+    "de": "Ich musste in zwei Wochen einen Bericht über dreißig Fonds erstellen. Ich habe mich gut organisiert und es geschafft.",
+    "fr": "J'ai dû produire en deux semaines un rapport sur trente fonds. Je me suis bien organisé et j'y suis arrivé."
+   },
+   {
+    "who": "Herr Frei",
+    "de": "Worauf sind Sie besonders stolz?",
+    "fr": "De quoi êtes-vous particulièrement fier ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Darauf, dass die Kunden den Bericht jetzt jede Woche bekommen.",
+    "fr": "Du fait que les clients reçoivent maintenant ce rapport chaque semaine."
+   },
+   {
+    "who": "Herr Frei",
+    "de": "Und wie gehen Sie mit Stress um?",
+    "fr": "Et comment gérez-vous le stress ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Ich bin belastbar und setze klare Prioritäten.",
+    "fr": "Je résiste bien au stress et je fixe des priorités claires."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quel défi Thomas décrit-il ?",
+    "options": [
+     "Un rapport sur trente fonds en deux semaines",
+     "Un conflit avec un collègue",
+     "Un examen difficile"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "De quoi est-il fier ?",
+    "options": [
+     "Les clients reçoivent le rapport chaque semaine",
+     "Il a été promu",
+     "Il a gagné un prix"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Comment gère-t-il le stress ?",
+    "options": [
+     "Il fixe des priorités claires",
+     "Il fait du sport",
+     "Il travaille la nuit"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

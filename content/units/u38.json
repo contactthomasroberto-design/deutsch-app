@@ -1,0 +1,440 @@
+{
+ "id": "u38",
+ "level": "B2",
+ "title": "Négocier et convaincre",
+ "desc": "Objections, arguments, conclure un accord",
+ "lessons": [
+  {
+   "id": "u38l1",
+   "title": "Traiter une objection",
+   "tip": {
+    "title": "Accueillir avant de répondre",
+    "body": "<p>Une objection se traite en trois temps : reconnaître (<span class=\"de\">Ich kann Ihren Einwand gut nachvollziehen.</span>), clarifier (<span class=\"de\">Darf ich klarstellen, dass …</span>), prouver (<span class=\"de\">Ich zeige Ihnen gern Referenzen.</span>).</p><p><span class=\"de\">scheinen … zu</span> = sembler : <span class=\"de\">Das scheint ein Missverständnis zu sein.</span></p>"
+   },
+   "words": [
+    {
+     "de": "Einwand",
+     "art": "der",
+     "fr": "l'objection",
+     "pl": "die Einwände",
+     "ex": "Haben Sie einen Einwand?",
+     "exfr": "Avez-vous une objection ?"
+    },
+    {
+     "de": "nachvollziehen",
+     "fr": "comprendre (un raisonnement)",
+     "ex": "Das kann ich gut nachvollziehen.",
+     "exfr": "Je comprends tout à fait."
+    },
+    {
+     "de": "Sorge",
+     "art": "die",
+     "fr": "l'inquiétude",
+     "pl": "die Sorgen",
+     "ex": "Ihre Sorge ist verständlich.",
+     "exfr": "Votre inquiétude est compréhensible."
+    },
+    {
+     "de": "entgegnen",
+     "fr": "répliquer",
+     "ex": "Darauf entgegnete er nichts.",
+     "exfr": "Il n'a rien répliqué à cela."
+    },
+    {
+     "de": "Missverständnis",
+     "art": "das",
+     "fr": "le malentendu",
+     "ex": "Das war ein Missverständnis.",
+     "exfr": "C'était un malentendu."
+    },
+    {
+     "de": "klarstellen",
+     "fr": "clarifier / préciser",
+     "ex": "Ich möchte etwas klarstellen.",
+     "exfr": "Je voudrais clarifier un point."
+    },
+    {
+     "de": "überzeugend",
+     "fr": "convaincant",
+     "ex": "Das Argument ist überzeugend.",
+     "exfr": "L'argument est convaincant."
+    },
+    {
+     "de": "Zweifel",
+     "art": "der",
+     "fr": "le doute",
+     "pl": "die Zweifel",
+     "ex": "Ich habe keinen Zweifel.",
+     "exfr": "Je n'ai aucun doute."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich kann Ihren Einwand gut nachvollziehen.",
+     "fr": "Je comprends bien votre objection."
+    },
+    {
+     "de": "Darf ich kurz klarstellen, dass die Gebühren alles beinhalten?",
+     "fr": "Puis-je préciser que les frais incluent tout ?"
+    },
+    {
+     "de": "Das scheint ein Missverständnis zu sein.",
+     "fr": "Il semble y avoir un malentendu."
+    },
+    {
+     "de": "Falls Sie noch Zweifel haben, zeige ich Ihnen gern Referenzen.",
+     "fr": "Si vous avez encore des doutes, je vous montre volontiers des références."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich kann Ihre Sorge gut ___.",
+     "answer": "nachvollziehen",
+     "options": [
+      "nachvollziehen",
+      "vollziehen nach",
+      "nachvollzogen"
+     ],
+     "fr": "Je comprends bien votre inquiétude."
+    },
+    {
+     "de": "Das scheint ein Missverständnis ___ sein.",
+     "answer": "zu",
+     "options": [
+      "zu",
+      "um",
+      "für"
+     ],
+     "fr": "Il semble y avoir un malentendu.",
+     "why": "scheinen + zu + infinitif."
+    },
+    {
+     "de": "Ich möchte ___, dass alles inklusive ist.",
+     "answer": "klarstellen",
+     "options": [
+      "klarstellen",
+      "stelle klar",
+      "klargestellt"
+     ],
+     "fr": "Je voudrais préciser que tout est inclus."
+    },
+    {
+     "de": "Haben Sie noch ___?",
+     "answer": "Zweifel",
+     "options": [
+      "Zweifel",
+      "Zweifeln",
+      "Zweifels"
+     ],
+     "fr": "Avez-vous encore des doutes ?"
+    }
+   ]
+  },
+  {
+   "id": "u38l2",
+   "title": "Arguments de vente",
+   "tip": {
+    "title": "Se différencier",
+    "body": "<p><span class=\"de\">Im Unterschied zu …</span> / <span class=\"de\">Im Gegensatz zu …</span> (contrairement à) + datif.</p><p><span class=\"de\">Wodurch unterscheiden Sie sich?</span> (en quoi vous distinguez-vous ?) — <span class=\"de\">Wir unterscheiden uns durch …</span></p><p><span class=\"de\">Der Nutzen liegt in …</span> (l'avantage réside dans…).</p>"
+   },
+   "words": [
+    {
+     "de": "Nutzen",
+     "art": "der",
+     "fr": "l'avantage / l'utilité",
+     "ex": "Was ist der Nutzen für mich?",
+     "exfr": "Quel est l'avantage pour moi ?"
+    },
+    {
+     "de": "Referenz",
+     "art": "die",
+     "fr": "la référence",
+     "pl": "die Referenzen",
+     "ex": "Haben Sie Referenzen?",
+     "exfr": "Avez-vous des références ?"
+    },
+    {
+     "de": "maßgeschneidert",
+     "fr": "sur mesure",
+     "ex": "Wir bieten maßgeschneiderte Lösungen.",
+     "exfr": "Nous proposons des solutions sur mesure."
+    },
+    {
+     "de": "flexibel",
+     "fr": "flexible",
+     "ex": "Die Arbeitszeiten sind flexibel.",
+     "exfr": "Les horaires sont flexibles."
+    },
+    {
+     "de": "effizient",
+     "fr": "efficace",
+     "ex": "Der Prozess ist sehr effizient.",
+     "exfr": "Le processus est très efficace."
+    },
+    {
+     "de": "Ersparnis",
+     "art": "die",
+     "fr": "l'économie (réalisée)",
+     "ex": "Die Ersparnis beträgt zwanzig Prozent.",
+     "exfr": "L'économie réalisée est de vingt pour cent."
+    },
+    {
+     "de": "Wettbewerber",
+     "art": "der",
+     "fr": "le concurrent",
+     "pl": "die Wettbewerber",
+     "ex": "Unser Wettbewerber ist günstiger.",
+     "exfr": "Notre concurrent est moins cher."
+    },
+    {
+     "de": "sich unterscheiden",
+     "fr": "se distinguer / différer",
+     "ex": "Wir unterscheiden uns durch Qualität.",
+     "exfr": "Nous nous distinguons par la qualité."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Unsere Lösung ist maßgeschneidert für unabhängige Vermögensverwalter.",
+     "fr": "Notre solution est conçue sur mesure pour les gérants indépendants."
+    },
+    {
+     "de": "Im Unterschied zu unseren Wettbewerbern bieten wir persönliche Betreuung.",
+     "fr": "Contrairement à nos concurrents, nous offrons un suivi personnalisé."
+    },
+    {
+     "de": "Der Nutzen für Sie liegt in der Zeitersparnis.",
+     "fr": "Votre avantage réside dans le gain de temps."
+    },
+    {
+     "de": "Wodurch unterscheiden Sie sich von der Konkurrenz?",
+     "fr": "En quoi vous distinguez-vous de la concurrence ?"
+    }
+   ],
+   "drills": [
+    {
+     "de": "Wodurch unterscheiden Sie ___ von anderen?",
+     "answer": "sich",
+     "options": [
+      "sich",
+      "Sie",
+      "Ihnen"
+     ],
+     "fr": "En quoi vous distinguez-vous des autres ?"
+    },
+    {
+     "de": "Im Unterschied ___ Wettbewerbern …",
+     "answer": "zu den",
+     "options": [
+      "zu den",
+      "mit den",
+      "von den"
+     ],
+     "fr": "Contrairement aux concurrents…",
+     "why": "im Unterschied zu + datif."
+    },
+    {
+     "de": "Der Nutzen ___ in der Flexibilität.",
+     "answer": "liegt",
+     "options": [
+      "liegt",
+      "legt",
+      "lag an"
+     ],
+     "fr": "L'avantage réside dans la flexibilité."
+    },
+    {
+     "de": "Wir bieten eine ___ Lösung. (sur mesure)",
+     "answer": "maßgeschneiderte",
+     "options": [
+      "maßgeschneiderte",
+      "maßgeschneiderter",
+      "maßgeschneidert"
+     ],
+     "fr": "Nous proposons une solution sur mesure."
+    }
+   ]
+  },
+  {
+   "id": "u38l3",
+   "title": "Conclure l'accord",
+   "tip": {
+    "title": "Le vocabulaire du contrat",
+    "body": "<p><span class=\"de\">sich einigen auf</span> (se mettre d'accord sur) : <span class=\"de\">Wir haben uns auf zwei Jahre geeinigt.</span></p><p><span class=\"de\">verbindlich</span> (ferme) / <span class=\"de\">unverbindlich</span> (sans engagement), <span class=\"de\">kündbar</span> (résiliable), <span class=\"de\">die Laufzeit</span> (la durée).</p>"
+   },
+   "words": [
+    {
+     "de": "Vereinbarung",
+     "art": "die",
+     "fr": "l'accord / la convention",
+     "pl": "die Vereinbarungen",
+     "ex": "Die Vereinbarung ist unterschrieben.",
+     "exfr": "La convention est signée."
+    },
+    {
+     "de": "Unterschrift",
+     "art": "die",
+     "fr": "la signature",
+     "ex": "Hier fehlt noch Ihre Unterschrift.",
+     "exfr": "Il manque encore votre signature ici."
+    },
+    {
+     "de": "verbindlich",
+     "fr": "ferme / contraignant",
+     "ex": "Die Bestellung ist verbindlich.",
+     "exfr": "La commande est ferme."
+    },
+    {
+     "de": "unverbindlich",
+     "fr": "sans engagement",
+     "ex": "Das Gespräch ist unverbindlich.",
+     "exfr": "L'entretien est sans engagement."
+    },
+    {
+     "de": "festlegen",
+     "fr": "fixer / définir",
+     "ex": "Wir legen den Preis morgen fest.",
+     "exfr": "Nous fixons le prix demain."
+    },
+    {
+     "de": "Laufzeit",
+     "art": "die",
+     "fr": "la durée (contrat)",
+     "ex": "Die Laufzeit beträgt drei Jahre.",
+     "exfr": "La durée est de trois ans."
+    },
+    {
+     "de": "verlängern",
+     "fr": "prolonger",
+     "ex": "Können wir den Vertrag verlängern?",
+     "exfr": "Pouvons-nous prolonger le contrat ?"
+    },
+    {
+     "de": "sich einigen",
+     "fr": "se mettre d'accord",
+     "ex": "Wir haben uns schnell geeinigt.",
+     "exfr": "Nous nous sommes vite mis d'accord."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Wir haben uns auf eine Laufzeit von zwei Jahren geeinigt.",
+     "fr": "Nous nous sommes mis d'accord sur une durée de deux ans."
+    },
+    {
+     "de": "Das Angebot ist bis Ende Monat unverbindlich.",
+     "fr": "L'offre est sans engagement jusqu'à la fin du mois."
+    },
+    {
+     "de": "Der Vertrag ist jederzeit mit drei Monaten Frist kündbar.",
+     "fr": "Le contrat est résiliable à tout moment avec un préavis de trois mois."
+    },
+    {
+     "de": "Sobald wir Ihre Unterschrift haben, legen wir los.",
+     "fr": "Dès que nous avons votre signature, nous démarrons."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Wir haben uns ___ den Preis geeinigt.",
+     "answer": "auf",
+     "options": [
+      "auf",
+      "über",
+      "für"
+     ],
+     "fr": "Nous nous sommes mis d'accord sur le prix."
+    },
+    {
+     "de": "Der Vertrag wird um ein Jahr ___.",
+     "answer": "verlängert",
+     "options": [
+      "verlängert",
+      "geverlängert",
+      "verlängern"
+     ],
+     "fr": "Le contrat est prolongé d'un an."
+    },
+    {
+     "de": "Das Angebot ist ___. (sans engagement)",
+     "answer": "unverbindlich",
+     "options": [
+      "unverbindlich",
+      "verbindlich",
+      "kündbar"
+     ]
+    },
+    {
+     "de": "Wir ___ die Details morgen fest.",
+     "answer": "legen",
+     "options": [
+      "legen",
+      "liegen",
+      "legt"
+     ],
+     "fr": "Nous fixons les détails demain."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Signature",
+  "context": "Dernière discussion avant la signature d'un mandat.",
+  "lines": [
+   {
+    "who": "Herr Meier",
+    "de": "Ihr Angebot ist interessant, aber Ihr Wettbewerber ist günstiger.",
+    "fr": "Votre offre est intéressante, mais votre concurrent est moins cher."
+   },
+   {
+    "who": "Thomas",
+    "de": "Das kann ich nachvollziehen. Im Unterschied zu ihm ist bei uns die Compliance-Unterstützung inklusive.",
+    "fr": "Je le comprends. Contrairement à lui, chez nous le soutien compliance est inclus."
+   },
+   {
+    "who": "Herr Meier",
+    "de": "Und wenn ich nach einem Jahr kündigen möchte?",
+    "fr": "Et si je veux résilier après un an ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Der Vertrag ist jederzeit mit drei Monaten Frist kündbar.",
+    "fr": "Le contrat est résiliable à tout moment avec un préavis de trois mois."
+   },
+   {
+    "who": "Herr Meier",
+    "de": "Gut, das überzeugt mich. Wo darf ich unterschreiben?",
+    "fr": "Bien, cela me convainc. Où dois-je signer ?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quelle objection fait M. Meier ?",
+    "options": [
+     "Le concurrent est moins cher",
+     "Le contrat est trop long",
+     "Il n'a pas besoin du service"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quel argument utilise Thomas ?",
+    "options": [
+     "Le soutien compliance est inclus",
+     "Une remise de 50 %",
+     "Un cadeau de bienvenue"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Que décide M. Meier ?",
+    "options": [
+     "Il signe",
+     "Il refuse",
+     "Il demande un délai"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

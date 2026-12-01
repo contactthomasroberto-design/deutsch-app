@@ -1,0 +1,444 @@
+{
+ "id": "u31",
+ "level": "B1",
+ "title": "Rétrospective de marché",
+ "desc": "Plus-que-parfait, prétérit écrit, nachdem",
+ "lessons": [
+  {
+   "id": "u31l1",
+   "title": "Après que, avant que",
+   "tip": {
+    "title": "Le plus-que-parfait et nachdem",
+    "body": "<p>Plus-que-parfait : <span class=\"de\">hatte / war</span> + participe : <span class=\"de\">Ich hatte gegessen.</span> (J'avais mangé.)</p><p>Avec <span class=\"de\">nachdem</span> (après que), on recule d'un temps : action antérieure au plus-que-parfait, puis la suite au prétérit ou au Perfekt.</p><p><span class=\"de\">Nachdem die SNB die Zinsen gesenkt hatte, stiegen die Aktien.</span></p><p>Autres conjonctions de temps (verbe à la fin) : <span class=\"de\">bevor, seitdem, sobald, bis</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "nachdem",
+     "fr": "après que",
+     "ex": "Nachdem ich gegessen hatte, bin ich gegangen.",
+     "exfr": "Après avoir mangé, je suis parti."
+    },
+    {
+     "de": "bevor",
+     "fr": "avant que / avant de",
+     "ex": "Bevor ich gehe, rufe ich dich an.",
+     "exfr": "Avant de partir, je t'appelle."
+    },
+    {
+     "de": "seitdem",
+     "fr": "depuis que",
+     "ex": "Seitdem ich in Lausanne wohne, fahre ich Zug.",
+     "exfr": "Depuis que j'habite à Lausanne, je prends le train."
+    },
+    {
+     "de": "sobald",
+     "fr": "dès que",
+     "ex": "Sobald ich Zeit habe, melde ich mich.",
+     "exfr": "Dès que j'ai le temps, je te fais signe."
+    },
+    {
+     "de": "bis",
+     "fr": "jusqu'à ce que",
+     "ex": "Warte, bis ich fertig bin.",
+     "exfr": "Attends que j'aie fini."
+    },
+    {
+     "de": "Krise",
+     "art": "die",
+     "fr": "la crise",
+     "pl": "die Krisen",
+     "ex": "Die Krise hat viele Firmen getroffen.",
+     "exfr": "La crise a touché beaucoup d'entreprises."
+    },
+    {
+     "de": "Einbruch",
+     "art": "der",
+     "fr": "l'effondrement / la chute",
+     "ex": "Der Einbruch der Börse war dramatisch.",
+     "exfr": "L'effondrement de la Bourse a été spectaculaire."
+    },
+    {
+     "de": "sich erholen",
+     "fr": "se redresser / se remettre",
+     "ex": "Der Markt hat sich schnell erholt.",
+     "exfr": "Le marché s'est vite redressé."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Nachdem die Zentralbank die Zinsen erhöht hatte, fielen die Aktien.",
+     "fr": "Après que la banque centrale eut relevé ses taux, les actions ont chuté."
+    },
+    {
+     "de": "Bevor die Krise kam, waren die Märkte sehr optimistisch.",
+     "fr": "Avant l'arrivée de la crise, les marchés étaient très optimistes."
+    },
+    {
+     "de": "Seitdem sich die Wirtschaft erholt hat, steigen die Kurse.",
+     "fr": "Depuis que l'économie s'est redressée, les cours montent."
+    },
+    {
+     "de": "Sobald die Inflation sinkt, wird die SNB die Zinsen senken.",
+     "fr": "Dès que l'inflation baissera, la BNS baissera ses taux."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Nachdem er gegessen ___, ging er.",
+     "answer": "hatte",
+     "options": [
+      "hatte",
+      "hat",
+      "ist"
+     ],
+     "fr": "Après avoir mangé, il est parti.",
+     "why": "Plus-que-parfait : hatte + participe."
+    },
+    {
+     "de": "Nachdem sie angekommen ___, rief sie an.",
+     "answer": "war",
+     "options": [
+      "war",
+      "hatte",
+      "ist"
+     ],
+     "fr": "Après être arrivée, elle a appelé.",
+     "why": "ankommen → sein : war."
+    },
+    {
+     "de": "___ ich gehe, rufe ich dich an.",
+     "answer": "Bevor",
+     "options": [
+      "Bevor",
+      "Nachdem",
+      "Seitdem"
+     ],
+     "fr": "Avant de partir, je t'appelle."
+    },
+    {
+     "de": "Der Markt hat sich ___.",
+     "answer": "erholt",
+     "options": [
+      "erholt",
+      "geerholt",
+      "erholen"
+     ],
+     "fr": "Le marché s'est redressé.",
+     "why": "Préfixe er- : pas de ge-."
+    }
+   ]
+  },
+  {
+   "id": "u31l2",
+   "title": "Le prétérit des journaux",
+   "tip": {
+    "title": "Le prétérit à l'écrit",
+    "body": "<p>Dans les articles et les rapports, on raconte au <b>prétérit</b>. Réguliers : radical + <b>-te</b> (<span class=\"de\">senken → senkte</span>). Irréguliers à connaître :</p><table><tr><th>infinitif</th><th>prétérit</th></tr><tr><td>steigen</td><td>stieg</td></tr><tr><td>fallen</td><td>fiel</td></tr><tr><td>beginnen</td><td>begann</td></tr><tr><td>kommen</td><td>kam</td></tr><tr><td>geben (es gibt)</td><td>gab</td></tr><tr><td>bleiben</td><td>blieb</td></tr><tr><td>liegen</td><td>lag</td></tr><tr><td>schließen</td><td>schloss</td></tr></table>"
+   },
+   "words": [
+    {
+     "de": "stieg",
+     "fr": "monta / a monté",
+     "ex": "Der Kurs stieg um drei Prozent.",
+     "exfr": "Le cours a monté de trois pour cent."
+    },
+    {
+     "de": "fiel",
+     "fr": "baissa / a chuté",
+     "ex": "Der Dollar fiel stark.",
+     "exfr": "Le dollar a fortement baissé."
+    },
+    {
+     "de": "begann",
+     "fr": "commença",
+     "ex": "Die Krise begann im Herbst.",
+     "exfr": "La crise a commencé à l'automne."
+    },
+    {
+     "de": "kam",
+     "fr": "vint / arriva",
+     "ex": "Dann kam die Pandemie.",
+     "exfr": "Puis la pandémie est arrivée."
+    },
+    {
+     "de": "gab",
+     "fr": "il y avait / donna",
+     "ex": "Es gab viele Probleme.",
+     "exfr": "Il y avait beaucoup de problèmes."
+    },
+    {
+     "de": "blieb",
+     "fr": "resta",
+     "ex": "Die Inflation blieb hoch.",
+     "exfr": "L'inflation est restée élevée."
+    },
+    {
+     "de": "lag",
+     "fr": "se situait",
+     "ex": "Der Gewinn lag bei zwei Millionen.",
+     "exfr": "Le bénéfice se situait à deux millions."
+    },
+    {
+     "de": "schloss",
+     "fr": "clôtura / ferma",
+     "ex": "Der SMI schloss im Plus.",
+     "exfr": "Le SMI a clôturé en hausse."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Im März fielen die Kurse um zwanzig Prozent.",
+     "fr": "En mars, les cours ont chuté de vingt pour cent."
+    },
+    {
+     "de": "Danach stiegen sie wieder.",
+     "fr": "Ensuite, ils sont remontés."
+    },
+    {
+     "de": "Es gab große Unsicherheit an den Märkten.",
+     "fr": "Il y avait une grande incertitude sur les marchés."
+    },
+    {
+     "de": "Der SMI schloss am Freitag bei 12 000 Punkten.",
+     "fr": "Le SMI a clôturé vendredi à 12 000 points."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Gestern ___ der Kurs um 2 %. (steigen)",
+     "answer": "stieg",
+     "options": [
+      "stieg",
+      "steigte",
+      "stiegt"
+     ],
+     "fr": "Hier, le cours a monté de 2 %."
+    },
+    {
+     "de": "Die Aktien ___ stark. (fallen)",
+     "answer": "fielen",
+     "options": [
+      "fielen",
+      "fallten",
+      "fiel"
+     ],
+     "fr": "Les actions ont fortement baissé.",
+     "why": "Pluriel : fielen."
+    },
+    {
+     "de": "Die Krise ___ 2008. (beginnen)",
+     "answer": "begann",
+     "options": [
+      "begann",
+      "beginnte",
+      "begonnen"
+     ],
+     "fr": "La crise a commencé en 2008."
+    },
+    {
+     "de": "Es ___ viele Probleme. (geben)",
+     "answer": "gab",
+     "options": [
+      "gab",
+      "gebte",
+      "gegeben"
+     ],
+     "fr": "Il y avait beaucoup de problèmes."
+    }
+   ]
+  },
+  {
+   "id": "u31l3",
+   "title": "Bilan de l'année",
+   "tip": {
+    "title": "Vocabulaire macro",
+    "body": "<p>La Banque nationale suisse s'appelle <span class=\"de\">die Schweizerische Nationalbank (SNB)</span>. Son <span class=\"de\">Leitzins</span> (taux directeur) influence le franc et les taux hypothécaires.</p><p>Formule utile : <span class=\"de\">Im Rückblick …</span> (rétrospectivement…).</p>"
+   },
+   "words": [
+    {
+     "de": "Rückblick",
+     "art": "der",
+     "fr": "la rétrospective",
+     "ex": "Hier ist unser Rückblick auf das Jahr.",
+     "exfr": "Voici notre rétrospective de l'année."
+    },
+    {
+     "de": "Zentralbank",
+     "art": "die",
+     "fr": "la banque centrale",
+     "pl": "die Zentralbanken",
+     "ex": "Die Zentralbank hat schnell reagiert.",
+     "exfr": "La banque centrale a réagi vite."
+    },
+    {
+     "de": "Leitzins",
+     "art": "der",
+     "fr": "le taux directeur",
+     "ex": "Der Leitzins liegt bei einem Prozent.",
+     "exfr": "Le taux directeur est de un pour cent."
+    },
+    {
+     "de": "Rezession",
+     "art": "die",
+     "fr": "la récession",
+     "ex": "Droht eine Rezession?",
+     "exfr": "Une récession menace-t-elle ?"
+    },
+    {
+     "de": "Unsicherheit",
+     "art": "die",
+     "fr": "l'incertitude",
+     "ex": "Die Unsicherheit ist groß.",
+     "exfr": "L'incertitude est grande."
+    },
+    {
+     "de": "Erholung",
+     "art": "die",
+     "fr": "la reprise",
+     "ex": "Die Erholung war schnell.",
+     "exfr": "La reprise a été rapide."
+    },
+    {
+     "de": "Volatilität",
+     "art": "die",
+     "fr": "la volatilité",
+     "ex": "Die Volatilität ist gestiegen.",
+     "exfr": "La volatilité a augmenté."
+    },
+    {
+     "de": "Anleger",
+     "art": "der",
+     "fr": "l'investisseur",
+     "ex": "Viele Anleger sind nervös.",
+     "exfr": "Beaucoup d'investisseurs sont nerveux."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Im Rückblick war 2022 ein schwieriges Jahr für Anleger.",
+     "fr": "Rétrospectivement, 2022 a été une année difficile pour les investisseurs."
+    },
+    {
+     "de": "Nachdem die Zentralbanken den Leitzins erhöht hatten, stieg die Volatilität.",
+     "fr": "Après que les banques centrales eurent relevé leurs taux directeurs, la volatilité a augmenté."
+    },
+    {
+     "de": "Viele Anleger befürchteten eine Rezession.",
+     "fr": "Beaucoup d'investisseurs craignaient une récession."
+    },
+    {
+     "de": "Die Erholung begann im Herbst.",
+     "fr": "La reprise a commencé à l'automne."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Die Anleger ___ nervös. (prétérit de sein)",
+     "answer": "waren",
+     "options": [
+      "waren",
+      "wurden",
+      "sind"
+     ],
+     "fr": "Les investisseurs étaient nerveux."
+    },
+    {
+     "de": "Nachdem die SNB die Zinsen gesenkt ___, stiegen die Aktien.",
+     "answer": "hatte",
+     "options": [
+      "hatte",
+      "war",
+      "hat"
+     ],
+     "fr": "Après que la BNS eut baissé ses taux, les actions ont monté."
+    },
+    {
+     "de": "___ Leitzins",
+     "answer": "der",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "fr": "le taux directeur",
+     "why": "der Zins → der Leitzins."
+    },
+    {
+     "de": "Die Volatilität ___ im März. (steigen)",
+     "answer": "stieg",
+     "options": [
+      "stieg",
+      "steigte",
+      "stiegt"
+     ],
+     "fr": "La volatilité a augmenté en mars."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Bilan de l'année",
+  "context": "Thomas présente la rétrospective annuelle au comité.",
+  "lines": [
+   {
+    "who": "Thomas",
+    "de": "Im Rückblick war das Jahr in zwei Phasen geteilt.",
+    "fr": "Rétrospectivement, l'année s'est déroulée en deux phases."
+   },
+   {
+    "who": "Thomas",
+    "de": "Bis Juni blieb die Inflation hoch, und die Märkte fielen.",
+    "fr": "Jusqu'en juin, l'inflation est restée élevée et les marchés ont baissé."
+   },
+   {
+    "who": "Herr Brunner",
+    "de": "Und was passierte danach?",
+    "fr": "Et que s'est-il passé ensuite ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Nachdem die SNB den Leitzins gesenkt hatte, begann eine starke Erholung.",
+    "fr": "Après que la BNS eut baissé son taux directeur, une forte reprise a commencé."
+   },
+   {
+    "who": "Herr Brunner",
+    "de": "Und unsere Portfolios?",
+    "fr": "Et nos portefeuilles ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Sie schlossen das Jahr mit einem Plus von fünf Prozent.",
+    "fr": "Ils ont clôturé l'année en hausse de cinq pour cent."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Que s'est-il passé jusqu'en juin ?",
+    "options": [
+     "L'inflation est restée élevée et les marchés ont baissé",
+     "Les marchés ont fortement monté",
+     "La BNS a relevé ses taux"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Qu'est-ce qui a déclenché la reprise ?",
+    "options": [
+     "La baisse du taux directeur de la BNS",
+     "De bons résultats d'entreprises",
+     "La fin de la guerre"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Comment ont fini les portefeuilles ?",
+    "options": [
+     "En hausse de 5 %",
+     "En baisse de 5 %",
+     "Stables"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,457 @@
+{
+ "id": "u44",
+ "level": "B2",
+ "title": "L'entretien final",
+ "desc": "Parcours, questions difficiles, suite du processus",
+ "lessons": [
+  {
+   "id": "u44l1",
+   "title": "Raconter son parcours",
+   "tip": {
+    "title": "Se vendre en allemand",
+    "body": "<p>Structure d'une présentation de 2 minutes : parcours (<span class=\"de\">Werdegang</span>), spécialité (<span class=\"de\">Schwerpunkt</span>), compétences (<span class=\"de\">Kenntnisse</span>), motivation.</p><p>Niveaux de langue sur un CV : <span class=\"de\">Muttersprache</span>, <span class=\"de\">verhandlungssicher</span> (niveau professionnel), <span class=\"de\">fließend</span>, <span class=\"de\">gute Kenntnisse</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "Werdegang",
+     "art": "der",
+     "fr": "le parcours",
+     "ex": "Darf ich Ihnen meinen Werdegang schildern?",
+     "exfr": "Puis-je vous décrire mon parcours ?"
+    },
+    {
+     "de": "Motivation",
+     "art": "die",
+     "fr": "la motivation",
+     "ex": "Was ist Ihre Motivation?",
+     "exfr": "Quelle est votre motivation ?"
+    },
+    {
+     "de": "sich identifizieren",
+     "fr": "s'identifier",
+     "ex": "Ich identifiziere mich mit Ihren Werten.",
+     "exfr": "Je m'identifie à vos valeurs."
+    },
+    {
+     "de": "Schwerpunkt",
+     "art": "der",
+     "fr": "la spécialité / le point fort",
+     "pl": "die Schwerpunkte",
+     "ex": "Mein Schwerpunkt ist die Fondsanalyse.",
+     "exfr": "Ma spécialité est l'analyse de fonds."
+    },
+    {
+     "de": "Kenntnisse",
+     "art": "die",
+     "fr": "les connaissances",
+     "plonly": true,
+     "note": "toujours au pluriel",
+     "ex": "Ich habe gute Excel-Kenntnisse.",
+     "exfr": "J'ai de bonnes connaissances d'Excel."
+    },
+    {
+     "de": "fließend",
+     "fr": "couramment",
+     "ex": "Ich spreche fließend Englisch.",
+     "exfr": "Je parle couramment anglais."
+    },
+    {
+     "de": "verhandlungssicher",
+     "fr": "niveau professionnel (langue)",
+     "ex": "Sie spricht verhandlungssicher Deutsch.",
+     "exfr": "Elle parle allemand à un niveau professionnel."
+    },
+    {
+     "de": "Leidenschaft",
+     "art": "die",
+     "fr": "la passion",
+     "ex": "Finanzen sind meine Leidenschaft.",
+     "exfr": "La finance est ma passion."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Darf ich Ihnen kurz meinen Werdegang schildern?",
+     "fr": "Puis-je vous décrire brièvement mon parcours ?"
+    },
+    {
+     "de": "Mein Schwerpunkt liegt auf der Analyse von Fonds.",
+     "fr": "Ma spécialité est l'analyse de fonds."
+    },
+    {
+     "de": "Ich spreche Französisch als Muttersprache, Englisch fließend und Deutsch auf B2-Niveau.",
+     "fr": "Je parle français (langue maternelle), anglais couramment et allemand niveau B2."
+    },
+    {
+     "de": "Finanzmärkte sind meine Leidenschaft.",
+     "fr": "Les marchés financiers sont ma passion."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Mein Schwerpunkt liegt ___ der Analyse.",
+     "answer": "auf",
+     "options": [
+      "auf",
+      "in",
+      "an"
+     ],
+     "fr": "Ma spécialité est l'analyse."
+    },
+    {
+     "de": "Ich spreche Englisch ___. (couramment)",
+     "answer": "fließend",
+     "options": [
+      "fließend",
+      "flüssig sein",
+      "fliegend"
+     ]
+    },
+    {
+     "de": "Ich identifiziere mich ___ Ihren Werten.",
+     "answer": "mit",
+     "options": [
+      "mit",
+      "zu",
+      "an"
+     ],
+     "fr": "Je m'identifie à vos valeurs."
+    },
+    {
+     "de": "Darf ich ___ meinen Werdegang schildern?",
+     "answer": "Ihnen",
+     "options": [
+      "Ihnen",
+      "Sie",
+      "Ihr"
+     ],
+     "fr": "Puis-je vous décrire mon parcours ?",
+     "why": "schildern + datif (à qui)."
+    }
+   ]
+  },
+  {
+   "id": "u44l2",
+   "title": "Les questions difficiles",
+   "tip": {
+    "title": "Transformer une faiblesse",
+    "body": "<p>Parler d'un échec : ce qui s'est passé, ce que tu en as tiré (<span class=\"de\">die Erkenntnis</span>), ce que tu fais différemment.</p><p><span class=\"de\">aus etwas lernen</span> : <span class=\"de\">Aus diesem Misserfolg habe ich gelernt, …</span></p><p><span class=\"de\">sich weiterentwickeln</span> (progresser) : <span class=\"de\">um mich weiterzuentwickeln</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "Lücke",
+     "art": "die",
+     "fr": "le trou / la lacune",
+     "pl": "die Lücken",
+     "ex": "Können Sie die Lücke im Lebenslauf erklären?",
+     "exfr": "Pouvez-vous expliquer le trou dans votre CV ?"
+    },
+    {
+     "de": "begründen",
+     "fr": "justifier",
+     "ex": "Wie begründen Sie Ihre Entscheidung?",
+     "exfr": "Comment justifiez-vous votre décision ?"
+    },
+    {
+     "de": "Misserfolg",
+     "art": "der",
+     "fr": "l'échec",
+     "ex": "Ein Misserfolg ist auch eine Chance.",
+     "exfr": "Un échec est aussi une opportunité."
+    },
+    {
+     "de": "Erkenntnis",
+     "art": "die",
+     "fr": "l'enseignement / la prise de conscience",
+     "pl": "die Erkenntnisse",
+     "ex": "Das war eine wichtige Erkenntnis.",
+     "exfr": "Ce fut un enseignement important."
+    },
+    {
+     "de": "Weiterentwicklung",
+     "art": "die",
+     "fr": "le développement (personnel)",
+     "ex": "Die Weiterentwicklung ist mir wichtig.",
+     "exfr": "Progresser est important pour moi."
+    },
+    {
+     "de": "Wechsel",
+     "art": "der",
+     "fr": "le changement",
+     "ex": "Warum wollen Sie einen Wechsel?",
+     "exfr": "Pourquoi voulez-vous changer ?"
+    },
+    {
+     "de": "Perspektive",
+     "art": "die",
+     "fr": "la perspective",
+     "pl": "die Perspektiven",
+     "ex": "Welche Perspektiven bietet die Stelle?",
+     "exfr": "Quelles perspectives offre le poste ?"
+    },
+    {
+     "de": "überzeugt",
+     "fr": "convaincu",
+     "ex": "Ich bin davon überzeugt.",
+     "exfr": "J'en suis convaincu."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Können Sie die Lücke in Ihrem Lebenslauf erklären?",
+     "fr": "Pouvez-vous expliquer le trou dans votre CV ?"
+    },
+    {
+     "de": "Aus diesem Misserfolg habe ich viel gelernt.",
+     "fr": "J'ai beaucoup appris de cet échec."
+    },
+    {
+     "de": "Ich suche einen Wechsel, um mich weiterzuentwickeln.",
+     "fr": "Je cherche un changement pour progresser."
+    },
+    {
+     "de": "Ich bin überzeugt, dass ich gut in Ihr Team passe.",
+     "fr": "Je suis convaincu de bien correspondre à votre équipe."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich habe ___ diesem Fehler gelernt.",
+     "answer": "aus",
+     "options": [
+      "aus",
+      "von",
+      "mit"
+     ],
+     "fr": "J'ai appris de cette erreur."
+    },
+    {
+     "de": "Ich bin ___, dass ich gut passe.",
+     "answer": "überzeugt",
+     "options": [
+      "überzeugt",
+      "überzeuge",
+      "überzeugen"
+     ],
+     "fr": "Je suis convaincu de bien convenir."
+    },
+    {
+     "de": "Wie begründen Sie ___ Wechsel?",
+     "answer": "Ihren",
+     "options": [
+      "Ihren",
+      "Ihr",
+      "Ihre"
+     ],
+     "fr": "Comment justifiez-vous votre changement ?",
+     "why": "der Wechsel → accusatif : Ihren."
+    },
+    {
+     "de": "Ich suche eine neue Stelle, um mich ___.",
+     "answer": "weiterzuentwickeln",
+     "options": [
+      "weiterzuentwickeln",
+      "zu weiterentwickeln",
+      "weiterentwickeln"
+     ],
+     "fr": "Je cherche un nouveau poste pour progresser.",
+     "why": "Séparable : weiter-zu-entwickeln."
+    }
+   ]
+  },
+  {
+   "id": "u44l3",
+   "title": "La suite du processus",
+   "tip": {
+    "title": "Après l'entretien",
+    "body": "<p>Questions à poser : <span class=\"de\">Wie sieht der weitere Ablauf aus?</span>, <span class=\"de\">Wann kann ich mit einer Rückmeldung rechnen?</span></p><p>En Suisse : <span class=\"de\">die Probezeit</span> (période d'essai) dure généralement 1 à 3 mois ; <span class=\"de\">der Eintritt</span> = la date d'entrée en fonction.</p>"
+   },
+   "words": [
+    {
+     "de": "Ablauf",
+     "art": "der",
+     "fr": "le déroulement",
+     "ex": "Wie ist der Ablauf?",
+     "exfr": "Comment ça se déroule ?"
+    },
+    {
+     "de": "Eintritt",
+     "art": "der",
+     "fr": "l'entrée en fonction",
+     "ex": "Der Eintritt ist am 1. März.",
+     "exfr": "L'entrée en fonction est le 1er mars."
+    },
+    {
+     "de": "Probezeit",
+     "art": "die",
+     "fr": "la période d'essai",
+     "ex": "Die Probezeit dauert drei Monate.",
+     "exfr": "La période d'essai dure trois mois."
+    },
+    {
+     "de": "Arbeitsvertrag",
+     "art": "der",
+     "fr": "le contrat de travail",
+     "pl": "die Arbeitsverträge",
+     "ex": "Ich habe den Arbeitsvertrag unterschrieben.",
+     "exfr": "J'ai signé le contrat de travail."
+    },
+    {
+     "de": "Zusage",
+     "art": "die",
+     "fr": "la réponse positive",
+     "pl": "die Zusagen",
+     "ex": "Ich habe eine Zusage bekommen!",
+     "exfr": "J'ai reçu une réponse positive !"
+    },
+    {
+     "de": "Absage",
+     "art": "die",
+     "fr": "le refus",
+     "pl": "die Absagen",
+     "ex": "Leider habe ich eine Absage bekommen.",
+     "exfr": "Malheureusement, j'ai reçu un refus."
+    },
+    {
+     "de": "nachhaken",
+     "fr": "relancer",
+     "ex": "Ich hake nächste Woche nach.",
+     "exfr": "Je relance la semaine prochaine."
+    },
+    {
+     "de": "Folgetermin",
+     "art": "der",
+     "fr": "le rendez-vous suivant",
+     "ex": "Wir vereinbaren einen Folgetermin.",
+     "exfr": "Nous fixons un prochain rendez-vous."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Wie sieht der weitere Ablauf aus?",
+     "fr": "Comment se déroule la suite ?"
+    },
+    {
+     "de": "Der Eintritt wäre am 1. März möglich.",
+     "fr": "L'entrée en fonction serait possible le 1er mars."
+    },
+    {
+     "de": "Die Probezeit beträgt drei Monate.",
+     "fr": "La période d'essai est de trois mois."
+    },
+    {
+     "de": "Wir freuen uns, Ihnen eine Zusage geben zu können!",
+     "fr": "Nous avons le plaisir de vous donner une réponse positive !"
+    }
+   ],
+   "drills": [
+    {
+     "de": "Wie sieht der weitere Ablauf ___?",
+     "answer": "aus",
+     "options": [
+      "aus",
+      "an",
+      "nach"
+     ],
+     "fr": "Comment se déroule la suite ?",
+     "why": "aussehen."
+    },
+    {
+     "de": "Die Probezeit ___ drei Monate.",
+     "answer": "beträgt",
+     "options": [
+      "beträgt",
+      "betragt",
+      "betragen"
+     ],
+     "fr": "La période d'essai est de trois mois."
+    },
+    {
+     "de": "Wir freuen uns, Ihnen eine Zusage ___ können.",
+     "answer": "geben zu",
+     "options": [
+      "geben zu",
+      "zu geben",
+      "geben"
+     ],
+     "fr": "Nous sommes heureux de pouvoir vous donner une réponse positive.",
+     "why": "zu + infinitif : … geben zu können."
+    },
+    {
+     "de": "Ich habe leider eine ___ bekommen. (refus)",
+     "answer": "Absage",
+     "options": [
+      "Absage",
+      "Zusage",
+      "Aussage"
+     ]
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "L'appel tant attendu",
+  "context": "Une semaine après l'entretien, la RH appelle Thomas.",
+  "lines": [
+   {
+    "who": "Frau Steiner",
+    "de": "Guten Tag, Herr Roberto. Hier ist Steiner von der Personalabteilung.",
+    "fr": "Bonjour, Monsieur Roberto. Ici Mme Steiner, du service du personnel."
+   },
+   {
+    "who": "Thomas",
+    "de": "Guten Tag, Frau Steiner! Schön, von Ihnen zu hören.",
+    "fr": "Bonjour, Madame Steiner ! Ravi d'avoir de vos nouvelles."
+   },
+   {
+    "who": "Frau Steiner",
+    "de": "Ich freue mich, Ihnen mitteilen zu können, dass wir Ihnen eine Zusage geben.",
+    "fr": "J'ai le plaisir de vous annoncer que nous retenons votre candidature."
+   },
+   {
+    "who": "Thomas",
+    "de": "Das ist eine tolle Nachricht! Vielen Dank! Wie sieht der weitere Ablauf aus?",
+    "fr": "C'est une excellente nouvelle ! Merci beaucoup ! Comment se passe la suite ?"
+   },
+   {
+    "who": "Frau Steiner",
+    "de": "Sie bekommen den Arbeitsvertrag per Post. Der Eintritt wäre am 1. Februar, mit drei Monaten Probezeit.",
+    "fr": "Vous recevrez le contrat de travail par la poste. L'entrée en fonction serait le 1er février, avec trois mois de période d'essai."
+   },
+   {
+    "who": "Thomas",
+    "de": "Perfekt. Ich freue mich sehr darauf!",
+    "fr": "Parfait. Je m'en réjouis beaucoup !"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quelle nouvelle reçoit Thomas ?",
+    "options": [
+     "Une réponse positive",
+     "Un refus",
+     "Un deuxième entretien"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Comment recevra-t-il le contrat ?",
+    "options": [
+     "Par la poste",
+     "Par e-mail",
+     "En main propre"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quand commencerait-il ?",
+    "options": [
+     "Le 1er février",
+     "Le 1er mars",
+     "Tout de suite"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

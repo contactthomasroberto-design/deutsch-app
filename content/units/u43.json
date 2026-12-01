@@ -1,0 +1,453 @@
+{
+ "id": "u43",
+ "level": "B2",
+ "title": "Culture d'entreprise",
+ "desc": "Small talk, codes suisses, réseautage",
+ "lessons": [
+  {
+   "id": "u43l1",
+   "title": "Le small talk",
+   "tip": {
+    "title": "Sujets de conversation",
+    "body": "<p>Sujets sûrs en Suisse : les vacances (<span class=\"de\">die Ferien</span>, mot suisse pour <span class=\"de\">der Urlaub</span>), la montagne, les lacs, le ski, l'apéro.</p><p>À éviter au début : le salaire, la politique, la religion.</p><p><span class=\"de\">gehen</span> + infinitif : <span class=\"de\">wandern gehen, essen gehen, Ski fahren gehen</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "Ferien",
+     "art": "die",
+     "fr": "les vacances (CH)",
+     "plonly": true,
+     "note": "toujours au pluriel",
+     "ex": "Wohin gehst du in die Ferien?",
+     "exfr": "Où pars-tu en vacances ?"
+    },
+    {
+     "de": "Ausflug",
+     "art": "der",
+     "fr": "l'excursion",
+     "pl": "die Ausflüge",
+     "ex": "Am Sonntag machen wir einen Ausflug.",
+     "exfr": "Dimanche, nous faisons une excursion."
+    },
+    {
+     "de": "wandern",
+     "fr": "randonner",
+     "ex": "Wir wandern gern in den Bergen.",
+     "exfr": "Nous aimons randonner en montagne."
+    },
+    {
+     "de": "Berge",
+     "art": "die",
+     "fr": "les montagnes",
+     "plonly": true,
+     "note": "toujours au pluriel",
+     "ex": "Die Berge sind wunderschön.",
+     "exfr": "Les montagnes sont magnifiques."
+    },
+    {
+     "de": "See",
+     "art": "der",
+     "fr": "le lac",
+     "pl": "die Seen",
+     "ex": "Im Sommer schwimmen wir im See.",
+     "exfr": "En été, nous nageons dans le lac."
+    },
+    {
+     "de": "Ski fahren",
+     "fr": "skier",
+     "ex": "Fährst du gern Ski?",
+     "exfr": "Tu aimes skier ?"
+    },
+    {
+     "de": "Apéro",
+     "art": "der",
+     "fr": "l'apéro",
+     "ex": "Nach der Arbeit gibt es einen Apéro.",
+     "exfr": "Après le travail, il y a un apéro."
+    },
+    {
+     "de": "anstoßen",
+     "fr": "trinquer",
+     "ex": "Lasst uns anstoßen!",
+     "exfr": "Trinquons !"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Wohin gehst du dieses Jahr in die Ferien?",
+     "fr": "Où pars-tu en vacances cette année ?"
+    },
+    {
+     "de": "Am Wochenende waren wir in den Bergen wandern.",
+     "fr": "Le week-end dernier, nous sommes allés randonner en montagne."
+    },
+    {
+     "de": "Nach der Sitzung gibt es einen kleinen Apéro.",
+     "fr": "Après la séance, il y a un petit apéro."
+    },
+    {
+     "de": "Lasst uns auf den Erfolg anstoßen!",
+     "fr": "Trinquons au succès !"
+    }
+   ],
+   "drills": [
+    {
+     "de": "Wir gehen in ___ Ferien.",
+     "answer": "die",
+     "options": [
+      "die",
+      "den",
+      "der"
+     ],
+     "fr": "Nous partons en vacances.",
+     "why": "die Ferien : pluriel."
+    },
+    {
+     "de": "Wir waren in den Bergen ___.",
+     "answer": "wandern",
+     "options": [
+      "wandern",
+      "gewandert",
+      "wandert"
+     ],
+     "fr": "Nous sommes allés randonner en montagne.",
+     "why": "gehen + infinitif."
+    },
+    {
+     "de": "Lasst uns ___ den Erfolg anstoßen!",
+     "answer": "auf",
+     "options": [
+      "auf",
+      "für",
+      "an"
+     ],
+     "fr": "Trinquons au succès !"
+    },
+    {
+     "de": "Im Winter fahre ich jedes Wochenende ___.",
+     "answer": "Ski",
+     "options": [
+      "Ski",
+      "Skis",
+      "Skier"
+     ],
+     "fr": "En hiver, je skie tous les week-ends."
+    }
+   ]
+  },
+  {
+   "id": "u43l2",
+   "title": "Les codes suisses",
+   "tip": {
+    "title": "La culture de travail en Suisse alémanique",
+    "body": "<p>Ponctualité stricte, hiérarchies plutôt plates, décisions par <span class=\"de\">Konsens</span>, communication polie mais directe sur le fond.</p><p>Le passage au <span class=\"de\">du</span> se propose (<span class=\"de\">Sollen wir uns duzen?</span>), souvent par la personne plus âgée ou plus haut placée.</p>"
+   },
+   "words": [
+    {
+     "de": "duzen",
+     "fr": "tutoyer",
+     "ex": "Sollen wir uns duzen?",
+     "exfr": "On se tutoie ?"
+    },
+    {
+     "de": "siezen",
+     "fr": "vouvoyer",
+     "ex": "Kunden siezen wir immer.",
+     "exfr": "Nous vouvoyons toujours les clients."
+    },
+    {
+     "de": "Hierarchie",
+     "art": "die",
+     "fr": "la hiérarchie",
+     "pl": "die Hierarchien",
+     "ex": "Die Hierarchie ist flach.",
+     "exfr": "La hiérarchie est plate."
+    },
+    {
+     "de": "flach",
+     "fr": "plat",
+     "ex": "Die Zinskurve ist flach.",
+     "exfr": "La courbe des taux est plate."
+    },
+    {
+     "de": "direkt",
+     "fr": "direct",
+     "ex": "Sie ist sehr direkt.",
+     "exfr": "Elle est très directe."
+    },
+    {
+     "de": "Pünktlichkeit",
+     "art": "die",
+     "fr": "la ponctualité",
+     "ex": "Pünktlichkeit ist wichtig.",
+     "exfr": "La ponctualité est importante."
+    },
+    {
+     "de": "zurückhaltend",
+     "fr": "réservé",
+     "ex": "Die Kollegen sind am Anfang zurückhaltend.",
+     "exfr": "Au début, les collègues sont réservés."
+    },
+    {
+     "de": "Konsens",
+     "art": "der",
+     "fr": "le consensus",
+     "ex": "Wir suchen einen Konsens.",
+     "exfr": "Nous cherchons un consensus."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Sollen wir uns duzen? Ich heiße Peter.",
+     "fr": "On se tutoie ? Je m'appelle Peter."
+    },
+    {
+     "de": "In vielen Schweizer Firmen sind die Hierarchien flach.",
+     "fr": "Dans beaucoup d'entreprises suisses, les hiérarchies sont plates."
+    },
+    {
+     "de": "Entscheidungen werden oft im Konsens getroffen.",
+     "fr": "Les décisions sont souvent prises par consensus."
+    },
+    {
+     "de": "Pünktlichkeit wird in der Schweiz sehr geschätzt.",
+     "fr": "La ponctualité est très appréciée en Suisse."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Sollen wir ___ duzen?",
+     "answer": "uns",
+     "options": [
+      "uns",
+      "sich",
+      "euch"
+     ],
+     "fr": "On se tutoie ?"
+    },
+    {
+     "de": "Entscheidungen werden im Konsens ___.",
+     "answer": "getroffen",
+     "options": [
+      "getroffen",
+      "getrifft",
+      "treffen"
+     ],
+     "fr": "Les décisions sont prises par consensus."
+    },
+    {
+     "de": "Pünktlichkeit wird sehr ___.",
+     "answer": "geschätzt",
+     "options": [
+      "geschätzt",
+      "geschätzen",
+      "schätzt"
+     ],
+     "fr": "La ponctualité est très appréciée."
+    },
+    {
+     "de": "Kunden ___ wir immer.",
+     "answer": "siezen",
+     "options": [
+      "siezen",
+      "duzen",
+      "sitzen"
+     ],
+     "fr": "Nous vouvoyons toujours les clients."
+    }
+   ]
+  },
+  {
+   "id": "u43l3",
+   "title": "Événements et réseau",
+   "tip": {
+    "title": "Le réseautage",
+    "body": "<p><span class=\"de\">einladen zu</span> + datif : <span class=\"de\">Er lädt uns zum Apéro ein.</span></p><p>Répondre à une invitation : <span class=\"de\">zusagen</span> (confirmer) / <span class=\"de\">absagen</span> (décliner).</p><p><span class=\"de\">sich vernetzen</span> (se connecter, réseauter) : <span class=\"de\">Sollen wir uns auf LinkedIn vernetzen?</span></p>"
+   },
+   "words": [
+    {
+     "de": "Veranstaltung",
+     "art": "die",
+     "fr": "l'événement",
+     "pl": "die Veranstaltungen",
+     "ex": "Die Veranstaltung findet in Zürich statt.",
+     "exfr": "L'événement a lieu à Zurich."
+    },
+    {
+     "de": "Gastgeber",
+     "art": "der",
+     "fr": "l'hôte",
+     "ex": "Der Gastgeber begrüßt die Gäste.",
+     "exfr": "L'hôte accueille les invités."
+    },
+    {
+     "de": "einladen",
+     "fr": "inviter",
+     "ex": "Ich lade dich zum Essen ein.",
+     "exfr": "Je t'invite à manger."
+    },
+    {
+     "de": "Einladung",
+     "art": "die",
+     "fr": "l'invitation",
+     "pl": "die Einladungen",
+     "ex": "Danke für die Einladung!",
+     "exfr": "Merci pour l'invitation !"
+    },
+    {
+     "de": "Visitenkarte",
+     "art": "die",
+     "fr": "la carte de visite",
+     "pl": "die Visitenkarten",
+     "ex": "Hier ist meine Visitenkarte.",
+     "exfr": "Voici ma carte de visite."
+    },
+    {
+     "de": "sich vernetzen",
+     "fr": "réseauter / se connecter",
+     "ex": "Wir sollten uns vernetzen.",
+     "exfr": "Nous devrions nous connecter."
+    },
+    {
+     "de": "Kontakt",
+     "art": "der",
+     "fr": "le contact",
+     "pl": "die Kontakte",
+     "ex": "Ich habe viele neue Kontakte.",
+     "exfr": "J'ai beaucoup de nouveaux contacts."
+    },
+    {
+     "de": "zusagen",
+     "fr": "confirmer (sa présence)",
+     "ex": "Ich habe für Freitag zugesagt.",
+     "exfr": "J'ai confirmé pour vendredi."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Vielen Dank für die Einladung!",
+     "fr": "Merci beaucoup pour l'invitation !"
+    },
+    {
+     "de": "Darf ich Ihnen meine Visitenkarte geben?",
+     "fr": "Puis-je vous donner ma carte de visite ?"
+    },
+    {
+     "de": "Sollen wir uns auf LinkedIn vernetzen?",
+     "fr": "On se connecte sur LinkedIn ?"
+    },
+    {
+     "de": "Ich habe für die Veranstaltung zugesagt.",
+     "fr": "J'ai confirmé ma présence à l'événement."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Danke ___ die Einladung.",
+     "answer": "für",
+     "options": [
+      "für",
+      "auf",
+      "zu"
+     ],
+     "fr": "Merci pour l'invitation."
+    },
+    {
+     "de": "Ich habe ___. (confirmé ma présence)",
+     "answer": "zugesagt",
+     "options": [
+      "zugesagt",
+      "gezusagt",
+      "zusagt"
+     ]
+    },
+    {
+     "de": "Sollen wir uns auf LinkedIn ___?",
+     "answer": "vernetzen",
+     "options": [
+      "vernetzen",
+      "vernetzt",
+      "netzen"
+     ],
+     "fr": "On se connecte sur LinkedIn ?"
+    },
+    {
+     "de": "Er lädt uns ___ Apéro ein.",
+     "answer": "zum",
+     "options": [
+      "zum",
+      "zur",
+      "beim"
+     ],
+     "fr": "Il nous invite à l'apéro.",
+     "why": "einladen zu + datif."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Apéro après une conférence",
+  "context": "Thomas rencontre une gérante lors d'un apéro à Zurich.",
+  "lines": [
+   {
+    "who": "Frau Steiner",
+    "de": "Grüezi! Sie waren auch an der Konferenz, oder?",
+    "fr": "Bonjour ! Vous étiez aussi à la conférence, n'est-ce pas ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Ja, genau. Der Vortrag über die Zinswende war sehr spannend.",
+    "fr": "Oui, exactement. L'exposé sur le retournement des taux était passionnant."
+   },
+   {
+    "who": "Frau Steiner",
+    "de": "Das finde ich auch. Wo arbeiten Sie?",
+    "fr": "Je trouve aussi. Où travaillez-vous ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Bei einem Dienstleister für unabhängige Vermögensverwalter in Genf. Darf ich Ihnen meine Visitenkarte geben?",
+    "fr": "Chez un prestataire pour gérants indépendants à Genève. Puis-je vous donner ma carte de visite ?"
+   },
+   {
+    "who": "Frau Steiner",
+    "de": "Gern. Sollen wir uns auch auf LinkedIn vernetzen?",
+    "fr": "Volontiers. On se connecte aussi sur LinkedIn ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Sehr gern! Und schöne Ferien, falls wir uns vorher nicht mehr sehen.",
+    "fr": "Avec plaisir ! Et bonnes vacances, si on ne se revoit pas d'ici là."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Où se rencontrent-ils ?",
+    "options": [
+     "À un apéro après une conférence",
+     "Au bureau",
+     "Dans le train"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quel exposé Thomas a-t-il aimé ?",
+    "options": [
+     "Celui sur le retournement des taux",
+     "Celui sur la compliance",
+     "Celui sur l'immobilier"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Comment restent-ils en contact ?",
+    "options": [
+     "Carte de visite et LinkedIn",
+     "Par téléphone",
+     "Ils ne restent pas en contact"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

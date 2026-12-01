@@ -185,6 +185,90 @@
    "file": "u30.json",
    "level": "B1",
    "title": "Argumenter"
+  },
+  {
+   "id": "u31",
+   "file": "u31.json",
+   "level": "B1",
+   "title": "Rétrospective de marché"
+  },
+  {
+   "id": "u32",
+   "file": "u32.json",
+   "level": "B1",
+   "title": "Lire la presse"
+  },
+  {
+   "id": "u33",
+   "file": "u33.json",
+   "level": "B1",
+   "title": "L'entretien d'embauche"
+  },
+  {
+   "id": "u34",
+   "file": "u34.json",
+   "level": "B1",
+   "title": "Langue administrative"
+  },
+  {
+   "id": "u35",
+   "file": "u35.json",
+   "level": "B1",
+   "title": "Téléphone et visio"
+  },
+  {
+   "id": "u36",
+   "file": "u36.json",
+   "level": "B1",
+   "title": "Comprendre le suisse allemand"
+  },
+  {
+   "id": "u37",
+   "file": "u37.json",
+   "level": "B2",
+   "title": "Présenter des résultats"
+  },
+  {
+   "id": "u38",
+   "file": "u38.json",
+   "level": "B2",
+   "title": "Négocier et convaincre"
+  },
+  {
+   "id": "u39",
+   "file": "u39.json",
+   "level": "B2",
+   "title": "La réglementation suisse"
+  },
+  {
+   "id": "u40",
+   "file": "u40.json",
+   "level": "B2",
+   "title": "Macro et marchés"
+  },
+  {
+   "id": "u41",
+   "file": "u41.json",
+   "level": "B2",
+   "title": "Rapports et mémos"
+  },
+  {
+   "id": "u42",
+   "file": "u42.json",
+   "level": "B2",
+   "title": "Nuances et expressions"
+  },
+  {
+   "id": "u43",
+   "file": "u43.json",
+   "level": "B2",
+   "title": "Culture d'entreprise"
+  },
+  {
+   "id": "u44",
+   "file": "u44.json",
+   "level": "B2",
+   "title": "L'entretien final"
   }
  ]
 }

@@ -1,0 +1,447 @@
+{
+ "id": "u40",
+ "level": "B2",
+ "title": "Macro et marchés",
+ "desc": "Politique monétaire, obligations, commentaire de marché",
+ "lessons": [
+  {
+   "id": "u40l1",
+   "title": "Politique monétaire",
+   "tip": {
+    "title": "Parler des banques centrales",
+    "body": "<p><span class=\"de\">straffen</span> (resserrer) ↔ <span class=\"de\">lockern</span> (assouplir). <span class=\"de\">die Zinswende</span> = le retournement du cycle de taux.</p><p><span class=\"de\">anstreben</span> = viser : <span class=\"de\">Die SNB strebt eine Teuerung zwischen 0 und 2 % an.</span></p><p>Les banques centrales : <span class=\"de\">die EZB</span> (BCE), <span class=\"de\">die Fed</span>, <span class=\"de\">die Bank of Japan</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "Geldpolitik",
+     "art": "die",
+     "fr": "la politique monétaire",
+     "ex": "Die Geldpolitik bleibt restriktiv.",
+     "exfr": "La politique monétaire reste restrictive."
+    },
+    {
+     "de": "Zinswende",
+     "art": "die",
+     "fr": "le retournement des taux",
+     "ex": "Die Zinswende ist da.",
+     "exfr": "Le retournement des taux est là."
+    },
+    {
+     "de": "straffen",
+     "fr": "resserrer",
+     "ex": "Die Fed hat die Geldpolitik gestrafft.",
+     "exfr": "La Fed a resserré sa politique monétaire."
+    },
+    {
+     "de": "lockern",
+     "fr": "assouplir",
+     "ex": "Die EZB könnte die Geldpolitik lockern.",
+     "exfr": "La BCE pourrait assouplir sa politique monétaire."
+    },
+    {
+     "de": "Kerninflation",
+     "art": "die",
+     "fr": "l'inflation sous-jacente",
+     "ex": "Die Kerninflation ist hartnäckig.",
+     "exfr": "L'inflation sous-jacente est tenace."
+    },
+    {
+     "de": "Inflationsziel",
+     "art": "das",
+     "fr": "l'objectif d'inflation",
+     "ex": "Das Inflationsziel liegt bei zwei Prozent.",
+     "exfr": "L'objectif d'inflation est de deux pour cent."
+    },
+    {
+     "de": "Notenbank",
+     "art": "die",
+     "fr": "la banque centrale (d'émission)",
+     "ex": "Die Notenbank interveniert am Devisenmarkt.",
+     "exfr": "La banque centrale intervient sur le marché des changes."
+    },
+    {
+     "de": "anstreben",
+     "fr": "viser",
+     "ex": "Wir streben ein Wachstum von fünf Prozent an.",
+     "exfr": "Nous visons une croissance de cinq pour cent."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Die Fed hat ihre Geldpolitik deutlich gestrafft.",
+     "fr": "La Fed a nettement resserré sa politique monétaire."
+    },
+    {
+     "de": "Die Kerninflation liegt noch über dem Inflationsziel.",
+     "fr": "L'inflation sous-jacente est encore supérieure à l'objectif."
+    },
+    {
+     "de": "Die SNB strebt eine Teuerung zwischen null und zwei Prozent an.",
+     "fr": "La BNS vise un renchérissement compris entre zéro et deux pour cent."
+    },
+    {
+     "de": "Viele erwarten, dass die EZB ihre Geldpolitik lockert.",
+     "fr": "Beaucoup s'attendent à ce que la BCE assouplisse sa politique monétaire."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Die Fed hat die Geldpolitik ___.",
+     "answer": "gestrafft",
+     "options": [
+      "gestrafft",
+      "gestraffen",
+      "straffte"
+     ],
+     "fr": "La Fed a resserré sa politique monétaire."
+    },
+    {
+     "de": "Die Inflation liegt ___ dem Ziel.",
+     "answer": "über",
+     "options": [
+      "über",
+      "auf",
+      "an"
+     ],
+     "fr": "L'inflation est au-dessus de l'objectif."
+    },
+    {
+     "de": "Die SNB strebt eine Teuerung ___ 0 und 2 % an.",
+     "answer": "zwischen",
+     "options": [
+      "zwischen",
+      "von",
+      "bei"
+     ],
+     "fr": "La BNS vise une inflation entre 0 et 2 %."
+    },
+    {
+     "de": "Man erwartet, ___ die Zinsen sinken.",
+     "answer": "dass",
+     "options": [
+      "dass",
+      "das",
+      "ob"
+     ],
+     "fr": "On s'attend à ce que les taux baissent."
+    }
+   ]
+  },
+  {
+   "id": "u40l2",
+   "title": "Obligations et devises",
+   "tip": {
+    "title": "Le marché obligataire",
+    "body": "<p><span class=\"de\">die Zinskurve</span> (courbe des taux) est <span class=\"de\">invertiert</span> quand les taux courts dépassent les taux longs.</p><p><span class=\"de\">die Bonität</span> = la qualité de crédit ; <span class=\"de\">der Spread</span> = l'écart de rendement face aux emprunts d'État.</p><p><span class=\"de\">gelten als</span> = être considéré comme : <span class=\"de\">Der Franken gilt als sicherer Hafen.</span></p>"
+   },
+   "words": [
+    {
+     "de": "Zinskurve",
+     "art": "die",
+     "fr": "la courbe des taux",
+     "ex": "Die Zinskurve ist flach.",
+     "exfr": "La courbe des taux est plate."
+    },
+    {
+     "de": "invertiert",
+     "fr": "inversé",
+     "ex": "Eine invertierte Zinskurve gilt als Warnsignal.",
+     "exfr": "Une courbe inversée est considérée comme un signal d'alerte."
+    },
+    {
+     "de": "Kupon",
+     "art": "der",
+     "fr": "le coupon",
+     "ex": "Der Kupon beträgt drei Prozent.",
+     "exfr": "Le coupon est de trois pour cent."
+    },
+    {
+     "de": "Bonität",
+     "art": "die",
+     "fr": "la qualité de crédit / la solvabilité",
+     "ex": "Die Bonität des Schuldners ist gut.",
+     "exfr": "La solvabilité du débiteur est bonne."
+    },
+    {
+     "de": "Spread",
+     "art": "der",
+     "fr": "l'écart (de crédit)",
+     "ex": "Der Spread hat sich ausgeweitet.",
+     "exfr": "L'écart s'est élargi."
+    },
+    {
+     "de": "Staatsanleihe",
+     "art": "die",
+     "fr": "l'obligation d'État",
+     "pl": "die Staatsanleihen",
+     "ex": "Schweizer Staatsanleihen sind sehr sicher.",
+     "exfr": "Les obligations de la Confédération sont très sûres."
+    },
+    {
+     "de": "sichere Hafen",
+     "art": "der",
+     "fr": "la valeur refuge",
+     "ex": "Gold ist ein sicherer Hafen.",
+     "exfr": "L'or est une valeur refuge."
+    },
+    {
+     "de": "aufwerten",
+     "fr": "s'apprécier (monnaie)",
+     "ex": "Der Franken hat stark aufgewertet.",
+     "exfr": "Le franc s'est fortement apprécié."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Die Zinskurve ist seit Monaten invertiert.",
+     "fr": "La courbe des taux est inversée depuis des mois."
+    },
+    {
+     "de": "Der Franken gilt als sicherer Hafen.",
+     "fr": "Le franc est considéré comme une valeur refuge."
+    },
+    {
+     "de": "Die Spreads von Unternehmensanleihen haben sich ausgeweitet.",
+     "fr": "Les spreads des obligations d'entreprises se sont élargis."
+    },
+    {
+     "de": "Anleihen mit guter Bonität sind gefragt.",
+     "fr": "Les obligations de bonne qualité sont recherchées."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Der Franken gilt ___ sicherer Hafen.",
+     "answer": "als",
+     "options": [
+      "als",
+      "wie",
+      "für"
+     ],
+     "fr": "Le franc est considéré comme une valeur refuge."
+    },
+    {
+     "de": "Die Spreads haben sich ___.",
+     "answer": "ausgeweitet",
+     "options": [
+      "ausgeweitet",
+      "geausweitet",
+      "ausweiten"
+     ],
+     "fr": "Les écarts se sont élargis."
+    },
+    {
+     "de": "Die Zinskurve ist ___. (inversée)",
+     "answer": "invertiert",
+     "options": [
+      "invertiert",
+      "invertieren",
+      "geinvertiert"
+     ]
+    },
+    {
+     "de": "eine Anleihe ___ guter Bonität",
+     "answer": "mit",
+     "options": [
+      "mit",
+      "von",
+      "aus"
+     ],
+     "fr": "une obligation de bonne qualité"
+    }
+   ]
+  },
+  {
+   "id": "u40l3",
+   "title": "Commenter les marchés",
+   "tip": {
+    "title": "Le commentaire de marché",
+    "body": "<p>Verbes du commentaire matinal : <span class=\"de\">zulegen</span> (progresser), <span class=\"de\">nachgeben</span> (céder), <span class=\"de\">sich erholen</span> (se reprendre), <span class=\"de\">sich eintrüben</span> (s'assombrir).</p><p><span class=\"de\">Der SMI gab um 1,2 % nach.</span> — <span class=\"de\">Technologiewerte legten zu.</span></p>"
+   },
+   "words": [
+    {
+     "de": "Gewinnmitnahme",
+     "art": "die",
+     "fr": "la prise de bénéfices",
+     "pl": "die Gewinnmitnahmen",
+     "ex": "Es kam zu Gewinnmitnahmen.",
+     "exfr": "Il y a eu des prises de bénéfices."
+    },
+    {
+     "de": "Ausverkauf",
+     "art": "der",
+     "fr": "la vague de ventes (sell-off)",
+     "ex": "Der Ausverkauf an der Börse ging weiter.",
+     "exfr": "La vague de ventes en Bourse s'est poursuivie."
+    },
+    {
+     "de": "Rallye",
+     "art": "die",
+     "fr": "le rallye (hausse rapide)",
+     "ex": "Die Rallye dauerte drei Wochen.",
+     "exfr": "Le rallye a duré trois semaines."
+    },
+    {
+     "de": "Stimmung",
+     "art": "die",
+     "fr": "le sentiment / l'humeur",
+     "ex": "Die Stimmung an den Märkten ist gut.",
+     "exfr": "Le sentiment sur les marchés est bon."
+    },
+    {
+     "de": "nachgeben",
+     "fr": "céder (cours)",
+     "ex": "Der Dollar gab leicht nach.",
+     "exfr": "Le dollar a légèrement cédé."
+    },
+    {
+     "de": "zulegen",
+     "fr": "progresser",
+     "ex": "Die Aktie legte um zwei Prozent zu.",
+     "exfr": "L'action a progressé de deux pour cent."
+    },
+    {
+     "de": "Bewertung",
+     "art": "die",
+     "fr": "la valorisation",
+     "pl": "die Bewertungen",
+     "ex": "Die Bewertung ist hoch.",
+     "exfr": "La valorisation est élevée."
+    },
+    {
+     "de": "Erwartung",
+     "art": "die",
+     "fr": "l'attente / la prévision",
+     "pl": "die Erwartungen",
+     "ex": "Die Zahlen lagen über den Erwartungen.",
+     "exfr": "Les chiffres ont dépassé les attentes."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Nach der starken Rallye kam es zu Gewinnmitnahmen.",
+     "fr": "Après le fort rallye, il y a eu des prises de bénéfices."
+    },
+    {
+     "de": "Die Stimmung an den Märkten hat sich eingetrübt.",
+     "fr": "Le sentiment sur les marchés s'est assombri."
+    },
+    {
+     "de": "Der SMI gab um 1,2 Prozent nach.",
+     "fr": "Le SMI a cédé 1,2 %."
+    },
+    {
+     "de": "Technologiewerte legten dagegen zu.",
+     "fr": "Les valeurs technologiques ont en revanche progressé."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Der SMI gab um 1 % ___.",
+     "answer": "nach",
+     "options": [
+      "nach",
+      "ab",
+      "zu"
+     ],
+     "fr": "Le SMI a cédé 1 %."
+    },
+    {
+     "de": "Die Aktien legten deutlich ___.",
+     "answer": "zu",
+     "options": [
+      "zu",
+      "nach",
+      "an"
+     ],
+     "fr": "Les actions ont nettement progressé."
+    },
+    {
+     "de": "Die Stimmung hat sich ___.",
+     "answer": "eingetrübt",
+     "options": [
+      "eingetrübt",
+      "getrübt ein",
+      "eintrüben"
+     ],
+     "fr": "Le sentiment s'est assombri."
+    },
+    {
+     "de": "Die Zahlen lagen über den ___.",
+     "answer": "Erwartungen",
+     "options": [
+      "Erwartungen",
+      "Erwartung",
+      "Erwarten"
+     ],
+     "fr": "Les chiffres ont dépassé les attentes."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Le point marché du matin",
+  "context": "Thomas présente le commentaire de marché à l'équipe.",
+  "lines": [
+   {
+    "who": "Thomas",
+    "de": "Guten Morgen. Gestern gab der SMI um 0,8 Prozent nach.",
+    "fr": "Bonjour. Hier, le SMI a cédé 0,8 %."
+   },
+   {
+    "who": "Thomas",
+    "de": "Nach der starken Rallye der letzten Wochen kam es zu Gewinnmitnahmen.",
+    "fr": "Après le fort rallye des dernières semaines, il y a eu des prises de bénéfices."
+   },
+   {
+    "who": "Lea",
+    "de": "Und an den Anleihemärkten?",
+    "fr": "Et sur les marchés obligataires ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Die Renditen sind gesunken, weil die Märkte erwarten, dass die EZB die Geldpolitik lockert.",
+    "fr": "Les rendements ont baissé, car les marchés s'attendent à ce que la BCE assouplisse sa politique monétaire."
+   },
+   {
+    "who": "Lea",
+    "de": "Und der Franken?",
+    "fr": "Et le franc ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Er hat als sicherer Hafen leicht aufgewertet.",
+    "fr": "En tant que valeur refuge, il s'est légèrement apprécié."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Comment le SMI a-t-il évolué hier ?",
+    "options": [
+     "-0,8 %",
+     "+0,8 %",
+     "-8 %"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Pourquoi les rendements obligataires ont-ils baissé ?",
+    "options": [
+     "On attend un assouplissement de la BCE",
+     "L'inflation a augmenté",
+     "La Fed a relevé ses taux"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Qu'a fait le franc ?",
+    "options": [
+     "Il s'est légèrement apprécié",
+     "Il a fortement baissé",
+     "Il est resté stable"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

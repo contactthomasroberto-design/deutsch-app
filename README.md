@@ -15,8 +15,9 @@ Pour une meilleure voix : Réglages → Accessibilité → Contenu énoncé → 
 
 ## Ce qu'il y a dedans
 
-- 39 leçons A1 (312 mots, chacun avec une phrase d'exemple ; 158 phrases à construire ; 157 exercices de grammaire) et 12 dialogues, plus une unité sur la prononciation ; parcours complet dans `CURRICULUM.md`
+- Parcours complet A1 → B2 : 45 unités, 135 leçons, 1080 mots (chacun avec une phrase d'exemple), 542 phrases à construire, 541 exercices de grammaire et 44 dialogues ; détail dans `CURRICULUM.md`
 - 14 types d'exercices, dont des exercices de grammaire à trous : reconnaissance, écoute, écriture, genre des noms, paires, phrases à construire, dictée, prononciation, paires minimales, dialogues
+- Voix neuronales enregistrées (Piper : Thorsten et Kerstin) pour tout le contenu, avec repli sur les voix de l'iPhone
 - Révision espacée avec l'algorithme FSRS, sprint de 60 secondes, série et objectif quotidiens
 - Pourquoi ces choix : voir `METHODE.md`
 

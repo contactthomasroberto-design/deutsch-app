@@ -1,0 +1,451 @@
+{
+ "id": "u32",
+ "level": "B1",
+ "title": "Lire la presse",
+ "desc": "Le discours indirect (Konjunktiv I)",
+ "lessons": [
+  {
+   "id": "u32l1",
+   "title": "Il dit qu'il serait…",
+   "tip": {
+    "title": "Le subjonctif I",
+    "body": "<p>Dans les journaux, on rapporte les propos des autres au <b>subjonctif I</b>, pour marquer la distance :</p><table><tr><th>infinitif</th><th>er / sie / es</th></tr><tr><td>sein</td><td>sei</td></tr><tr><td>haben</td><td>habe</td></tr><tr><td>geben (es gibt)</td><td>gebe</td></tr><tr><td>werden</td><td>werde</td></tr><tr><td>können</td><td>könne</td></tr><tr><td>müssen</td><td>müsse</td></tr></table><p><span class=\"de\">Der Sprecher sagte, es gebe keine Probleme.</span> À l'oral, on dit plus simplement <span class=\"de\">Er sagt, dass es keine Probleme gibt.</span></p>"
+   },
+   "words": [
+    {
+     "de": "laut",
+     "fr": "selon",
+     "ex": "Laut der Zeitung steigen die Mieten.",
+     "exfr": "Selon le journal, les loyers augmentent."
+    },
+    {
+     "de": "berichten",
+     "fr": "rapporter / relater",
+     "ex": "Die Medien berichten über die Krise.",
+     "exfr": "Les médias parlent de la crise."
+    },
+    {
+     "de": "mitteilen",
+     "fr": "communiquer / annoncer",
+     "ex": "Die Bank hat mitgeteilt, dass sie umzieht.",
+     "exfr": "La banque a annoncé qu'elle déménageait."
+    },
+    {
+     "de": "behaupten",
+     "fr": "affirmer / prétendre",
+     "ex": "Er behauptet, er habe nichts gewusst.",
+     "exfr": "Il prétend ne rien avoir su."
+    },
+    {
+     "de": "Mitteilung",
+     "art": "die",
+     "fr": "le communiqué",
+     "pl": "die Mitteilungen",
+     "ex": "Die Mitteilung kam am Morgen.",
+     "exfr": "Le communiqué est arrivé le matin."
+    },
+    {
+     "de": "Sprecher",
+     "art": "der",
+     "fr": "le porte-parole",
+     "ex": "Der Sprecher der Bank sagte nichts.",
+     "exfr": "Le porte-parole de la banque n'a rien dit."
+    },
+    {
+     "de": "zufolge",
+     "fr": "selon (après le nom)",
+     "ex": "Den Experten zufolge sinkt die Inflation.",
+     "exfr": "Selon les experts, l'inflation baisse."
+    },
+    {
+     "de": "Quelle",
+     "art": "die",
+     "fr": "la source",
+     "pl": "die Quellen",
+     "ex": "Welche Quelle hast du?",
+     "exfr": "Quelle est ta source ?"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Der Chef sagt, er sei sehr zufrieden.",
+     "fr": "Le chef dit qu'il est très satisfait."
+    },
+    {
+     "de": "Laut der Mitteilung habe die Bank ihren Gewinn gesteigert.",
+     "fr": "Selon le communiqué, la banque aurait augmenté son bénéfice."
+    },
+    {
+     "de": "Der Sprecher erklärte, es gebe keine Probleme.",
+     "fr": "Le porte-parole a déclaré qu'il n'y avait pas de problème."
+    },
+    {
+     "de": "Die SNB teilte mit, sie werde die Zinsen nicht ändern.",
+     "fr": "La BNS a annoncé qu'elle ne modifierait pas ses taux."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Er sagt, er ___ krank. (sein)",
+     "answer": "sei",
+     "options": [
+      "sei",
+      "ist",
+      "wäre"
+     ],
+     "fr": "Il dit qu'il est malade.",
+     "why": "Subjonctif I de sein : sei."
+    },
+    {
+     "de": "Sie sagt, sie ___ keine Zeit. (haben)",
+     "answer": "habe",
+     "options": [
+      "habe",
+      "hat",
+      "hätte"
+     ],
+     "fr": "Elle dit qu'elle n'a pas le temps."
+    },
+    {
+     "de": "Der Sprecher sagte, es ___ keine Probleme.",
+     "answer": "gebe",
+     "options": [
+      "gebe",
+      "gibt",
+      "gab"
+     ],
+     "fr": "Le porte-parole a dit qu'il n'y avait pas de problème."
+    },
+    {
+     "de": "Die SNB erklärte, sie ___ die Zinsen senken.",
+     "answer": "werde",
+     "options": [
+      "werde",
+      "wird",
+      "würde"
+     ],
+     "fr": "La BNS a déclaré qu'elle baisserait ses taux."
+    }
+   ]
+  },
+  {
+   "id": "u32l2",
+   "title": "Les gros titres",
+   "tip": {
+    "title": "Lire les titres",
+    "body": "<p>Les titres de presse suppriment souvent le verbe ou l'article : <span class=\"de\">SNB senkt Leitzins</span>, <span class=\"de\">Arbeitslosigkeit auf Rekordtief</span>.</p><p><span class=\"de\">laut</span> + datif (ou génitif à l'écrit soutenu) : <span class=\"de\">laut den Experten</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "Schlagzeile",
+     "art": "die",
+     "fr": "le gros titre",
+     "pl": "die Schlagzeilen",
+     "ex": "Die Schlagzeile ist dramatisch.",
+     "exfr": "Le gros titre est dramatique."
+    },
+    {
+     "de": "Wirtschaft",
+     "art": "die",
+     "fr": "l'économie",
+     "ex": "Die Schweizer Wirtschaft ist robust.",
+     "exfr": "L'économie suisse est robuste."
+    },
+    {
+     "de": "Konjunktur",
+     "art": "die",
+     "fr": "la conjoncture",
+     "ex": "Die Konjunktur kühlt sich ab.",
+     "exfr": "La conjoncture se refroidit."
+    },
+    {
+     "de": "Arbeitsmarkt",
+     "art": "der",
+     "fr": "le marché du travail",
+     "ex": "Der Arbeitsmarkt ist stabil.",
+     "exfr": "Le marché du travail est stable."
+    },
+    {
+     "de": "Arbeitslosigkeit",
+     "art": "die",
+     "fr": "le chômage",
+     "ex": "Die Arbeitslosigkeit ist niedrig.",
+     "exfr": "Le chômage est bas."
+    },
+    {
+     "de": "Steuer",
+     "art": "die",
+     "fr": "l'impôt",
+     "pl": "die Steuern",
+     "ex": "Die Steuern in Zug sind niedrig.",
+     "exfr": "Les impôts à Zoug sont bas."
+    },
+    {
+     "de": "Haushalt",
+     "art": "der",
+     "fr": "le budget (public) / le ménage",
+     "ex": "Der Haushalt des Bundes ist ausgeglichen.",
+     "exfr": "Le budget de la Confédération est équilibré."
+    },
+    {
+     "de": "Regierung",
+     "art": "die",
+     "fr": "le gouvernement",
+     "ex": "Die Regierung plant neue Gesetze.",
+     "exfr": "Le gouvernement prévoit de nouvelles lois."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Die Arbeitslosigkeit in der Schweiz liegt bei rund zwei Prozent.",
+     "fr": "Le chômage en Suisse est d'environ deux pour cent."
+    },
+    {
+     "de": "Laut Experten wird sich die Konjunktur nächstes Jahr erholen.",
+     "fr": "Selon les experts, la conjoncture se redressera l'année prochaine."
+    },
+    {
+     "de": "Die Regierung will die Steuern senken.",
+     "fr": "Le gouvernement veut baisser les impôts."
+    },
+    {
+     "de": "Die Schlagzeilen sprechen von einer Krise.",
+     "fr": "Les gros titres parlent d'une crise."
+    }
+   ],
+   "drills": [
+    {
+     "de": "___ Wirtschaft wächst.",
+     "answer": "Die",
+     "options": [
+      "Die",
+      "Der",
+      "Das"
+     ],
+     "fr": "L'économie croît."
+    },
+    {
+     "de": "Die Konjunktur kühlt ___ ab.",
+     "answer": "sich",
+     "options": [
+      "sich",
+      "es",
+      "ihn"
+     ],
+     "fr": "La conjoncture se refroidit."
+    },
+    {
+     "de": "Laut ___ Experten sinkt die Inflation.",
+     "answer": "den",
+     "options": [
+      "den",
+      "der",
+      "die"
+     ],
+     "fr": "Selon les experts, l'inflation baisse.",
+     "why": "laut + datif pluriel : den Experten."
+    },
+    {
+     "de": "Die Arbeitslosigkeit ___ bei zwei Prozent.",
+     "answer": "liegt",
+     "options": [
+      "liegt",
+      "legt",
+      "liegen"
+     ],
+     "fr": "Le chômage est de deux pour cent."
+    }
+   ]
+  },
+  {
+   "id": "u32l3",
+   "title": "Un article économique",
+   "tip": {
+    "title": "Le franc fort",
+    "body": "<p>Thème récurrent de la presse suisse : le <span class=\"de\">starker Franken</span> (franc fort) renchérit les exportations. En Suisse, l'inflation s'appelle souvent <span class=\"de\">die Teuerung</span>.</p><p><span class=\"de\">belasten</span> = peser sur : <span class=\"de\">Der starke Franken belastet die Exporte.</span></p>"
+   },
+   "words": [
+    {
+     "de": "Teuerung",
+     "art": "die",
+     "fr": "le renchérissement (inflation, CH)",
+     "ex": "Die Teuerung in der Schweiz ist tief.",
+     "exfr": "Le renchérissement en Suisse est faible."
+    },
+    {
+     "de": "Aufwertung",
+     "art": "die",
+     "fr": "l'appréciation (monnaie)",
+     "ex": "Die Aufwertung des Frankens ist ein Problem.",
+     "exfr": "L'appréciation du franc est un problème."
+    },
+    {
+     "de": "Wechselkurs",
+     "art": "der",
+     "fr": "le taux de change",
+     "ex": "Der Wechselkurs ist stabil.",
+     "exfr": "Le taux de change est stable."
+    },
+    {
+     "de": "Export",
+     "art": "der",
+     "fr": "l'exportation",
+     "pl": "die Exporte",
+     "ex": "Der Export ist wichtig für die Schweiz.",
+     "exfr": "L'exportation est importante pour la Suisse."
+    },
+    {
+     "de": "Nachfrage",
+     "art": "die",
+     "fr": "la demande",
+     "ex": "Die Nachfrage nach Uhren ist gestiegen.",
+     "exfr": "La demande de montres a augmenté."
+    },
+    {
+     "de": "Rohstoff",
+     "art": "der",
+     "fr": "la matière première",
+     "pl": "die Rohstoffe",
+     "ex": "Rohstoffe werden teurer.",
+     "exfr": "Les matières premières deviennent plus chères."
+    },
+    {
+     "de": "Lieferkette",
+     "art": "die",
+     "fr": "la chaîne d'approvisionnement",
+     "pl": "die Lieferketten",
+     "ex": "Die Lieferkette ist unterbrochen.",
+     "exfr": "La chaîne d'approvisionnement est interrompue."
+    },
+    {
+     "de": "belasten",
+     "fr": "peser sur",
+     "ex": "Hohe Kosten belasten die Firma.",
+     "exfr": "Des coûts élevés pèsent sur l'entreprise."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Der starke Franken belastet die Exportindustrie.",
+     "fr": "Le franc fort pèse sur l'industrie d'exportation."
+    },
+    {
+     "de": "Die Teuerung lag im Oktober bei 0,6 Prozent.",
+     "fr": "Le renchérissement était de 0,6 % en octobre."
+    },
+    {
+     "de": "Wegen der Aufwertung sind Schweizer Produkte teurer geworden.",
+     "fr": "En raison de l'appréciation, les produits suisses sont devenus plus chers."
+    },
+    {
+     "de": "Die Nachfrage aus China ist zurückgegangen.",
+     "fr": "La demande en provenance de Chine a reculé."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Der starke Franken ___ die Exporte.",
+     "answer": "belastet",
+     "options": [
+      "belastet",
+      "belasten",
+      "belast"
+     ],
+     "fr": "Le franc fort pèse sur les exportations."
+    },
+    {
+     "de": "die Nachfrage ___ Uhren",
+     "answer": "nach",
+     "options": [
+      "nach",
+      "von",
+      "für"
+     ],
+     "fr": "la demande de montres",
+     "why": "die Nachfrage nach."
+    },
+    {
+     "de": "die Aufwertung ___ Frankens",
+     "answer": "des",
+     "options": [
+      "des",
+      "der",
+      "dem"
+     ],
+     "fr": "l'appréciation du franc",
+     "why": "Génitif masculin."
+    },
+    {
+     "de": "Die Teuerung ___ im Oktober bei 0,6 %.",
+     "answer": "lag",
+     "options": [
+      "lag",
+      "liegte",
+      "legte"
+     ],
+     "fr": "Le renchérissement était de 0,6 % en octobre."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Revue de presse",
+  "context": "Thomas résume un article pour le comité d'investissement.",
+  "lines": [
+   {
+    "who": "Herr Brunner",
+    "de": "Was steht heute in der Zeitung?",
+    "fr": "Que dit le journal aujourd'hui ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Laut einem Artikel belastet der starke Franken die Uhrenindustrie.",
+    "fr": "Selon un article, le franc fort pèse sur l'industrie horlogère."
+   },
+   {
+    "who": "Thomas",
+    "de": "Ein Sprecher sagte, die Nachfrage aus Asien sei deutlich zurückgegangen.",
+    "fr": "Un porte-parole a déclaré que la demande asiatique avait nettement reculé."
+   },
+   {
+    "who": "Herr Brunner",
+    "de": "Und was sagt die SNB?",
+    "fr": "Et que dit la BNS ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Die SNB teilte mit, sie werde bei Bedarf auf dem Devisenmarkt intervenieren.",
+    "fr": "La BNS a annoncé qu'elle interviendrait sur le marché des changes si nécessaire."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quel secteur souffre selon l'article ?",
+    "options": [
+     "L'horlogerie",
+     "Les banques",
+     "Le tourisme"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Pourquoi ?",
+    "options": [
+     "Le franc fort et la baisse de la demande asiatique",
+     "Des impôts plus élevés",
+     "Une grève"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Que dit la BNS ?",
+    "options": [
+     "Elle interviendra sur le marché des changes si besoin",
+     "Elle baisse ses taux demain",
+     "Elle ne commente pas"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

@@ -36,7 +36,7 @@ Statut : `[x]` publié dans l'app, `[ ]` à écrire. Tout le contenu est écrit 
 - [x] 23 Projets de carrière — futur avec werden
 - [x] 24 E-mails professionnels — formules, politesse au conditionnel (würde, könnte, hätte)
 
-## B1 — Travailler en allemand
+## B1 — Travailler en allemand (publié)
 
 - [x] 25 Présenter son entreprise — propositions relatives (der, die, das, dem…)
 - [x] 26 Processus et compliance — le passif (wird geprüft)
@@ -44,20 +44,20 @@ Statut : `[x]` publié dans l'app, `[ ]` à écrire. Tout le contenu est écrit 
 - [x] 28 Hypothèses et négociation — subjonctif II
 - [x] 29 Rapports financiers — le génitif
 - [x] 30 Argumenter en réunion — obwohl, trotzdem, deshalb
-- [ ] 31 Rétrospective de marché — plus-que-parfait, nachdem
-- [ ] 32 Lire la presse financière — discours indirect (Konjunktiv I)
-- [ ] 33 Entretien d'embauche — verbes à préposition (sich bewerben um, sich interessieren für)
-- [ ] 34 Langue administrative — nominalisation
-- [ ] 35 Téléphone et visioconférence — expressions avancées
-- [ ] 36 Comprendre le suisse allemand — bases de l'écoute (Grüezi, Chuchichäschtli, es isch…)
+- [x] 31 Rétrospective de marché — plus-que-parfait, nachdem
+- [x] 32 Lire la presse financière — discours indirect (Konjunktiv I)
+- [x] 33 Entretien d'embauche — verbes à préposition (sich bewerben um, sich interessieren für)
+- [x] 34 Langue administrative — nominalisation
+- [x] 35 Téléphone et visioconférence — expressions avancées
+- [x] 36 Comprendre le suisse allemand — bases de l'écoute (Grüezi, Chuchichäschtli, es isch…)
 
-## B2 — Être à l'aise dans la finance zurichoise
+## B2 — Être à l'aise dans la finance zurichoise (publié)
 
-- [ ] 37 Présenter des résultats — structurer un exposé
-- [ ] 38 Négociation et objections client
-- [ ] 39 Réglementation — LSFin/FIDLEG, LEFin/FINIG, KYC, blanchiment
-- [ ] 40 Macro et marchés — taux, inflation, BNS (SNB)
-- [ ] 41 Rédiger rapports et mémos
-- [ ] 42 Nuances et registres — expressions idiomatiques
-- [ ] 43 Culture d'entreprise et small talk zurichois
-- [ ] 44 Simulation d'entretien en allemand
+- [x] 37 Présenter des résultats — structurer un exposé
+- [x] 38 Négociation et objections client
+- [x] 39 Réglementation — LSFin/FIDLEG, LEFin/FINIG, KYC, blanchiment
+- [x] 40 Macro et marchés — taux, inflation, BNS (SNB)
+- [x] 41 Rédiger rapports et mémos
+- [x] 42 Nuances et registres — expressions idiomatiques
+- [x] 43 Culture d'entreprise et small talk zurichois
+- [x] 44 Simulation d'entretien en allemand

@@ -1,0 +1,444 @@
+{
+ "id": "u37",
+ "level": "B2",
+ "title": "Présenter des résultats",
+ "desc": "Structurer un exposé, décrire un graphique",
+ "lessons": [
+  {
+   "id": "u37l1",
+   "title": "Structurer un exposé",
+   "tip": {
+    "title": "Les étapes d'une présentation",
+    "body": "<p>Annoncer le plan : <span class=\"de\">Zunächst …, anschließend …, abschließend …</span></p><p>Montrer : <span class=\"de\">Wie Sie auf dieser Folie sehen, …</span></p><p>Aborder un point : <span class=\"de\">Ich gehe nun auf … ein.</span> (<span class=\"de\">eingehen auf</span> + acc.)</p><p>Conclure : <span class=\"de\">Ich bedanke mich für Ihre Aufmerksamkeit.</span></p>"
+   },
+   "words": [
+    {
+     "de": "Präsentation",
+     "art": "die",
+     "fr": "la présentation",
+     "pl": "die Präsentationen",
+     "ex": "Die Präsentation dauert zwanzig Minuten.",
+     "exfr": "La présentation dure vingt minutes."
+    },
+    {
+     "de": "Gliederung",
+     "art": "die",
+     "fr": "le plan / la structure",
+     "ex": "Hier ist die Gliederung meines Vortrags.",
+     "exfr": "Voici le plan de mon exposé."
+    },
+    {
+     "de": "zunächst",
+     "fr": "tout d'abord",
+     "ex": "Zunächst ein paar Zahlen.",
+     "exfr": "Tout d'abord, quelques chiffres."
+    },
+    {
+     "de": "anschließend",
+     "fr": "ensuite",
+     "ex": "Anschließend gibt es Zeit für Fragen.",
+     "exfr": "Ensuite, il y aura du temps pour les questions."
+    },
+    {
+     "de": "abschließend",
+     "fr": "pour conclure",
+     "ex": "Abschließend noch ein Wort zu den Kosten.",
+     "exfr": "Pour conclure, un mot sur les coûts."
+    },
+    {
+     "de": "Folie",
+     "art": "die",
+     "fr": "la diapositive",
+     "pl": "die Folien",
+     "ex": "Nächste Folie, bitte.",
+     "exfr": "Diapositive suivante, s'il vous plaît."
+    },
+    {
+     "de": "Grafik",
+     "art": "die",
+     "fr": "le graphique",
+     "pl": "die Grafiken",
+     "ex": "Die Grafik zeigt die Entwicklung.",
+     "exfr": "Le graphique montre l'évolution."
+    },
+    {
+     "de": "verdeutlichen",
+     "fr": "illustrer / mettre en évidence",
+     "ex": "Diese Zahl verdeutlicht das Problem.",
+     "exfr": "Ce chiffre met le problème en évidence."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Zunächst gebe ich Ihnen einen kurzen Überblick.",
+     "fr": "Tout d'abord, je vous donne un bref aperçu."
+    },
+    {
+     "de": "Anschließend gehe ich auf die Risiken ein.",
+     "fr": "Ensuite, j'aborderai les risques."
+    },
+    {
+     "de": "Wie Sie auf dieser Folie sehen, ist der Umsatz gestiegen.",
+     "fr": "Comme vous le voyez sur cette diapositive, le chiffre d'affaires a augmenté."
+    },
+    {
+     "de": "Abschließend bedanke ich mich für Ihre Aufmerksamkeit.",
+     "fr": "Pour conclure, je vous remercie de votre attention."
+    }
+   ],
+   "drills": [
+    {
+     "de": "___ gebe ich einen Überblick. (tout d'abord)",
+     "answer": "Zunächst",
+     "options": [
+      "Zunächst",
+      "Abschließend",
+      "Anschließend"
+     ]
+    },
+    {
+     "de": "Wie Sie auf ___ Folie sehen …",
+     "answer": "dieser",
+     "options": [
+      "dieser",
+      "diese",
+      "diesen"
+     ],
+     "fr": "Comme vous le voyez sur cette diapositive…",
+     "why": "auf (position) + datif féminin."
+    },
+    {
+     "de": "Ich gehe nun ___ die Risiken ein.",
+     "answer": "auf",
+     "options": [
+      "auf",
+      "an",
+      "über"
+     ],
+     "fr": "J'aborde maintenant les risques.",
+     "why": "eingehen auf + accusatif."
+    },
+    {
+     "de": "Ich bedanke mich ___ Ihre Aufmerksamkeit.",
+     "answer": "für",
+     "options": [
+      "für",
+      "auf",
+      "um"
+     ],
+     "fr": "Je vous remercie de votre attention."
+    }
+   ]
+  },
+  {
+   "id": "u37l2",
+   "title": "Décrire un graphique",
+   "tip": {
+    "title": "Le vocabulaire des courbes",
+    "body": "<p>Monter : <span class=\"de\">steigen, zulegen, zunehmen</span> — Baisser : <span class=\"de\">fallen, sinken, zurückgehen</span> — Stabilité : <span class=\"de\">stagnieren, stabil bleiben</span> — Variation : <span class=\"de\">schwanken</span>.</p><p>Intensité : <span class=\"de\">deutlich</span> (nettement), <span class=\"de\">geringfügig</span> (légèrement), <span class=\"de\">sprunghaft</span> (brusquement).</p>"
+   },
+   "words": [
+    {
+     "de": "Höchststand",
+     "art": "der",
+     "fr": "le plus haut (niveau record)",
+     "ex": "Der SMI ist auf einem Höchststand.",
+     "exfr": "Le SMI est à un plus haut."
+    },
+    {
+     "de": "Tiefststand",
+     "art": "der",
+     "fr": "le plus bas",
+     "ex": "Der Euro fiel auf einen Tiefststand.",
+     "exfr": "L'euro est tombé à un plus bas."
+    },
+    {
+     "de": "deutlich",
+     "fr": "nettement",
+     "ex": "Die Kosten sind deutlich gestiegen.",
+     "exfr": "Les coûts ont nettement augmenté."
+    },
+    {
+     "de": "geringfügig",
+     "fr": "légèrement / marginalement",
+     "ex": "Der Preis hat sich nur geringfügig verändert.",
+     "exfr": "Le prix n'a que légèrement changé."
+    },
+    {
+     "de": "schwanken",
+     "fr": "fluctuer",
+     "ex": "Die Kurse schwanken stark.",
+     "exfr": "Les cours fluctuent fortement."
+    },
+    {
+     "de": "stagnieren",
+     "fr": "stagner",
+     "ex": "Die Löhne stagnieren.",
+     "exfr": "Les salaires stagnent."
+    },
+    {
+     "de": "Trend",
+     "art": "der",
+     "fr": "la tendance",
+     "ex": "Der Trend ist klar.",
+     "exfr": "La tendance est claire."
+    },
+    {
+     "de": "Achse",
+     "art": "die",
+     "fr": "l'axe",
+     "ex": "Die y-Achse zeigt Prozent.",
+     "exfr": "L'axe des y indique des pourcentages."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Der Kurs erreichte im Mai seinen Höchststand.",
+     "fr": "Le cours a atteint son plus haut en mai."
+    },
+    {
+     "de": "Danach ging er deutlich zurück.",
+     "fr": "Ensuite, il a nettement reculé."
+    },
+    {
+     "de": "Die Zinsen schwankten zwischen einem und zwei Prozent.",
+     "fr": "Les taux ont fluctué entre un et deux pour cent."
+    },
+    {
+     "de": "Auf der x-Achse sehen Sie die Jahre.",
+     "fr": "Sur l'axe des x, vous voyez les années."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Der Kurs ___ im Mai seinen Höchststand. (erreichen)",
+     "answer": "erreichte",
+     "options": [
+      "erreichte",
+      "erreicht",
+      "erreichen"
+     ],
+     "fr": "Le cours a atteint son plus haut en mai."
+    },
+    {
+     "de": "Die Kurse ___ stark. (schwanken, prétérit)",
+     "answer": "schwankten",
+     "options": [
+      "schwankten",
+      "schwankt",
+      "geschwankt"
+     ],
+     "fr": "Les cours ont fortement fluctué."
+    },
+    {
+     "de": "Der Umsatz ist ___ gestiegen. (nettement)",
+     "answer": "deutlich",
+     "options": [
+      "deutlich",
+      "geringfügig",
+      "kaum"
+     ]
+    },
+    {
+     "de": "Die Wirtschaft ___. (stagner, présent)",
+     "answer": "stagniert",
+     "options": [
+      "stagniert",
+      "stagnieren",
+      "stagnierte"
+     ],
+     "fr": "L'économie stagne."
+    }
+   ]
+  },
+  {
+   "id": "u37l3",
+   "title": "Répondre aux questions",
+   "tip": {
+    "title": "Gérer les questions du public",
+    "body": "<p>Gagner du temps : <span class=\"de\">Das ist eine berechtigte Frage.</span></p><p>Préciser : <span class=\"de\">Darf ich kurz präzisieren, …</span></p><p>Promettre un suivi : <span class=\"de\">Die genauen Zahlen reiche ich gern nach.</span></p><p>Nuancer : <span class=\"de\">Aus meiner Sicht …</span>, <span class=\"de\">Ich würde es so einschätzen: …</span></p>"
+   },
+   "words": [
+    {
+     "de": "Rückfrage",
+     "art": "die",
+     "fr": "la question (de précision)",
+     "pl": "die Rückfragen",
+     "ex": "Haben Sie noch Rückfragen?",
+     "exfr": "Avez-vous encore des questions ?"
+    },
+    {
+     "de": "präzisieren",
+     "fr": "préciser",
+     "ex": "Können Sie das präzisieren?",
+     "exfr": "Pouvez-vous préciser ?"
+    },
+    {
+     "de": "nachreichen",
+     "fr": "fournir ultérieurement",
+     "ex": "Ich reiche die Unterlagen morgen nach.",
+     "exfr": "Je vous ferai parvenir les documents demain."
+    },
+    {
+     "de": "eingehen",
+     "fr": "aborder (un point)",
+     "ex": "Darauf gehe ich später ein.",
+     "exfr": "J'aborderai ce point plus tard."
+    },
+    {
+     "de": "berechtigt",
+     "fr": "légitime / justifié",
+     "ex": "Ihre Kritik ist berechtigt.",
+     "exfr": "Votre critique est justifiée."
+    },
+    {
+     "de": "Einschätzung",
+     "art": "die",
+     "fr": "l'évaluation / l'appréciation",
+     "ex": "Wie ist Ihre Einschätzung?",
+     "exfr": "Quelle est votre appréciation ?"
+    },
+    {
+     "de": "aus meiner Sicht",
+     "fr": "de mon point de vue",
+     "ex": "Aus meiner Sicht ist das richtig.",
+     "exfr": "De mon point de vue, c'est juste."
+    },
+    {
+     "de": "Annahme",
+     "art": "die",
+     "fr": "l'hypothèse",
+     "pl": "die Annahmen",
+     "ex": "Unsere Annahme war zu optimistisch.",
+     "exfr": "Notre hypothèse était trop optimiste."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Das ist eine berechtigte Frage.",
+     "fr": "C'est une question légitime."
+    },
+    {
+     "de": "Darf ich kurz präzisieren, was ich meine?",
+     "fr": "Puis-je préciser brièvement ce que je veux dire ?"
+    },
+    {
+     "de": "Die genauen Zahlen reiche ich gern nach.",
+     "fr": "Je vous ferai volontiers parvenir les chiffres exacts."
+    },
+    {
+     "de": "Aus meiner Sicht ist diese Annahme zu optimistisch.",
+     "fr": "De mon point de vue, cette hypothèse est trop optimiste."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Die Zahlen reiche ich gern ___.",
+     "answer": "nach",
+     "options": [
+      "nach",
+      "an",
+      "ab"
+     ],
+     "fr": "Je vous ferai parvenir les chiffres."
+    },
+    {
+     "de": "Ich gehe gleich ___ Ihre Frage ein.",
+     "answer": "auf",
+     "options": [
+      "auf",
+      "an",
+      "über"
+     ],
+     "fr": "Je réponds tout de suite à votre question."
+    },
+    {
+     "de": "Das ist eine ___ Frage.",
+     "answer": "berechtigte",
+     "options": [
+      "berechtigte",
+      "berechtigter",
+      "berechtigten"
+     ],
+     "fr": "C'est une question légitime."
+    },
+    {
+     "de": "Aus ___ Sicht …",
+     "answer": "meiner",
+     "options": [
+      "meiner",
+      "meine",
+      "meinem"
+     ],
+     "fr": "De mon point de vue…",
+     "why": "aus + datif féminin."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Présentation au comité",
+  "context": "Thomas présente les résultats du semestre.",
+  "lines": [
+   {
+    "who": "Thomas",
+    "de": "Zunächst ein kurzer Überblick: Die Portfolios haben im ersten Halbjahr vier Prozent zugelegt.",
+    "fr": "Tout d'abord, un bref aperçu : les portefeuilles ont progressé de quatre pour cent au premier semestre."
+   },
+   {
+    "who": "Thomas",
+    "de": "Wie Sie auf dieser Grafik sehen, erreichten die Aktien im April ihren Höchststand.",
+    "fr": "Comme vous le voyez sur ce graphique, les actions ont atteint leur plus haut en avril."
+   },
+   {
+    "who": "Frau Steiner",
+    "de": "Und warum sind die Anleihen so deutlich gefallen?",
+    "fr": "Et pourquoi les obligations ont-elles baissé aussi nettement ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Das ist eine berechtigte Frage. Hauptgrund waren die steigenden Zinsen. Darauf gehe ich auf der nächsten Folie ein.",
+    "fr": "C'est une question légitime. La raison principale a été la hausse des taux. J'aborde ce point sur la diapositive suivante."
+   },
+   {
+    "who": "Frau Steiner",
+    "de": "Gut. Und die genauen Gebühren?",
+    "fr": "Bien. Et les frais exacts ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Die reiche ich Ihnen gern bis morgen nach.",
+    "fr": "Je vous les ferai parvenir volontiers d'ici demain."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Comment ont évolué les portefeuilles au premier semestre ?",
+    "options": [
+     "+4 %",
+     "-4 %",
+     "+14 %"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Pourquoi les obligations ont-elles baissé ?",
+    "options": [
+     "La hausse des taux",
+     "Des défauts de paiement",
+     "Le franc fort"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Que promet Thomas ?",
+    "options": [
+     "D'envoyer les frais exacts d'ici demain",
+     "De refaire la présentation",
+     "De vendre les obligations"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,437 @@
+{
+ "id": "u41",
+ "level": "B2",
+ "title": "Rapports et mémos",
+ "desc": "Structurer un écrit, connecteurs, note interne",
+ "lessons": [
+  {
+   "id": "u41l1",
+   "title": "La structure d'un rapport",
+   "tip": {
+    "title": "Le plan d'un rapport",
+    "body": "<table><tr><th>partie</th><th>allemand</th></tr><tr><td>résumé</td><td>die Zusammenfassung</td></tr><tr><td>situation de départ</td><td>die Ausgangslage</td></tr><tr><td>objectif</td><td>die Zielsetzung</td></tr><tr><td>analyse</td><td>die Analyse</td></tr><tr><td>bilan</td><td>das Fazit</td></tr><tr><td>perspectives</td><td>der Ausblick</td></tr></table><p>Un rapport allemand commence souvent par une <span class=\"de\">Management Summary</span> ou <span class=\"de\">Zusammenfassung</span> d'une demi-page.</p>"
+   },
+   "words": [
+    {
+     "de": "Zusammenfassung",
+     "art": "die",
+     "fr": "le résumé",
+     "ex": "Die Zusammenfassung steht am Anfang.",
+     "exfr": "Le résumé figure au début."
+    },
+    {
+     "de": "Einleitung",
+     "art": "die",
+     "fr": "l'introduction",
+     "ex": "Die Einleitung ist zu lang.",
+     "exfr": "L'introduction est trop longue."
+    },
+    {
+     "de": "Hauptteil",
+     "art": "der",
+     "fr": "le corps (du texte)",
+     "ex": "Im Hauptteil analysieren wir die Daten.",
+     "exfr": "Dans le corps du texte, nous analysons les données."
+    },
+    {
+     "de": "Schluss",
+     "art": "der",
+     "fr": "la fin / la conclusion",
+     "ex": "Zum Schluss noch eine Bemerkung.",
+     "exfr": "Pour finir, encore une remarque."
+    },
+    {
+     "de": "Fazit",
+     "art": "das",
+     "fr": "le bilan",
+     "ex": "Mein Fazit ist positiv.",
+     "exfr": "Mon bilan est positif."
+    },
+    {
+     "de": "Ausgangslage",
+     "art": "die",
+     "fr": "la situation de départ",
+     "ex": "Die Ausgangslage ist schwierig.",
+     "exfr": "La situation de départ est difficile."
+    },
+    {
+     "de": "Zielsetzung",
+     "art": "die",
+     "fr": "l'objectif (fixé)",
+     "ex": "Die Zielsetzung ist klar.",
+     "exfr": "L'objectif est clair."
+    },
+    {
+     "de": "Ausblick",
+     "art": "der",
+     "fr": "les perspectives",
+     "ex": "Der Ausblick für 2027 ist positiv.",
+     "exfr": "Les perspectives pour 2027 sont positives."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Die Zusammenfassung steht am Anfang des Berichts.",
+     "fr": "Le résumé figure au début du rapport."
+    },
+    {
+     "de": "In der Ausgangslage beschreiben wir das Problem.",
+     "fr": "Dans la situation de départ, nous décrivons le problème."
+    },
+    {
+     "de": "Unser Fazit: Die Strategie hat sich bewährt.",
+     "fr": "Notre bilan : la stratégie a fait ses preuves."
+    },
+    {
+     "de": "Zum Schluss geben wir einen Ausblick auf das nächste Jahr.",
+     "fr": "Pour finir, nous donnons des perspectives pour l'année prochaine."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Zum ___ geben wir einen Ausblick.",
+     "answer": "Schluss",
+     "options": [
+      "Schluss",
+      "Einleitung",
+      "Anfang"
+     ],
+     "fr": "Pour finir, nous donnons des perspectives."
+    },
+    {
+     "de": "Die Strategie hat sich ___.",
+     "answer": "bewährt",
+     "options": [
+      "bewährt",
+      "gebewährt",
+      "bewähren"
+     ],
+     "fr": "La stratégie a fait ses preuves.",
+     "why": "Préfixe be- : pas de ge-."
+    },
+    {
+     "de": "___ Fazit",
+     "answer": "das",
+     "options": [
+      "das",
+      "der",
+      "die"
+     ],
+     "fr": "le bilan"
+    },
+    {
+     "de": "Wir beschreiben ___ Ausgangslage.",
+     "answer": "die",
+     "options": [
+      "die",
+      "der",
+      "den"
+     ],
+     "fr": "Nous décrivons la situation de départ."
+    }
+   ]
+  },
+  {
+   "id": "u41l2",
+   "title": "Les connecteurs de l'écrit",
+   "tip": {
+    "title": "Connecteurs adverbiaux",
+    "body": "<p>Ces connecteurs occupent la 1re place (inversion) ou se placent après le verbe :</p><table><tr><th>allemand</th><th>français</th></tr><tr><td>folglich / somit</td><td>par conséquent / ainsi</td></tr><tr><td>hingegen</td><td>en revanche</td></tr><tr><td>darüber hinaus / zudem</td><td>en outre / de plus</td></tr><tr><td>insbesondere</td><td>en particulier</td></tr><tr><td>beispielsweise</td><td>par exemple</td></tr><tr><td>demnach</td><td>d'après cela / donc</td></tr></table><p><span class=\"de\">Folglich sinkt der Gewinn.</span> = <span class=\"de\">Der Gewinn sinkt folglich.</span></p>"
+   },
+   "words": [
+    {
+     "de": "folglich",
+     "fr": "par conséquent",
+     "ex": "Die Kosten steigen, folglich sinkt der Gewinn.",
+     "exfr": "Les coûts augmentent, par conséquent le bénéfice baisse."
+    },
+    {
+     "de": "demnach",
+     "fr": "d'après cela / donc",
+     "ex": "Demnach ist das Risiko gering.",
+     "exfr": "D'après cela, le risque est faible."
+    },
+    {
+     "de": "hingegen",
+     "fr": "en revanche",
+     "ex": "Fonds B hingegen ist stabil.",
+     "exfr": "Le fonds B, en revanche, est stable."
+    },
+    {
+     "de": "darüber hinaus",
+     "fr": "en outre",
+     "ex": "Darüber hinaus sind die Gebühren niedrig.",
+     "exfr": "En outre, les frais sont bas."
+    },
+    {
+     "de": "insbesondere",
+     "fr": "en particulier",
+     "ex": "Insbesondere die Kosten sind zu hoch.",
+     "exfr": "Les coûts en particulier sont trop élevés."
+    },
+    {
+     "de": "beispielsweise",
+     "fr": "par exemple",
+     "ex": "Beispielsweise könnten wir die Prozesse automatisieren.",
+     "exfr": "Par exemple, nous pourrions automatiser les processus."
+    },
+    {
+     "de": "somit",
+     "fr": "ainsi / donc",
+     "ex": "Somit ist das Ziel erreicht.",
+     "exfr": "Ainsi, l'objectif est atteint."
+    },
+    {
+     "de": "zudem",
+     "fr": "de plus",
+     "ex": "Zudem fehlt die Zeit.",
+     "exfr": "De plus, le temps manque."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Die Kosten sind gestiegen; folglich ist die Marge gesunken.",
+     "fr": "Les coûts ont augmenté ; par conséquent, la marge a baissé."
+    },
+    {
+     "de": "Darüber hinaus müssen wir die Risiken berücksichtigen.",
+     "fr": "En outre, nous devons tenir compte des risques."
+    },
+    {
+     "de": "Insbesondere die Gebühren sind zu hoch.",
+     "fr": "Les frais en particulier sont trop élevés."
+    },
+    {
+     "de": "Fonds A ist volatil, Fonds B hingegen stabil.",
+     "fr": "Le fonds A est volatil, le fonds B en revanche est stable."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Die Kosten steigen; ___ sinkt der Gewinn.",
+     "answer": "folglich",
+     "options": [
+      "folglich",
+      "hingegen",
+      "beispielsweise"
+     ],
+     "fr": "Les coûts augmentent ; par conséquent, le bénéfice baisse."
+    },
+    {
+     "de": "___",
+     "answer": "Folglich sinkt der Gewinn.",
+     "options": [
+      "Folglich sinkt der Gewinn.",
+      "Folglich der Gewinn sinkt.",
+      "Folglich sinkt Gewinn der."
+     ],
+     "fr": "Par conséquent, le bénéfice baisse.",
+     "why": "Connecteur en tête : inversion."
+    },
+    {
+     "de": "Fonds A ist riskant, Fonds B ___ sicher.",
+     "answer": "hingegen",
+     "options": [
+      "hingegen",
+      "folglich",
+      "zudem"
+     ],
+     "fr": "Le fonds A est risqué, le fonds B en revanche sûr."
+    },
+    {
+     "de": "___ sind die Gebühren hoch. (de plus)",
+     "answer": "Zudem",
+     "options": [
+      "Zudem",
+      "Hingegen",
+      "Demnach"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u41l3",
+   "title": "La note interne",
+   "tip": {
+    "title": "Le mémo",
+    "body": "<p>Formules du mémo : <span class=\"de\">zur Kenntnis nehmen</span> (prendre connaissance), <span class=\"de\">zur Freigabe</span> (pour validation), <span class=\"de\">vorbehaltlich</span> + génitif (sous réserve de), <span class=\"de\">umgehend</span> (sans délai).</p>"
+   },
+   "words": [
+    {
+     "de": "Aktennotiz",
+     "art": "die",
+     "fr": "la note interne",
+     "ex": "Ich schreibe eine Aktennotiz.",
+     "exfr": "J'écris une note interne."
+    },
+    {
+     "de": "Verteiler",
+     "art": "der",
+     "fr": "la liste de diffusion",
+     "ex": "Bitte nehmen Sie mich in den Verteiler auf.",
+     "exfr": "Ajoutez-moi à la liste de diffusion, s'il vous plaît."
+    },
+    {
+     "de": "zur Kenntnis nehmen",
+     "fr": "prendre connaissance",
+     "ex": "Ich habe das zur Kenntnis genommen.",
+     "exfr": "J'en ai pris connaissance."
+    },
+    {
+     "de": "umgehend",
+     "fr": "sans délai / immédiatement",
+     "ex": "Bitte antworten Sie umgehend.",
+     "exfr": "Merci de répondre sans délai."
+    },
+    {
+     "de": "vorbehaltlich",
+     "fr": "sous réserve de",
+     "ex": "Vorbehaltlich der Genehmigung starten wir im März.",
+     "exfr": "Sous réserve d'autorisation, nous démarrons en mars."
+    },
+    {
+     "de": "Freigabe",
+     "art": "die",
+     "fr": "la validation",
+     "ex": "Der Entwurf wartet auf die Freigabe.",
+     "exfr": "Le projet attend la validation."
+    },
+    {
+     "de": "freigeben",
+     "fr": "valider / libérer",
+     "ex": "Können Sie das Budget freigeben?",
+     "exfr": "Pouvez-vous valider le budget ?"
+    },
+    {
+     "de": "Entwurf",
+     "art": "der",
+     "fr": "le projet / le brouillon",
+     "pl": "die Entwürfe",
+     "ex": "Hier ist mein erster Entwurf.",
+     "exfr": "Voici mon premier jet."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Bitte nehmen Sie diese Aktennotiz zur Kenntnis.",
+     "fr": "Veuillez prendre connaissance de cette note."
+    },
+    {
+     "de": "Der Entwurf liegt zur Freigabe bei Ihnen.",
+     "fr": "Le projet est chez vous pour validation."
+    },
+    {
+     "de": "Vorbehaltlich der Zustimmung der Geschäftsleitung starten wir im März.",
+     "fr": "Sous réserve de l'accord de la direction, nous démarrons en mars."
+    },
+    {
+     "de": "Bitte geben Sie mir umgehend Bescheid.",
+     "fr": "Merci de me prévenir sans délai."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich nehme das zur ___.",
+     "answer": "Kenntnis",
+     "options": [
+      "Kenntnis",
+      "Freigabe",
+      "Kenntnisse"
+     ],
+     "fr": "J'en prends connaissance."
+    },
+    {
+     "de": "vorbehaltlich ___ Zustimmung",
+     "answer": "der",
+     "options": [
+      "der",
+      "die",
+      "den"
+     ],
+     "fr": "sous réserve de l'accord",
+     "why": "vorbehaltlich + génitif."
+    },
+    {
+     "de": "Können Sie den Entwurf ___?",
+     "answer": "freigeben",
+     "options": [
+      "freigeben",
+      "geben frei",
+      "freigegeben"
+     ],
+     "fr": "Pouvez-vous valider le projet ?"
+    },
+    {
+     "de": "Bitte setzen Sie mich auf den ___.",
+     "answer": "Verteiler",
+     "options": [
+      "Verteiler",
+      "Entwurf",
+      "Betreff"
+     ],
+     "fr": "Ajoutez-moi à la liste de diffusion."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Relecture d'un mémo",
+  "context": "La responsable relit le projet de mémo de Thomas.",
+  "lines": [
+   {
+    "who": "Frau Huber",
+    "de": "Ich habe Ihren Entwurf gelesen. Der Inhalt ist gut, aber die Zusammenfassung fehlt.",
+    "fr": "J'ai lu votre projet. Le contenu est bon, mais il manque le résumé."
+   },
+   {
+    "who": "Thomas",
+    "de": "Stimmt. Ich ergänze sie am Anfang.",
+    "fr": "C'est vrai. Je l'ajoute au début."
+   },
+   {
+    "who": "Frau Huber",
+    "de": "Außerdem sollten Sie die Risiken insbesondere bei den Anleihen erwähnen.",
+    "fr": "De plus, vous devriez mentionner les risques, en particulier sur les obligations."
+   },
+   {
+    "who": "Thomas",
+    "de": "Gut. Darf ich Ihnen die neue Version heute Nachmittag zur Freigabe schicken?",
+    "fr": "D'accord. Puis-je vous envoyer la nouvelle version cet après-midi pour validation ?"
+   },
+   {
+    "who": "Frau Huber",
+    "de": "Ja, und setzen Sie bitte die ganze Abteilung in den Verteiler.",
+    "fr": "Oui, et mettez tout le service dans la liste de diffusion."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Que manque-t-il au mémo ?",
+    "options": [
+     "Le résumé",
+     "Les chiffres",
+     "La signature"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quels risques faut-il mentionner en particulier ?",
+    "options": [
+     "Ceux des obligations",
+     "Ceux des actions",
+     "Ceux des devises"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "À qui envoyer la version finale ?",
+    "options": [
+     "À tout le service",
+     "Seulement à Mme Huber",
+     "Au client"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

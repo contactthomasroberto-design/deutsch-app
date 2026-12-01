@@ -1,0 +1,440 @@
+{
+ "id": "u35",
+ "level": "B1",
+ "title": "Téléphone et visio",
+ "desc": "Appels, visioconférences, animer une réunion",
+ "lessons": [
+  {
+   "id": "u35l1",
+   "title": "Au téléphone",
+   "tip": {
+    "title": "Le téléphone professionnel",
+    "body": "<p>Se présenter : <span class=\"de\">Roberto, guten Tag.</span> (en Suisse alémanique, on décroche souvent avec son nom).</p><p><span class=\"de\">Kann ich etwas ausrichten?</span> (puis-je transmettre un message ?), <span class=\"de\">Ich stelle Sie durch.</span> (je vous passe la personne).</p><p>Messagerie vocale en Suisse : <span class=\"de\">die Combox</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "durchstellen",
+     "fr": "passer (un appel)",
+     "ex": "Ich stelle Sie zu Frau Huber durch.",
+     "exfr": "Je vous passe Mme Huber."
+    },
+    {
+     "de": "Durchwahl",
+     "art": "die",
+     "fr": "le numéro direct",
+     "ex": "Wie ist Ihre Durchwahl?",
+     "exfr": "Quel est votre numéro direct ?"
+    },
+    {
+     "de": "besetzt",
+     "fr": "occupé",
+     "ex": "Die Leitung ist besetzt.",
+     "exfr": "La ligne est occupée."
+    },
+    {
+     "de": "Combox",
+     "art": "die",
+     "fr": "la messagerie vocale (CH)",
+     "ex": "Bitte sprechen Sie auf meine Combox.",
+     "exfr": "Laissez un message sur ma messagerie."
+    },
+    {
+     "de": "sich melden",
+     "fr": "donner des nouvelles / se manifester",
+     "ex": "Ich melde mich morgen.",
+     "exfr": "Je reviens vers vous demain."
+    },
+    {
+     "de": "ausrichten",
+     "fr": "transmettre (un message)",
+     "ex": "Kann ich etwas ausrichten?",
+     "exfr": "Puis-je transmettre un message ?"
+    },
+    {
+     "de": "buchstabieren",
+     "fr": "épeler",
+     "ex": "Können Sie das bitte buchstabieren?",
+     "exfr": "Pouvez-vous épeler, s'il vous plaît ?"
+    },
+    {
+     "de": "Verbindung",
+     "art": "die",
+     "fr": "la liaison / la connexion",
+     "ex": "Die Verbindung ist schlecht.",
+     "exfr": "La liaison est mauvaise."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Frau Huber ist gerade besetzt. Kann ich etwas ausrichten?",
+     "fr": "Mme Huber est en ligne. Puis-je lui transmettre un message ?"
+    },
+    {
+     "de": "Könnten Sie Ihren Namen bitte buchstabieren?",
+     "fr": "Pourriez-vous épeler votre nom, s'il vous plaît ?"
+    },
+    {
+     "de": "Die Verbindung ist leider sehr schlecht.",
+     "fr": "La liaison est malheureusement très mauvaise."
+    },
+    {
+     "de": "Ich stelle Sie gleich durch.",
+     "fr": "Je vous passe la communication tout de suite."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich stelle Sie zu Herrn Weber ___.",
+     "answer": "durch",
+     "options": [
+      "durch",
+      "an",
+      "um"
+     ],
+     "fr": "Je vous passe M. Weber."
+    },
+    {
+     "de": "Kann ich ihr etwas ___?",
+     "answer": "ausrichten",
+     "options": [
+      "ausrichten",
+      "richten aus",
+      "ausgerichtet"
+     ],
+     "fr": "Puis-je lui transmettre un message ?",
+     "why": "Avec können, le verbe reste entier."
+    },
+    {
+     "de": "Ich ___ mich morgen.",
+     "answer": "melde",
+     "options": [
+      "melde",
+      "meldet",
+      "melden"
+     ],
+     "fr": "Je reviens vers vous demain."
+    },
+    {
+     "de": "Die Leitung ist ___.",
+     "answer": "besetzt",
+     "options": [
+      "besetzt",
+      "besitzt",
+      "besetzen"
+     ],
+     "fr": "La ligne est occupée."
+    }
+   ]
+  },
+  {
+   "id": "u35l2",
+   "title": "En visioconférence",
+   "tip": {
+    "title": "Les phrases de la visio",
+    "body": "<p><span class=\"de\">Können Sie mich hören?</span>, <span class=\"de\">Sie sind noch stummgeschaltet.</span> (votre micro est coupé), <span class=\"de\">Ich teile meinen Bildschirm.</span>, <span class=\"de\">Das Bild ist eingefroren.</span> (l'image est figée).</p>"
+   },
+   "words": [
+    {
+     "de": "Videokonferenz",
+     "art": "die",
+     "fr": "la visioconférence",
+     "ex": "Die Videokonferenz beginnt um zehn.",
+     "exfr": "La visioconférence commence à dix heures."
+    },
+    {
+     "de": "stummschalten",
+     "fr": "couper le micro",
+     "ex": "Bitte stummschalten, wenn Sie nicht sprechen.",
+     "exfr": "Coupez votre micro quand vous ne parlez pas."
+    },
+    {
+     "de": "Bildschirm",
+     "art": "der",
+     "fr": "l'écran",
+     "ex": "Ich teile meinen Bildschirm.",
+     "exfr": "Je partage mon écran."
+    },
+    {
+     "de": "Kamera",
+     "art": "die",
+     "fr": "la caméra",
+     "ex": "Deine Kamera ist aus.",
+     "exfr": "Ta caméra est éteinte."
+    },
+    {
+     "de": "Link",
+     "art": "der",
+     "fr": "le lien",
+     "ex": "Ich schicke dir den Link.",
+     "exfr": "Je t'envoie le lien."
+    },
+    {
+     "de": "sich einwählen",
+     "fr": "se connecter (à un appel)",
+     "ex": "Ich wähle mich gleich ein.",
+     "exfr": "Je me connecte tout de suite."
+    },
+    {
+     "de": "verzögert",
+     "fr": "décalé / en retard",
+     "ex": "Das Bild ist verzögert.",
+     "exfr": "L'image est décalée."
+    },
+    {
+     "de": "Ton",
+     "art": "der",
+     "fr": "le son",
+     "ex": "Der Ton ist schlecht.",
+     "exfr": "Le son est mauvais."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Können Sie meinen Bildschirm sehen?",
+     "fr": "Voyez-vous mon écran ?"
+    },
+    {
+     "de": "Sie sind noch stummgeschaltet.",
+     "fr": "Votre micro est encore coupé."
+    },
+    {
+     "de": "Entschuldigung, die Verbindung war kurz weg.",
+     "fr": "Excusez-moi, la connexion a coupé un instant."
+    },
+    {
+     "de": "Ich schicke Ihnen den Link für die Videokonferenz.",
+     "fr": "Je vous envoie le lien pour la visioconférence."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich teile ___ Bildschirm.",
+     "answer": "meinen",
+     "options": [
+      "meinen",
+      "mein",
+      "meine"
+     ],
+     "fr": "Je partage mon écran.",
+     "why": "der Bildschirm → accusatif : meinen."
+    },
+    {
+     "de": "Sie sind noch ___.",
+     "answer": "stummgeschaltet",
+     "options": [
+      "stummgeschaltet",
+      "gestummschaltet",
+      "stummschaltet"
+     ],
+     "fr": "Votre micro est encore coupé.",
+     "why": "Séparable : stumm-ge-schaltet."
+    },
+    {
+     "de": "Ich wähle ___ gleich ein.",
+     "answer": "mich",
+     "options": [
+      "mich",
+      "mir",
+      "sich"
+     ],
+     "fr": "Je me connecte tout de suite."
+    },
+    {
+     "de": "Können Sie mich ___?",
+     "answer": "hören",
+     "options": [
+      "hören",
+      "hört",
+      "gehört"
+     ],
+     "fr": "Vous m'entendez ?"
+    }
+   ]
+  },
+  {
+   "id": "u35l3",
+   "title": "Animer une réunion",
+   "tip": {
+    "title": "Mener une réunion",
+    "body": "<p>Ouvrir : <span class=\"de\">Lassen Sie uns anfangen.</span> — Donner la parole : <span class=\"de\">Ich gebe das Wort an …</span> — Noter une décision : <span class=\"de\">Ich halte fest: …</span> — Répartir : <span class=\"de\">Wer übernimmt …?</span> — Clore : <span class=\"de\">Ich schließe das Meeting.</span></p>"
+   },
+   "words": [
+    {
+     "de": "Runde",
+     "art": "die",
+     "fr": "le tour (de table)",
+     "ex": "Machen wir eine kurze Runde.",
+     "exfr": "Faisons un petit tour de table."
+    },
+    {
+     "de": "Wort",
+     "art": "das",
+     "fr": "la parole / le mot",
+     "pl": "die Wörter",
+     "ex": "Ich gebe das Wort an Lea.",
+     "exfr": "Je donne la parole à Lea."
+    },
+    {
+     "de": "Schritt",
+     "art": "der",
+     "fr": "l'étape / le pas",
+     "pl": "die Schritte",
+     "ex": "Was ist der nächste Schritt?",
+     "exfr": "Quelle est la prochaine étape ?"
+    },
+    {
+     "de": "festhalten",
+     "fr": "retenir / consigner",
+     "ex": "Halten wir das fest.",
+     "exfr": "Retenons cela."
+    },
+    {
+     "de": "übernehmen",
+     "fr": "prendre en charge",
+     "ex": "Wer übernimmt diese Aufgabe?",
+     "exfr": "Qui se charge de cette tâche ?"
+    },
+    {
+     "de": "abschließen",
+     "fr": "conclure / clore",
+     "ex": "Lass uns das Thema abschließen.",
+     "exfr": "Clôturons ce sujet."
+    },
+    {
+     "de": "Wortmeldung",
+     "art": "die",
+     "fr": "la prise de parole",
+     "ex": "Gibt es weitere Wortmeldungen?",
+     "exfr": "Y a-t-il d'autres prises de parole ?"
+    },
+    {
+     "de": "kurz",
+     "fr": "bref / brièvement",
+     "ex": "Ich fasse mich kurz.",
+     "exfr": "Je serai bref."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Lassen Sie uns mit einer kurzen Vorstellungsrunde beginnen.",
+     "fr": "Commençons par un bref tour de table."
+    },
+    {
+     "de": "Wer übernimmt die nächsten Schritte?",
+     "fr": "Qui se charge des prochaines étapes ?"
+    },
+    {
+     "de": "Ich halte fest: Thomas schickt das Protokoll bis Freitag.",
+     "fr": "Je note : Thomas envoie le compte rendu d'ici vendredi."
+    },
+    {
+     "de": "Wenn es keine Fragen mehr gibt, schließe ich das Meeting.",
+     "fr": "S'il n'y a plus de questions, je clos la réunion."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich gebe das Wort ___ Lea.",
+     "answer": "an",
+     "options": [
+      "an",
+      "zu",
+      "für"
+     ],
+     "fr": "Je donne la parole à Lea."
+    },
+    {
+     "de": "Wer ___ diese Aufgabe?",
+     "answer": "übernimmt",
+     "options": [
+      "übernimmt",
+      "übernehmt",
+      "nimmt über"
+     ],
+     "fr": "Qui se charge de cette tâche ?",
+     "why": "über- inséparable ici."
+    },
+    {
+     "de": "Halten wir das ___.",
+     "answer": "fest",
+     "options": [
+      "fest",
+      "an",
+      "ab"
+     ],
+     "fr": "Retenons cela."
+    },
+    {
+     "de": "Ich ___ mich kurz.",
+     "answer": "fasse",
+     "options": [
+      "fasse",
+      "fasst",
+      "fassen"
+     ],
+     "fr": "Je serai bref."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Une visio qui coince",
+  "context": "Thomas anime une réunion à distance avec un client à Zurich.",
+  "lines": [
+   {
+    "who": "Thomas",
+    "de": "Guten Morgen zusammen! Können Sie mich gut hören?",
+    "fr": "Bonjour à tous ! Vous m'entendez bien ?"
+   },
+   {
+    "who": "Frau Meier",
+    "de": "Ja, aber Ihr Bild ist etwas verzögert.",
+    "fr": "Oui, mais votre image est un peu décalée."
+   },
+   {
+    "who": "Thomas",
+    "de": "Kein Problem, ich schalte die Kamera aus. Ich teile jetzt meinen Bildschirm.",
+    "fr": "Pas de problème, je coupe ma caméra. Je partage maintenant mon écran."
+   },
+   {
+    "who": "Herr Keller",
+    "de": "Entschuldigung, ich war noch stummgeschaltet. Können wir mit dem ersten Punkt anfangen?",
+    "fr": "Pardon, mon micro était encore coupé. Pouvons-nous commencer par le premier point ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Gern. Ich halte am Ende die nächsten Schritte fest und schicke das Protokoll.",
+    "fr": "Volontiers. À la fin, je noterai les prochaines étapes et j'enverrai le compte rendu."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quel problème technique y a-t-il ?",
+    "options": [
+     "L'image de Thomas est décalée",
+     "Le son ne fonctionne pas",
+     "Le lien est faux"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Que fait Thomas ?",
+    "options": [
+     "Il coupe sa caméra et partage son écran",
+     "Il raccroche",
+     "Il reporte la réunion"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Que fera-t-il à la fin ?",
+    "options": [
+     "Noter les prochaines étapes et envoyer le compte rendu",
+     "Envoyer une facture",
+     "Fixer un dîner"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

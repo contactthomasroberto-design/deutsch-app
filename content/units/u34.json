@@ -1,0 +1,450 @@
+{
+ "id": "u34",
+ "level": "B1",
+ "title": "Langue administrative",
+ "desc": "Nominalisation et courrier officiel",
+ "lessons": [
+  {
+   "id": "u34l1",
+   "title": "Les noms en -ung",
+   "tip": {
+    "title": "Du verbe au nom",
+    "body": "<p>La langue administrative transforme les verbes en noms. Le suffixe le plus fréquent est <b>-ung</b> (toujours féminin) :</p><p><span class=\"de\">einführen → die Einführung</span>, <span class=\"de\">umsetzen → die Umsetzung</span>, <span class=\"de\">genehmigen → die Genehmigung</span></p><p><span class=\"de\">Wir verbessern die Qualität.</span> → <span class=\"de\">Zur Verbesserung der Qualität …</span></p>"
+   },
+   "words": [
+    {
+     "de": "Einführung",
+     "art": "die",
+     "fr": "l'introduction / la mise en place",
+     "ex": "Die Einführung des neuen Systems dauert ein Jahr.",
+     "exfr": "La mise en place du nouveau système prend un an."
+    },
+    {
+     "de": "Umsetzung",
+     "art": "die",
+     "fr": "la mise en œuvre",
+     "ex": "Die Umsetzung ist schwierig.",
+     "exfr": "La mise en œuvre est difficile."
+    },
+    {
+     "de": "Anpassung",
+     "art": "die",
+     "fr": "l'adaptation / l'ajustement",
+     "pl": "die Anpassungen",
+     "ex": "Eine Anpassung der Gebühren ist nötig.",
+     "exfr": "Un ajustement des frais est nécessaire."
+    },
+    {
+     "de": "Genehmigung",
+     "art": "die",
+     "fr": "l'autorisation",
+     "pl": "die Genehmigungen",
+     "ex": "Wir warten auf die Genehmigung der FINMA.",
+     "exfr": "Nous attendons l'autorisation de la FINMA."
+    },
+    {
+     "de": "Verbesserung",
+     "art": "die",
+     "fr": "l'amélioration",
+     "pl": "die Verbesserungen",
+     "ex": "Danke für die Verbesserungen.",
+     "exfr": "Merci pour les améliorations."
+    },
+    {
+     "de": "Bearbeitung",
+     "art": "die",
+     "fr": "le traitement",
+     "ex": "Die Bearbeitung dauert zehn Tage.",
+     "exfr": "Le traitement prend dix jours."
+    },
+    {
+     "de": "Zustimmung",
+     "art": "die",
+     "fr": "l'accord / l'approbation",
+     "ex": "Ohne Zustimmung des Kunden geht es nicht.",
+     "exfr": "Sans l'accord du client, ce n'est pas possible."
+    },
+    {
+     "de": "Einhaltung",
+     "art": "die",
+     "fr": "le respect (des règles)",
+     "ex": "Die Einhaltung der Regeln wird kontrolliert.",
+     "exfr": "Le respect des règles est contrôlé."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Nach der Einführung des Systems wurden die Prozesse schneller.",
+     "fr": "Après la mise en place du système, les processus sont devenus plus rapides."
+    },
+    {
+     "de": "Zur Verbesserung der Qualität führen wir neue Kontrollen ein.",
+     "fr": "Pour améliorer la qualité, nous introduisons de nouveaux contrôles."
+    },
+    {
+     "de": "Die Bearbeitung Ihres Antrags dauert etwa zwei Wochen.",
+     "fr": "Le traitement de votre demande prend environ deux semaines."
+    },
+    {
+     "de": "Bei Fragen zur Umsetzung wenden Sie sich bitte an uns.",
+     "fr": "Pour toute question sur la mise en œuvre, veuillez vous adresser à nous."
+    }
+   ],
+   "drills": [
+    {
+     "de": "verbessern → die ___",
+     "answer": "Verbesserung",
+     "options": [
+      "Verbesserung",
+      "Verbesserheit",
+      "Verbessern"
+     ]
+    },
+    {
+     "de": "umsetzen → die ___",
+     "answer": "Umsetzung",
+     "options": [
+      "Umsetzung",
+      "Umsatz",
+      "Umsetzheit"
+     ],
+     "why": "Attention : der Umsatz = le chiffre d'affaires."
+    },
+    {
+     "de": "Nach ___ Einführung des Systems …",
+     "answer": "der",
+     "options": [
+      "der",
+      "die",
+      "des"
+     ],
+     "fr": "Après la mise en place du système…",
+     "why": "nach + datif féminin : der."
+    },
+    {
+     "de": "Zur ___ der Qualität …",
+     "answer": "Verbesserung",
+     "options": [
+      "Verbesserung",
+      "Bearbeitung",
+      "Zustimmung"
+     ],
+     "fr": "Pour améliorer la qualité…"
+    }
+   ]
+  },
+  {
+   "id": "u34l2",
+   "title": "-heit, -keit",
+   "tip": {
+    "title": "Les noms abstraits",
+    "body": "<p>Les adjectifs deviennent des noms avec <b>-heit</b> ou <b>-keit</b> (toujours féminins) :</p><p><span class=\"de\">frei → die Freiheit</span>, <span class=\"de\">nachhaltig → die Nachhaltigkeit</span>, <span class=\"de\">zuverlässig → die Zuverlässigkeit</span></p><p>-keit après -ig, -lich, -bar, -sam ; -heit ailleurs.</p>"
+   },
+   "words": [
+    {
+     "de": "Nachhaltigkeit",
+     "art": "die",
+     "fr": "la durabilité",
+     "ex": "Nachhaltigkeit ist ein wichtiges Thema.",
+     "exfr": "La durabilité est un sujet important."
+    },
+    {
+     "de": "Transparenz",
+     "art": "die",
+     "fr": "la transparence",
+     "ex": "Transparenz schafft Vertrauen.",
+     "exfr": "La transparence crée la confiance."
+    },
+    {
+     "de": "Verfügbarkeit",
+     "art": "die",
+     "fr": "la disponibilité",
+     "ex": "Die Verfügbarkeit der Daten ist gut.",
+     "exfr": "La disponibilité des données est bonne."
+    },
+    {
+     "de": "Zuverlässigkeit",
+     "art": "die",
+     "fr": "la fiabilité",
+     "ex": "Zuverlässigkeit ist uns wichtig.",
+     "exfr": "La fiabilité est importante pour nous."
+    },
+    {
+     "de": "Vertraulichkeit",
+     "art": "die",
+     "fr": "la confidentialité",
+     "ex": "Wir garantieren Vertraulichkeit.",
+     "exfr": "Nous garantissons la confidentialité."
+    },
+    {
+     "de": "Gesundheit",
+     "art": "die",
+     "fr": "la santé",
+     "ex": "Gesundheit ist das Wichtigste.",
+     "exfr": "La santé, c'est le plus important."
+    },
+    {
+     "de": "Freiheit",
+     "art": "die",
+     "fr": "la liberté",
+     "ex": "Ich schätze meine Freiheit.",
+     "exfr": "J'apprécie ma liberté."
+    },
+    {
+     "de": "Schwierigkeit",
+     "art": "die",
+     "fr": "la difficulté",
+     "pl": "die Schwierigkeiten",
+     "ex": "Gibt es Schwierigkeiten?",
+     "exfr": "Y a-t-il des difficultés ?"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Nachhaltigkeit wird für Anleger immer wichtiger.",
+     "fr": "La durabilité devient de plus en plus importante pour les investisseurs."
+    },
+    {
+     "de": "Wir garantieren absolute Vertraulichkeit.",
+     "fr": "Nous garantissons une confidentialité absolue."
+    },
+    {
+     "de": "Transparenz bei den Gebühren schafft Vertrauen.",
+     "fr": "La transparence des frais crée la confiance."
+    },
+    {
+     "de": "Die Zuverlässigkeit unserer Daten ist entscheidend.",
+     "fr": "La fiabilité de nos données est décisive."
+    }
+   ],
+   "drills": [
+    {
+     "de": "zuverlässig → die ___",
+     "answer": "Zuverlässigkeit",
+     "options": [
+      "Zuverlässigkeit",
+      "Zuverlässigheit",
+      "Zuverlässigung"
+     ],
+     "why": "Après -ig : -keit."
+    },
+    {
+     "de": "frei → die ___",
+     "answer": "Freiheit",
+     "options": [
+      "Freiheit",
+      "Freikeit",
+      "Freiung"
+     ]
+    },
+    {
+     "de": "verfügbar → die ___",
+     "answer": "Verfügbarkeit",
+     "options": [
+      "Verfügbarkeit",
+      "Verfügbarheit",
+      "Verfügung"
+     ],
+     "why": "Après -bar : -keit."
+    },
+    {
+     "de": "Les noms en -heit, -keit et -ung sont…",
+     "answer": "féminins (die)",
+     "options": [
+      "féminins (die)",
+      "masculins (der)",
+      "neutres (das)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u34l3",
+   "title": "Le courrier officiel",
+   "tip": {
+    "title": "Formules de lettres officielles",
+    "body": "<p><span class=\"de\">Hiermit …</span> (par la présente), <span class=\"de\">Bezüglich Ihres Schreibens vom …</span> (en référence à votre courrier du…), <span class=\"de\">Beiliegend erhalten Sie …</span> (vous trouverez ci-joint…), <span class=\"de\">gemäß</span> + datif (conformément à).</p><p><span class=\"de\">bezüglich</span> est suivi du génitif.</p>"
+   },
+   "words": [
+    {
+     "de": "Schreiben",
+     "art": "das",
+     "fr": "le courrier / la lettre",
+     "ex": "Das Schreiben kam per Post.",
+     "exfr": "Le courrier est arrivé par la poste."
+    },
+    {
+     "de": "bezüglich",
+     "fr": "concernant",
+     "ex": "Ich schreibe Ihnen bezüglich der Rechnung.",
+     "exfr": "Je vous écris concernant la facture."
+    },
+    {
+     "de": "gemäß",
+     "fr": "conformément à",
+     "ex": "Gemäß Vertrag müssen Sie bis Montag zahlen.",
+     "exfr": "Conformément au contrat, vous devez payer d'ici lundi."
+    },
+    {
+     "de": "hiermit",
+     "fr": "par la présente",
+     "ex": "Hiermit kündige ich meinen Vertrag.",
+     "exfr": "Par la présente, je résilie mon contrat."
+    },
+    {
+     "de": "beiliegend",
+     "fr": "ci-joint",
+     "ex": "Beiliegend finden Sie die Unterlagen.",
+     "exfr": "Vous trouverez ci-joint les documents."
+    },
+    {
+     "de": "fristgerecht",
+     "fr": "dans les délais",
+     "ex": "Bitte zahlen Sie fristgerecht.",
+     "exfr": "Merci de payer dans les délais."
+    },
+    {
+     "de": "Einspruch",
+     "art": "der",
+     "fr": "l'opposition / le recours",
+     "ex": "Ich erhebe Einspruch.",
+     "exfr": "Je fais opposition."
+    },
+    {
+     "de": "erhalten",
+     "fr": "recevoir",
+     "ex": "Haben Sie meine E-Mail erhalten?",
+     "exfr": "Avez-vous reçu mon e-mail ?"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Hiermit bestätigen wir den Erhalt Ihrer Unterlagen.",
+     "fr": "Par la présente, nous accusons réception de vos documents."
+    },
+    {
+     "de": "Bezüglich Ihres Schreibens vom 3. März teilen wir Ihnen Folgendes mit.",
+     "fr": "En référence à votre courrier du 3 mars, nous vous communiquons ce qui suit."
+    },
+    {
+     "de": "Gemäß Artikel 5 des Vertrags beträgt die Kündigungsfrist drei Monate.",
+     "fr": "Conformément à l'article 5 du contrat, le délai de résiliation est de trois mois."
+    },
+    {
+     "de": "Beiliegend erhalten Sie die unterschriebene Vereinbarung.",
+     "fr": "Vous trouverez ci-joint la convention signée."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Bezüglich ___ Anfrage …",
+     "answer": "Ihrer",
+     "options": [
+      "Ihrer",
+      "Ihre",
+      "Ihren"
+     ],
+     "fr": "Concernant votre demande…",
+     "why": "bezüglich + génitif : Ihrer."
+    },
+    {
+     "de": "___ kündige ich den Vertrag.",
+     "answer": "Hiermit",
+     "options": [
+      "Hiermit",
+      "Beiliegend",
+      "Gemäß"
+     ],
+     "fr": "Par la présente, je résilie le contrat."
+    },
+    {
+     "de": "Gemäß ___ Vertrag …",
+     "answer": "dem",
+     "options": [
+      "dem",
+      "des",
+      "den"
+     ],
+     "fr": "Conformément au contrat…",
+     "why": "gemäß + datif."
+    },
+    {
+     "de": "Wir haben Ihr Schreiben ___.",
+     "answer": "erhalten",
+     "options": [
+      "erhalten",
+      "geerhalten",
+      "erhaltet"
+     ],
+     "fr": "Nous avons reçu votre courrier.",
+     "why": "Préfixe er- : pas de ge-."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Une lettre de l'administration",
+  "context": "Thomas aide un collègue à comprendre un courrier officiel.",
+  "lines": [
+   {
+    "who": "Marco",
+    "de": "Kannst du mir helfen? Ich verstehe dieses Schreiben nicht ganz.",
+    "fr": "Tu peux m'aider ? Je ne comprends pas bien ce courrier."
+   },
+   {
+    "who": "Thomas",
+    "de": "Zeig mal. Es ist von der Steuerverwaltung, bezüglich deiner Steuererklärung.",
+    "fr": "Montre. C'est l'administration fiscale, au sujet de ta déclaration d'impôts."
+   },
+   {
+    "who": "Marco",
+    "de": "Und was wollen sie?",
+    "fr": "Et qu'est-ce qu'ils veulent ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Gemäß dem Schreiben fehlen noch zwei Belege. Du musst sie fristgerecht einreichen, bis zum 30. April.",
+    "fr": "D'après le courrier, il manque encore deux justificatifs. Tu dois les envoyer dans les délais, d'ici le 30 avril."
+   },
+   {
+    "who": "Marco",
+    "de": "Und wenn ich nicht einverstanden bin?",
+    "fr": "Et si je ne suis pas d'accord ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Dann kannst du innerhalb von dreißig Tagen Einspruch erheben.",
+    "fr": "Alors tu peux faire opposition dans un délai de trente jours."
+   }
+  ],
+  "questions": [
+   {
+    "q": "De qui vient le courrier ?",
+    "options": [
+     "De l'administration fiscale",
+     "De la banque",
+     "De son employeur"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Que manque-t-il ?",
+    "options": [
+     "Deux justificatifs",
+     "Une signature",
+     "Un paiement"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quel est le délai pour faire opposition ?",
+    "options": [
+     "Trente jours",
+     "Trois mois",
+     "Une semaine"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

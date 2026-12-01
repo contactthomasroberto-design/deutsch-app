@@ -11,7 +11,7 @@
 
 const app = document.getElementById('app');
 const KEY = 'deutsch-v1';
-const APP_VERSION = '1.2.0';
+const APP_VERSION = '1.3.0';
 
 /* ---------- utilitaires ---------- */
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -24,6 +24,9 @@ const today = () => ymd(new Date());
 function addDays(s, n) { const [y, m, d] = s.split('-').map(Number); return ymd(new Date(y, m - 1, d + n)); }
 function daysBetween(a, b) { const [y1, m1, d1] = a.split('-').map(Number), [y2, m2, d2] = b.split('-').map(Number); return Math.round((Date.UTC(y2, m2 - 1, d2) - Date.UTC(y1, m1 - 1, d1)) / 864e5); }
 const wkey = w => (w.art ? w.art + ' ' : '') + w.de;
+// sens « nus » d'une traduction : « l'heure / la montre (CH) » → ['l'heure', 'la montre']
+const frParts = w => String(w.fr).toLowerCase().replace(/\([^)]*\)/g, '').split(/\s*[\/=]\s*/).map(x => x.replace(/[!?.]/g, '').trim()).filter(Boolean);
+const sameMeaning = (a, b) => { const pa = frParts(a); return frParts(b).some(x => pa.includes(x)); };
 
 function norm(s) {
   return String(s).toLowerCase().replace(/ß/g, 'ss').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue')
@@ -298,7 +301,7 @@ function homeHTML() {
     h += '</ol></section>';
   });
   if (!nl) h += '<p class="muted center pad">Tu as terminé toutes les leçons disponibles. Continue tes révisions pour ancrer ce que tu as appris.</p>';
-  else h += '<p class="muted center pad small">Nouvelles unités en préparation.</p>';
+  else h += '<p class="muted center pad small">Parcours complet A1 → B2.</p>';
   return h;
 }
 
@@ -427,7 +430,7 @@ function distractors(w, field, n, pool) {
   const learned = learnedWords().map(k => WORDS[k]);
   const src = shuffle(pool || []).concat(shuffle(learned), shuffle(wordPool()));
   const out = [];
-  for (const x of src) { const v = field === 'fr' ? x.fr : wkey(x); if (v !== ans && !out.includes(v) && norm(v) !== norm(ans)) out.push(v); if (out.length >= n) break; }
+  for (const x of src) { const v = field === 'fr' ? x.fr : wkey(x); if (v !== ans && !out.includes(v) && norm(v) !== norm(ans) && !sameMeaning(w, x)) out.push(v); if (out.length >= n) break; }
   return out;
 }
 
@@ -603,6 +606,8 @@ const EX = {
         if (na === nv) return {ok: true, near: true, sol: a, say: ans, note: /[A-ZÄÖÜ]/.test(w.de[0]) && v.replace(/^(der|die|das)\s+/i, '')[0] !== w.de[0] ? 'En allemand, tous les noms prennent une majuscule.' : 'Attention aux accents (ä, ö, ü, ß).'};
         if (na.length >= 5 && lev(na, nv) === 1) return {ok: true, near: true, sol: a, say: ans, note: 'Petite faute de frappe.'};
       }
+      const syn = Object.values(WORDS).find(x => x.key !== ans && sameMeaning(w, x) && (norm(x.key) === nv || norm(x.de) === nv));
+      if (syn) return {ok: true, near: true, sol: ans, say: ans, note: `« ${syn.key} » est aussi correct ; ici, on cherchait « ${ans} ».`};
       if (w.art) { const bare = norm(w.de); if (nv === bare || lev(nv, bare) <= 1) return {ok: false, sol: ans, say: ans, note: 'N\'oublie pas l\'article : il fait partie du mot.'};
         const m = nv.match(/^(der|die|das) (.+)$/); if (m && (m[2] === bare || lev(m[2], bare) <= 1) && m[1] !== w.art) return {ok: false, sol: ans, say: ans, note: 'Le mot est juste, mais pas l\'article.'}; }
       return {ok: false, sol: ans, say: ans};
