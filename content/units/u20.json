@@ -1,0 +1,437 @@
+{
+ "id": "u20",
+ "level": "A2",
+ "title": "Expliquer",
+ "desc": "weil, dass, wenn : le verbe à la fin",
+ "lessons": [
+  {
+   "id": "u20l1",
+   "title": "Parce que",
+   "tip": {
+    "title": "weil ou denn ?",
+    "body": "<p><span class=\"de\">weil</span> (parce que) ouvre une <b>subordonnée</b> : le verbe conjugué part <b>à la fin</b>.</p><p><span class=\"de\">Ich komme nicht, weil ich krank bin.</span></p><p><span class=\"de\">denn</span> (car) garde l'ordre normal : <span class=\"de\">Ich komme nicht, denn ich bin krank.</span></p><p><span class=\"de\">deshalb</span> (c'est pourquoi) occupe la 1re place, donc inversion : <span class=\"de\">Ich bin krank, deshalb komme ich nicht.</span></p>"
+   },
+   "words": [
+    {
+     "de": "weil",
+     "fr": "parce que",
+     "ex": "Ich komme nicht, weil ich krank bin.",
+     "exfr": "Je ne viens pas parce que je suis malade."
+    },
+    {
+     "de": "denn",
+     "fr": "car",
+     "ex": "Ich bleibe zu Hause, denn ich bin müde.",
+     "exfr": "Je reste à la maison, car je suis fatigué."
+    },
+    {
+     "de": "warum",
+     "fr": "pourquoi",
+     "ex": "Warum lernst du Deutsch?",
+     "exfr": "Pourquoi apprends-tu l'allemand ?"
+    },
+    {
+     "de": "deshalb",
+     "fr": "c'est pourquoi",
+     "ex": "Es regnet, deshalb bleibe ich zu Hause.",
+     "exfr": "Il pleut, c'est pourquoi je reste à la maison."
+    },
+    {
+     "de": "Grund",
+     "art": "der",
+     "fr": "la raison",
+     "pl": "die Gründe",
+     "ex": "Was ist der Grund?",
+     "exfr": "Quelle est la raison ?"
+    },
+    {
+     "de": "Verspätung",
+     "art": "die",
+     "fr": "le retard",
+     "ex": "Entschuldigen Sie die Verspätung.",
+     "exfr": "Excusez le retard."
+    },
+    {
+     "de": "Stau",
+     "art": "der",
+     "fr": "l'embouteillage",
+     "ex": "Ich stehe im Stau.",
+     "exfr": "Je suis dans les bouchons."
+    },
+    {
+     "de": "Wetter",
+     "art": "das",
+     "fr": "le temps (météo)",
+     "ex": "Wie ist das Wetter?",
+     "exfr": "Quel temps fait-il ?"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich lerne Deutsch, weil ich in Zürich arbeiten möchte.",
+     "fr": "J'apprends l'allemand parce que je veux travailler à Zurich."
+    },
+    {
+     "de": "Ich komme später, weil der Zug Verspätung hat.",
+     "fr": "J'arrive plus tard parce que le train a du retard."
+    },
+    {
+     "de": "Warum bist du so müde?",
+     "fr": "Pourquoi es-tu si fatigué ?"
+    },
+    {
+     "de": "Es gibt Stau, deshalb nehme ich den Zug.",
+     "fr": "Il y a des bouchons, c'est pourquoi je prends le train."
+    }
+   ],
+   "drills": [
+    {
+     "de": "___",
+     "answer": "Ich bleibe zu Hause, weil ich krank bin.",
+     "options": [
+      "Ich bleibe zu Hause, weil ich krank bin.",
+      "Ich bleibe zu Hause, weil ich bin krank.",
+      "Ich bleibe zu Hause, weil bin ich krank."
+     ],
+     "fr": "Je reste à la maison parce que je suis malade.",
+     "why": "Après weil, le verbe va à la fin."
+    },
+    {
+     "de": "Ich komme nicht, ___ ich keine Zeit habe.",
+     "answer": "weil",
+     "options": [
+      "weil",
+      "denn",
+      "deshalb"
+     ],
+     "fr": "Je ne viens pas parce que je n'ai pas le temps.",
+     "why": "Verbe à la fin → weil."
+    },
+    {
+     "de": "Ich komme nicht, ___ ich habe keine Zeit.",
+     "answer": "denn",
+     "options": [
+      "denn",
+      "weil",
+      "dass"
+     ],
+     "fr": "Je ne viens pas, car je n'ai pas le temps.",
+     "why": "Ordre normal → denn."
+    },
+    {
+     "de": "Es regnet, ___ nehme ich den Bus.",
+     "answer": "deshalb",
+     "options": [
+      "deshalb",
+      "weil",
+      "denn"
+     ],
+     "fr": "Il pleut, c'est pourquoi je prends le bus.",
+     "why": "Inversion après deshalb."
+    }
+   ]
+  },
+  {
+   "id": "u20l2",
+   "title": "Je pense que…",
+   "tip": {
+    "title": "dass",
+    "body": "<p><span class=\"de\">dass</span> (que) introduit une subordonnée : verbe <b>à la fin</b>.</p><p><span class=\"de\">Ich glaube, dass die Zinsen steigen.</span></p><p>Ne pas confondre <span class=\"de\">dass</span> (conjonction) et <span class=\"de\">das</span> (article / pronom).</p><p><span class=\"de\">wissen</span> est irrégulier : <span class=\"de\">ich weiß, du weißt, er weiß</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "dass",
+     "fr": "que (conjonction)",
+     "ex": "Ich weiß, dass du recht hast.",
+     "exfr": "Je sais que tu as raison."
+    },
+    {
+     "de": "glauben",
+     "fr": "croire",
+     "ex": "Ich glaube, das stimmt.",
+     "exfr": "Je crois que c'est juste."
+    },
+    {
+     "de": "denken",
+     "fr": "penser",
+     "ex": "Was denkst du?",
+     "exfr": "Qu'en penses-tu ?"
+    },
+    {
+     "de": "hoffen",
+     "fr": "espérer",
+     "ex": "Ich hoffe, alles ist gut.",
+     "exfr": "J'espère que tout va bien."
+    },
+    {
+     "de": "wissen",
+     "fr": "savoir",
+     "ex": "Weißt du, wo Lea ist?",
+     "exfr": "Sais-tu où est Lea ?"
+    },
+    {
+     "de": "meinen",
+     "fr": "penser / vouloir dire",
+     "ex": "Was meinen Sie?",
+     "exfr": "Qu'en pensez-vous ?"
+    },
+    {
+     "de": "sagen",
+     "fr": "dire",
+     "ex": "Was sagt der Chef?",
+     "exfr": "Que dit le chef ?"
+    },
+    {
+     "de": "Meinung",
+     "art": "die",
+     "fr": "l'avis / l'opinion",
+     "ex": "Meiner Meinung nach ist das zu teuer.",
+     "exfr": "À mon avis, c'est trop cher."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich glaube, dass die Zinsen steigen.",
+     "fr": "Je crois que les taux vont monter."
+    },
+    {
+     "de": "Ich hoffe, dass du bald kommst.",
+     "fr": "J'espère que tu viendras bientôt."
+    },
+    {
+     "de": "Der Chef sagt, dass das Meeting verschoben ist.",
+     "fr": "Le chef dit que la réunion est reportée."
+    },
+    {
+     "de": "Weißt du, dass Lea eine neue Stelle hat?",
+     "fr": "Tu sais que Lea a un nouveau poste ?"
+    }
+   ],
+   "drills": [
+    {
+     "de": "___",
+     "answer": "Ich glaube, dass er recht hat.",
+     "options": [
+      "Ich glaube, dass er recht hat.",
+      "Ich glaube, dass er hat recht.",
+      "Ich glaube, dass hat er recht."
+     ],
+     "fr": "Je crois qu'il a raison.",
+     "why": "Après dass, le verbe va à la fin."
+    },
+    {
+     "de": "Ich ___, dass das stimmt.",
+     "answer": "weiß",
+     "options": [
+      "weiß",
+      "wisse",
+      "weißt"
+     ],
+     "fr": "Je sais que c'est vrai.",
+     "why": "wissen : ich weiß."
+    },
+    {
+     "de": "Er sagt, dass er morgen ___.",
+     "answer": "kommt",
+     "options": [
+      "kommt",
+      "kommen",
+      "komme"
+     ],
+     "fr": "Il dit qu'il vient demain."
+    },
+    {
+     "de": "Ich hoffe, ___ es dir gut geht.",
+     "answer": "dass",
+     "options": [
+      "dass",
+      "das",
+      "weil"
+     ],
+     "fr": "J'espère que tu vas bien.",
+     "why": "Conjonction « que » : dass."
+    }
+   ]
+  },
+  {
+   "id": "u20l3",
+   "title": "Si, quand",
+   "tip": {
+    "title": "wenn",
+    "body": "<p><span class=\"de\">wenn</span> = si (condition) ou quand (habitude, futur). Verbe à la fin.</p><p>Si la phrase <b>commence</b> par la subordonnée, elle compte comme la 1re position : le verbe principal suit directement.</p><p><span class=\"de\">Wenn ich Zeit habe, komme ich.</span> → verbe, virgule, verbe.</p>"
+   },
+   "words": [
+    {
+     "de": "wenn",
+     "fr": "si / quand",
+     "ex": "Wenn du Zeit hast, ruf mich an.",
+     "exfr": "Si tu as le temps, appelle-moi."
+    },
+    {
+     "de": "falls",
+     "fr": "au cas où",
+     "ex": "Falls es Probleme gibt, sag Bescheid.",
+     "exfr": "En cas de problème, préviens-moi."
+    },
+    {
+     "de": "regnen",
+     "fr": "pleuvoir",
+     "ex": "Heute regnet es.",
+     "exfr": "Aujourd'hui, il pleut."
+    },
+    {
+     "de": "frei",
+     "fr": "libre",
+     "ex": "Bist du morgen frei?",
+     "exfr": "Es-tu libre demain ?"
+    },
+    {
+     "de": "fertig",
+     "fr": "prêt / terminé",
+     "ex": "Bist du fertig?",
+     "exfr": "As-tu fini ?"
+    },
+    {
+     "de": "Bescheid sagen",
+     "fr": "prévenir / tenir au courant",
+     "ex": "Kannst du mir Bescheid sagen?",
+     "exfr": "Peux-tu me prévenir ?"
+    },
+    {
+     "de": "sofort",
+     "fr": "tout de suite",
+     "ex": "Ich komme sofort!",
+     "exfr": "J'arrive tout de suite !"
+    },
+    {
+     "de": "Lust haben",
+     "fr": "avoir envie",
+     "ex": "Hast du Lust auf ein Bier?",
+     "exfr": "Tu as envie d'une bière ?"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Wenn ich Zeit habe, lerne ich Deutsch.",
+     "fr": "Quand j'ai le temps, j'apprends l'allemand."
+    },
+    {
+     "de": "Wenn es regnet, nehme ich den Bus.",
+     "fr": "Quand il pleut, je prends le bus."
+    },
+    {
+     "de": "Sag mir Bescheid, wenn du fertig bist.",
+     "fr": "Préviens-moi quand tu as fini."
+    },
+    {
+     "de": "Hast du heute Abend Lust auf Kino?",
+     "fr": "Tu as envie d'aller au cinéma ce soir ?"
+    }
+   ],
+   "drills": [
+    {
+     "de": "___",
+     "answer": "Wenn ich Zeit habe, komme ich.",
+     "options": [
+      "Wenn ich Zeit habe, komme ich.",
+      "Wenn ich Zeit habe, ich komme.",
+      "Wenn ich habe Zeit, komme ich."
+     ],
+     "fr": "Si j'ai le temps, je viens.",
+     "why": "Verbe à la fin dans la subordonnée, puis verbe principal."
+    },
+    {
+     "de": "Wenn es ___, bleibe ich zu Hause.",
+     "answer": "regnet",
+     "options": [
+      "regnet",
+      "regnen",
+      "regne"
+     ],
+     "fr": "S'il pleut, je reste à la maison."
+    },
+    {
+     "de": "Sag mir Bescheid, wenn du fertig ___.",
+     "answer": "bist",
+     "options": [
+      "bist",
+      "bin",
+      "ist"
+     ],
+     "fr": "Préviens-moi quand tu as fini."
+    },
+    {
+     "de": "___ du Hilfe brauchst, ruf mich an.",
+     "answer": "Wenn",
+     "options": [
+      "Wenn",
+      "Weil",
+      "Dass"
+     ],
+     "fr": "Si tu as besoin d'aide, appelle-moi."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Un retard",
+  "context": "Thomas appelle sa responsable depuis le train.",
+  "lines": [
+   {
+    "who": "Thomas",
+    "de": "Guten Morgen, Frau Huber. Ich komme heute leider später.",
+    "fr": "Bonjour, Madame Huber. Je vais malheureusement arriver plus tard aujourd'hui."
+   },
+   {
+    "who": "Frau Huber",
+    "de": "Warum? Ist etwas passiert?",
+    "fr": "Pourquoi ? Il s'est passé quelque chose ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Der Zug hat Verspätung, weil es ein technisches Problem gibt.",
+    "fr": "Le train a du retard parce qu'il y a un problème technique."
+   },
+   {
+    "who": "Frau Huber",
+    "de": "Kein Problem. Ich hoffe, dass Sie bis zehn Uhr da sind. Das Meeting mit dem Kunden ist wichtig.",
+    "fr": "Pas de problème. J'espère que vous serez là d'ici dix heures. La réunion avec le client est importante."
+   },
+   {
+    "who": "Thomas",
+    "de": "Ich denke, dass ich um halb zehn ankomme. Ich sage Ihnen Bescheid.",
+    "fr": "Je pense arriver à neuf heures et demie. Je vous tiens au courant."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Pourquoi Thomas est-il en retard ?",
+    "options": [
+     "Un problème technique sur le train",
+     "Il est malade",
+     "Il y a des bouchons"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "À quelle heure pense-t-il arriver ?",
+    "options": [
+     "9 h 30",
+     "10 h 30",
+     "9 h 00"
+    ],
+    "answer": 0,
+    "explain": "halb zehn = 9 h 30."
+   },
+   {
+    "q": "Pourquoi doit-il être là à 10 h ?",
+    "options": [
+     "Une réunion importante avec un client",
+     "Un déjeuner",
+     "Une formation"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

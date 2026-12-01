@@ -11,7 +11,7 @@
 
 const app = document.getElementById('app');
 const KEY = 'deutsch-v1';
-const APP_VERSION = '1.1.1';
+const APP_VERSION = '1.2.0';
 
 /* ---------- utilitaires ---------- */
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -40,7 +40,7 @@ const tokensOf = s => String(s).replace(/[.,!?;:«»"„“…]/g, ' ').split(/\
 /* ---------- état ---------- */
 const DEFAULTS = {
   xp: 0, xpDay: {}, streak: {n: 0, last: null}, done: {}, cards: {},
-  settings: {goal: 30, rate: 0.95, voice: '', vary: true, sounds: true, speak: true},
+  settings: {goal: 30, rate: 0.95, voice: '', vary: true, sounds: true, speak: true, engine: 'neural', gender: 'mix'},
   sprintBest: 0, speakPause: 0, started: null
 };
 let S = load();
@@ -111,6 +111,16 @@ const learnedWords = () => Object.keys(S.cards).filter(k => WORDS[k]);
 
 /* ---------- audio ---------- */
 let deVoices = [];
+// qualité d'une voix : Premium > Améliorée > voix réseau (Google, Microsoft Online) > voix connues > compactes
+function voiceRank(v) {
+  const n = (v.name + ' ' + (v.voiceURI || '')).toLowerCase();
+  if (/premium/.test(n)) return 5;
+  if (/enhanced|verbessert|erweitert|améliorée|natural|neural/.test(n)) return 4;
+  if (/google|online|microsoft/.test(n)) return 3;
+  if (/anna|helena|petra|markus|yannick|martin|katja|conrad/.test(n)) return 2;
+  if (/compact/.test(n)) return 0;
+  return 1;
+}
 function loadVoices() {
   if (!('speechSynthesis' in window)) return;
   const all = speechSynthesis.getVoices();
@@ -119,16 +129,79 @@ function loadVoices() {
   const bad = /(Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Wobble|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Zarvox|Albert|Fred|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Flo|Eddy|Reed|Sandy)/i;
   const clean = deVoices.filter(v => !bad.test(v.name));
   if (clean.length) deVoices = clean;
+  deVoices.sort((a, b) => voiceRank(b) - voiceRank(a) || (/de[-_]DE/i.test(b.lang) - /de[-_]DE/i.test(a.lang)));
 }
 if ('speechSynthesis' in window) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
-function mainVoice() { return deVoices.find(v => v.name === S.settings.voice) || deVoices.find(v => /de[-_]DE/i.test(v.lang) && /(Anna|Helena|Petra|Google)/i.test(v.name)) || deVoices.find(v => /de[-_]DE/i.test(v.lang)) || deVoices[0] || null; }
+function mainVoice() { return deVoices.find(v => v.name === S.settings.voice) || deVoices[0] || null; }
+// pour varier les voix, on ne garde que les meilleures (pas de voix compacte robotique si mieux existe)
+function goodVoices() { if (!deVoices.length) return []; const top = voiceRank(deVoices[0]); return deVoices.filter(v => voiceRank(v) >= Math.max(1, top - 1)); }
+
+// fichiers audio pré-enregistrés (voix neuronales) : content/audio/index.json = { "texte": "fichier.mp3" }
+let AUDIO = {}, audioEl = null;
+fetch('content/audio/index.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : {}).then(j => { AUDIO = j || {}; }).catch(() => {});
+// voix : m = Thorsten (homme), f = Kerstin (femme)
+function pickFile(f, vary) {
+  const files = Array.isArray(f) ? f : [f];
+  const m = files.find(x => x.startsWith('m_')) || files[0], w = files.find(x => x.startsWith('f_')) || files[0];
+  const g = S.settings.gender;
+  if (g === 'm') return m; if (g === 'f') return w;
+  return Math.random() < 0.5 ? m : w;
+}
+const isFemale = who => /^(Frau|Lea|Anna|Nina|Julia|Vermieterin|Verkäuferin|Kundin|Personalchefin|Chefin|Kollegin|Passantin|Ärztin|Mutter)/i.test(who || '') || /in$/.test(who || '');
+function playFile(text, opts) {
+  const f = AUDIO[text] || AUDIO[text.replace(/[.!?]+$/, '')];
+  if (!f || S.settings.engine === 'device') return false;
+  try {
+    if ('speechSynthesis' in window) speechSynthesis.cancel();
+    audioEl = audioEl || new Audio();
+    audioEl.pause();
+    audioEl.src = 'content/audio/' + pickFile(f, opts.vary);
+    audioEl.playbackRate = opts.slow ? 0.7 : Math.min(1.1, Math.max(0.8, S.settings.rate + 0.05));
+    if ('preservesPitch' in audioEl) audioEl.preservesPitch = true;
+    const p = audioEl.play(); if (p && p.catch) p.catch(() => sayTTS(text, opts));
+    return true;
+  } catch (e) { return false; }
+}
 function say(text, opts = {}) {
-  if (!('speechSynthesis' in window) || !text) return;
+  if (!text) return;
+  if (playFile(text, opts)) return;
+  sayTTS(text, opts);
+}
+// dialogue : chaque personnage garde sa voix (fichiers audio si disponibles, sinon voix de l'appareil)
+function playDialogue(lines) {
+  if ('speechSynthesis' in window) speechSynthesis.cancel();
+  if (audioEl) audioEl.pause();
+  const who = [...new Set(lines.map(l => l.who))];
+  const gv = goodVoices(); const vs = gv.length > 1 ? gv.slice(0, 2) : [mainVoice()];
+  let i = 0;
+  const nextLine = () => {
+    if (i >= lines.length || view !== 'session') return;
+    const ln = lines[i++], k = who.indexOf(ln.who);
+    const f = AUDIO[ln.de];
+    if (f && S.settings.engine !== 'device') {
+      const files = Array.isArray(f) ? f : [f];
+      audioEl = audioEl || new Audio();
+      audioEl.src = 'content/audio/' + ((isFemale(ln.who) ? files.find(x => x.startsWith('f_')) : files.find(x => x.startsWith('m_'))) || files[0]);
+      audioEl.playbackRate = Math.min(1.1, Math.max(0.8, S.settings.rate + 0.05));
+      audioEl.onended = () => { audioEl.onended = null; setTimeout(nextLine, 350); };
+      audioEl.play().catch(() => {});
+    } else if ('speechSynthesis' in window) {
+      const u = new SpeechSynthesisUtterance(ln.de); u.lang = 'de-DE';
+      const v = vs[k % vs.length]; if (v) { u.voice = v; u.lang = v.lang; }
+      u.rate = S.settings.rate; u.onend = () => setTimeout(nextLine, 350);
+      speechSynthesis.speak(u);
+    }
+  };
+  nextLine();
+}
+function sayTTS(text, opts = {}) {
+  if (!('speechSynthesis' in window)) return;
   const busy = speechSynthesis.speaking || speechSynthesis.pending;
   if (busy) speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
   u.lang = 'de-DE';
-  const v = (opts.vary && S.settings.vary && deVoices.length > 1) ? pick(deVoices) : mainVoice();
+  const gv = goodVoices();
+  const v = (opts.vary && S.settings.vary && gv.length > 1) ? pick(gv) : mainVoice();
   if (v) { u.voice = v; u.lang = v.lang; }
   u.rate = opts.slow ? 0.62 : S.settings.rate;
   // Safari perd parfois une phrase lancée juste après cancel() : on laisse un court délai seulement dans ce cas
@@ -245,7 +318,7 @@ function reviewHTML(due) {
   if (learned.length) {
     const rows = learned.map(k => ({k, r: cardR(S.cards[k])})).sort((a, b) => a.r - b.r);
     h += `<section class="block"><h2 class="h">Mes mots · ${learned.length}</h2><p class="muted small">Point plein = bien ancré · point vide = fragile</p><ul class="wl">` +
-      rows.map(({k, r}) => `<li data-say="${esc(WORDS[k].de)}"><span class="str s${r > 0.9 ? 3 : r > 0.75 ? 2 : 1}"></span><b>${artHTML(WORDS[k])}</b><span class="muted">${esc(WORDS[k].fr)}</span></li>`).join('') + '</ul></section>';
+      rows.map(({k, r}) => `<li data-say="${esc(k)}"><span class="str s${r > 0.9 ? 3 : r > 0.75 ? 2 : 1}"></span><b>${artHTML(WORDS[k])}</b><span class="muted">${esc(WORDS[k].fr)}</span></li>`).join('') + '</ul></section>';
   }
   return h;
 }
@@ -256,7 +329,7 @@ function gapOut(d) {
   const filled = blank ? d.de.replace('___', d.answer) : d.answer;
   const isQ = !d.de.includes('___');               // question en français (prononciation…)
   const frAns = /[«»]/.test(d.answer);
-  const say = isQ || frAns ? '' : /[«»]/.test(d.de) ? d.answer : filled;
+  const say = isQ || frAns ? '' : /[«»=]/.test(d.de) ? d.answer : filled;
   return {sol: filled, say};
 }
 // touches spéciales : ä ö ü ß, plus les majuscules si la réponse en contient (Übung, Öl, Äpfel…)
@@ -280,7 +353,8 @@ function profileHTML() {
   const days = [...Array(7)].map((_, i) => addDays(today(), i - 6));
   const max = Math.max(S.settings.goal, ...days.map(d => S.xpDay[d] || 0));
   const dn = ['di', 'lu', 'ma', 'me', 'je', 've', 'sa'];
-  const voices = deVoices.map(v => `<option ${v.name === (mainVoice() || {}).name ? 'selected' : ''}>${esc(v.name)}</option>`).join('');
+  const QL = ['compacte', '', 'standard', 'en ligne', 'améliorée', 'premium'];
+  const voices = deVoices.map(v => `<option value="${esc(v.name)}" ${v.name === (mainVoice() || {}).name ? 'selected' : ''}>${esc(v.name)}${QL[voiceRank(v)] ? ' · ' + QL[voiceRank(v)] : ''}</option>`).join('');
   const levels = {};
   LESSONS.forEach(l => { const lv = COURSE.units[l.unit].level || 'A1'; levels[lv] = levels[lv] || {t: 0, d: 0}; levels[lv].t++; if (isDone(l)) levels[lv].d++; });
   return `
@@ -300,11 +374,13 @@ function profileHTML() {
   <section class="block"><h2 class="h">Réglages</h2>
     <div class="set"><label>Objectif quotidien</label><div class="seg">${[20, 30, 50, 80].map(g => `<button data-act="goal" data-v="${g}" class="${S.settings.goal === g ? 'on' : ''}">${g}</button>`).join('')}</div></div>
     <div class="set"><label>Vitesse de la voix</label><div class="seg">${[[0.8, 'Lente'], [0.95, 'Normale'], [1.05, 'Rapide']].map(([v, l]) => `<button data-act="rate" data-v="${v}" class="${S.settings.rate === v ? 'on' : ''}">${l}</button>`).join('')}</div></div>
-    <div class="set"><label>Voix principale</label>${voices ? `<select data-act="voice">${voices}</select>` : '<span class="muted small">Aucune voix allemande</span>'}</div>
-    <div class="set"><label>Varier les voix à l'écoute<small>Entraîne l'oreille à plusieurs locuteurs</small></label><input type="checkbox" data-act="vary" ${S.settings.vary ? 'checked' : ''}></div>
+    <div class="set"><label>Voix<small>Voix neuronales enregistrées, ou voix de l'iPhone</small></label><div class="seg">${[['neural', 'Neuronales'], ['device', 'iPhone']].map(([v, l]) => `<button data-act="engine" data-v="${v}" class="${S.settings.engine === v ? 'on' : ''}">${l}</button>`).join('')}</div></div>
+    ${S.settings.engine === 'neural' ? `<div class="set"><label>Locuteur</label><div class="seg">${[['mix', 'Alterner'], ['f', 'Femme'], ['m', 'Homme']].map(([v, l]) => `<button data-act="gender" data-v="${v}" class="${S.settings.gender === v ? 'on' : ''}">${l}</button>`).join('')}</div></div>` : ''}
+    <div class="set"><label>Voix de l'iPhone<small>Utilisée quand aucun enregistrement n'existe</small></label>${voices ? `<select data-act="voice">${voices}</select>` : '<span class="muted small">Aucune voix allemande</span>'}</div>
+    <div class="set"><label>Varier les voix de l'iPhone<small>Entraîne l'oreille à plusieurs locuteurs</small></label><input type="checkbox" data-act="vary" ${S.settings.vary ? 'checked' : ''}></div>
     <div class="set"><label>Exercices de prononciation${SR ? '' : '<small>Non pris en charge par ce navigateur</small>'}</label><input type="checkbox" data-act="speakset" ${S.settings.speak ? 'checked' : ''} ${SR ? '' : 'disabled'}></div>
     <div class="set"><label>Sons</label><input type="checkbox" data-act="sounds" ${S.settings.sounds ? 'checked' : ''}></div>
-    <p class="muted small">Pour une voix plus naturelle sur iPhone : Réglages → Accessibilité → Contenu énoncé → Voix → Allemand, puis télécharge une voix « améliorée » (Anna ou Helena).</p>
+    <p class="muted small">Pour une voix bien plus naturelle sur iPhone : Réglages → Accessibilité → Contenu énoncé → Voix → Allemand → télécharge « Anna (Premium) » ou « Helena (Premium) », puis rouvre l'app : elle les choisit automatiquement.</p>
   </section>
   <section class="block"><h2 class="h">Sauvegarde</h2>
     <p class="muted small">Ta progression est stockée sur cet appareil. Exporte-la de temps en temps (ou pour changer de téléphone).</p>
@@ -748,10 +824,12 @@ document.addEventListener('click', e => {
     case 'quit': if (confirm('Quitter ? La progression de cette leçon sera perdue.')) { clearInterval(sprintTimer); sess = null; speechSynthesis && speechSynthesis.cancel(); go('home'); } return;
     case 'home': return go('home');
     case 'ins': { const inp = document.getElementById('tin'); if (inp && !inp.disabled) { const p = inp.selectionStart ?? inp.value.length; inp.value = inp.value.slice(0, p) + el.dataset.c + inp.value.slice(p); inp.focus(); inp.setSelectionRange(p + 1, p + 1); refresh(); } return; }
-    case 'playAll': { const st = cur.ex.st; let i = 0; speechSynthesis.cancel(); const vs = deVoices.length > 1 ? sample(deVoices, 2) : [mainVoice()]; const sp = () => { if (i >= st.lines.length) return; const u = new SpeechSynthesisUtterance(st.lines[i].de); u.lang = 'de-DE'; const v = vs[i % vs.length]; if (v) { u.voice = v; u.lang = v.lang; } u.rate = S.settings.rate; u.onend = () => { i++; setTimeout(sp, 350); }; speechSynthesis.speak(u); }; sp(); return; }
+    case 'playAll': return playDialogue(cur.ex.st.lines);
     case 'toggleTr': document.querySelector('.story').classList.toggle('show'); return;
     case 'goal': S.settings.goal = +el.dataset.v; save(); return render();
-    case 'rate': S.settings.rate = +el.dataset.v; save(); say('Guten Morgen, wie geht es Ihnen?'); return render();
+    case 'rate': S.settings.rate = +el.dataset.v; save(); say('Wie geht es Ihnen?'); return render();
+    case 'engine': S.settings.engine = el.dataset.v; save(); render(); return say('Wie geht es Ihnen?');
+    case 'gender': S.settings.gender = el.dataset.v; save(); render(); return say('Wie geht es Ihnen?');
     case 'export': { const code = btoa(unescape(encodeURIComponent(JSON.stringify(S)))); sheet = `<h2>Exporter</h2><p class="muted">Copie ce code et garde-le (Notes, mail…).</p><textarea class="code" readonly>${code}</textarea><button class="btn primary" data-act="copy">Copier</button><button class="btn" data-act="closeSheet">Fermer</button>`; return render(); }
     case 'copy': { const t = document.querySelector('textarea.code'); t.select(); (navigator.clipboard ? navigator.clipboard.writeText(t.value) : Promise.reject()).then(() => toast('Copié'), () => { document.execCommand('copy'); toast('Copié'); }); return; }
     case 'import': sheet = `<h2>Importer</h2><p class="muted">Colle ton code de sauvegarde. Cela remplace la progression actuelle.</p><textarea class="code" id="imp"></textarea><button class="btn primary" data-act="doImport">Importer</button><button class="btn" data-act="closeSheet">Annuler</button>`; return render();

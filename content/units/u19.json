@@ -1,0 +1,443 @@
+{
+ "id": "u19",
+ "level": "A2",
+ "title": "Comparer",
+ "desc": "Comparatif et superlatif",
+ "lessons": [
+  {
+   "id": "u19l1",
+   "title": "Plus… que",
+   "tip": {
+    "title": "Le comparatif",
+    "body": "<p>Adjectif + <b>-er</b> + <span class=\"de\">als</span> : <span class=\"de\">schneller als</span> (plus rapide que).</p><p>Les adjectifs courts prennent souvent un tréma : <span class=\"de\">alt → älter, groß → größer, jung → jünger</span>.</p><p>Irréguliers à connaître : <span class=\"de\">gut → besser</span>, <span class=\"de\">viel → mehr</span>, <span class=\"de\">gern → lieber</span>, <span class=\"de\">hoch → höher</span>.</p><p>Égalité : <span class=\"de\">genauso … wie</span> (aussi … que).</p>"
+   },
+   "words": [
+    {
+     "de": "besser",
+     "fr": "mieux / meilleur",
+     "ex": "Heute geht es mir besser.",
+     "exfr": "Aujourd'hui, je vais mieux."
+    },
+    {
+     "de": "mehr",
+     "fr": "plus (quantité)",
+     "ex": "Ich brauche mehr Zeit.",
+     "exfr": "J'ai besoin de plus de temps."
+    },
+    {
+     "de": "weniger",
+     "fr": "moins",
+     "ex": "Hier verdiene ich weniger als in Zürich.",
+     "exfr": "Ici, je gagne moins qu'à Zurich."
+    },
+    {
+     "de": "lieber",
+     "fr": "de préférence / plutôt",
+     "ex": "Ich trinke lieber Tee.",
+     "exfr": "Je préfère boire du thé."
+    },
+    {
+     "de": "als",
+     "fr": "que (comparaison)",
+     "ex": "Bern ist kleiner als Zürich.",
+     "exfr": "Berne est plus petite que Zurich."
+    },
+    {
+     "de": "genauso",
+     "fr": "tout aussi",
+     "ex": "Er ist genauso alt wie ich.",
+     "exfr": "Il a le même âge que moi."
+    },
+    {
+     "de": "viel",
+     "fr": "beaucoup",
+     "ex": "Ich habe viel Arbeit.",
+     "exfr": "J'ai beaucoup de travail."
+    },
+    {
+     "de": "wenig",
+     "fr": "peu",
+     "ex": "Ich habe wenig Zeit.",
+     "exfr": "J'ai peu de temps."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Zürich ist größer als Bern.",
+     "fr": "Zurich est plus grande que Berne."
+    },
+    {
+     "de": "Die Wohnungen in Lausanne sind billiger als in Genf.",
+     "fr": "Les appartements à Lausanne sont moins chers qu'à Genève."
+    },
+    {
+     "de": "Ich arbeite lieber im Büro als zu Hause.",
+     "fr": "Je préfère travailler au bureau plutôt qu'à la maison."
+    },
+    {
+     "de": "Der Zug ist genauso schnell wie das Auto.",
+     "fr": "Le train est aussi rapide que la voiture."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Zürich ist ___ als Bern.",
+     "answer": "größer",
+     "options": [
+      "größer",
+      "groß",
+      "großer"
+     ],
+     "fr": "Zurich est plus grande que Berne.",
+     "why": "groß → größer"
+    },
+    {
+     "de": "Mein Bruder ist ___ als ich.",
+     "answer": "älter",
+     "options": [
+      "älter",
+      "alter",
+      "mehr alt"
+     ],
+     "fr": "Mon frère est plus âgé que moi.",
+     "why": "alt → älter"
+    },
+    {
+     "de": "Dieser Fonds ist ___ als der andere. (meilleur)",
+     "answer": "besser",
+     "options": [
+      "besser",
+      "guter",
+      "mehr gut"
+     ],
+     "fr": "Ce fonds est meilleur que l'autre.",
+     "why": "gut → besser"
+    },
+    {
+     "de": "Ich trinke ___ Tee als Kaffee.",
+     "answer": "lieber",
+     "options": [
+      "lieber",
+      "gerner",
+      "mehr gern"
+     ],
+     "fr": "Je préfère le thé au café.",
+     "why": "gern → lieber"
+    }
+   ]
+  },
+  {
+   "id": "u19l2",
+   "title": "Le plus…",
+   "tip": {
+    "title": "Le superlatif",
+    "body": "<p>Deux formes :</p><ul><li><span class=\"de\">am …sten</span> après un verbe : <span class=\"de\">Dieser Zug fährt am schnellsten.</span></li><li><span class=\"de\">der / die / das …ste</span> devant un nom : <span class=\"de\">der schnellste Zug</span></li></ul><p>Irréguliers : <span class=\"de\">am besten</span>, <span class=\"de\">am meisten</span>, <span class=\"de\">am liebsten</span>, <span class=\"de\">am größten</span>, <span class=\"de\">am höchsten</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "am besten",
+     "fr": "le mieux",
+     "ex": "Was ist am besten?",
+     "exfr": "Qu'est-ce qui est le mieux ?"
+    },
+    {
+     "de": "am liebsten",
+     "fr": "ce que je préfère (le plus volontiers)",
+     "ex": "Am liebsten esse ich Pizza.",
+     "exfr": "Ce que je préfère manger, c'est la pizza."
+    },
+    {
+     "de": "vergleichen",
+     "fr": "comparer",
+     "ex": "Wir vergleichen die Angebote.",
+     "exfr": "Nous comparons les offres."
+    },
+    {
+     "de": "Unterschied",
+     "art": "der",
+     "fr": "la différence",
+     "pl": "die Unterschiede",
+     "ex": "Was ist der Unterschied?",
+     "exfr": "Quelle est la différence ?"
+    },
+    {
+     "de": "ähnlich",
+     "fr": "semblable",
+     "ex": "Die zwei Fonds sind ähnlich.",
+     "exfr": "Les deux fonds sont semblables."
+    },
+    {
+     "de": "gleich",
+     "fr": "pareil / égal",
+     "ex": "Das ist mir gleich.",
+     "exfr": "Ça m'est égal."
+    },
+    {
+     "de": "Preis",
+     "art": "der",
+     "fr": "le prix",
+     "pl": "die Preise",
+     "ex": "Der Preis ist zu hoch.",
+     "exfr": "Le prix est trop élevé."
+    },
+    {
+     "de": "Qualität",
+     "art": "die",
+     "fr": "la qualité",
+     "ex": "Die Qualität ist sehr gut.",
+     "exfr": "La qualité est très bonne."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Welcher Fonds hat die beste Rendite?",
+     "fr": "Quel fonds a le meilleur rendement ?"
+    },
+    {
+     "de": "Am liebsten arbeite ich am Morgen.",
+     "fr": "Je préfère travailler le matin."
+    },
+    {
+     "de": "Der Unterschied ist nicht groß.",
+     "fr": "La différence n'est pas grande."
+    },
+    {
+     "de": "Zürich ist die größte Stadt der Schweiz.",
+     "fr": "Zurich est la plus grande ville de Suisse."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Dieser Zug fährt am ___.",
+     "answer": "schnellsten",
+     "options": [
+      "schnellsten",
+      "schnellste",
+      "schneller"
+     ],
+     "fr": "Ce train est le plus rapide."
+    },
+    {
+     "de": "Was trinkst du am ___?",
+     "answer": "liebsten",
+     "options": [
+      "liebsten",
+      "gernsten",
+      "lieber"
+     ],
+     "fr": "Que préfères-tu boire ?",
+     "why": "gern → am liebsten"
+    },
+    {
+     "de": "Das ist die ___ Lösung.",
+     "answer": "beste",
+     "options": [
+      "beste",
+      "besten",
+      "gutste"
+     ],
+     "fr": "C'est la meilleure solution."
+    },
+    {
+     "de": "Zürich ist die ___ Stadt der Schweiz.",
+     "answer": "größte",
+     "options": [
+      "größte",
+      "größten",
+      "großste"
+     ],
+     "fr": "Zurich est la plus grande ville de Suisse."
+    }
+   ]
+  },
+  {
+   "id": "u19l3",
+   "title": "Comparer des offres",
+   "tip": {
+    "title": "Comparer en finance",
+    "body": "<p>Le comparatif devant un nom se décline comme un adjectif : <span class=\"de\">niedrigere Gebühren</span>, <span class=\"de\">eine höhere Rendite</span>, <span class=\"de\">ein besseres Angebot</span>.</p><p><span class=\"de\">empfehlen</span> (recommander) se construit avec le datif : <span class=\"de\">Ich empfehle Ihnen diesen Fonds.</span></p>"
+   },
+   "words": [
+    {
+     "de": "Gebühr",
+     "art": "die",
+     "fr": "les frais / la commission",
+     "pl": "die Gebühren",
+     "ex": "Die Gebühr beträgt ein Prozent.",
+     "exfr": "Les frais s'élèvent à un pour cent."
+    },
+    {
+     "de": "Kosten",
+     "art": "die",
+     "fr": "les coûts",
+     "plonly": true,
+     "note": "toujours au pluriel",
+     "ex": "Die Kosten sind gestiegen.",
+     "exfr": "Les coûts ont augmenté."
+    },
+    {
+     "de": "Vorteil",
+     "art": "der",
+     "fr": "l'avantage",
+     "pl": "die Vorteile",
+     "ex": "Das ist ein großer Vorteil.",
+     "exfr": "C'est un gros avantage."
+    },
+    {
+     "de": "Nachteil",
+     "art": "der",
+     "fr": "l'inconvénient",
+     "pl": "die Nachteile",
+     "ex": "Der Nachteil ist der Preis.",
+     "exfr": "L'inconvénient, c'est le prix."
+    },
+    {
+     "de": "Leistung",
+     "art": "die",
+     "fr": "la performance / la prestation",
+     "ex": "Die Leistung des Fonds war gut.",
+     "exfr": "La performance du fonds a été bonne."
+    },
+    {
+     "de": "Jahr",
+     "art": "das",
+     "fr": "l'année",
+     "pl": "die Jahre",
+     "ex": "Das Jahr war schwierig für die Märkte.",
+     "exfr": "L'année a été difficile pour les marchés."
+    },
+    {
+     "de": "empfehlen",
+     "fr": "recommander",
+     "ex": "Was empfehlen Sie?",
+     "exfr": "Que recommandez-vous ?"
+    },
+    {
+     "de": "entscheiden",
+     "fr": "décider",
+     "ex": "Wir müssen heute entscheiden.",
+     "exfr": "Nous devons décider aujourd'hui."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Fonds A hat niedrigere Gebühren als Fonds B.",
+     "fr": "Le fonds A a des frais plus bas que le fonds B."
+    },
+    {
+     "de": "Der größte Vorteil ist die Flexibilität.",
+     "fr": "Le plus grand avantage est la flexibilité."
+    },
+    {
+     "de": "Welchen Fonds empfehlen Sie?",
+     "fr": "Quel fonds recommandez-vous ?"
+    },
+    {
+     "de": "Die Leistung war dieses Jahr besser als letztes Jahr.",
+     "fr": "La performance a été meilleure cette année que l'année dernière."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Fonds A ist ___ als Fonds B. (moins cher)",
+     "answer": "günstiger",
+     "options": [
+      "günstiger",
+      "günstig",
+      "mehr günstig"
+     ]
+    },
+    {
+     "de": "Welcher Fonds hat die ___ Leistung? (meilleure)",
+     "answer": "beste",
+     "options": [
+      "beste",
+      "besser",
+      "guteste"
+     ]
+    },
+    {
+     "de": "Die Gebühren sind ___ als letztes Jahr. (plus élevés)",
+     "answer": "höher",
+     "options": [
+      "höher",
+      "hocher",
+      "mehr hoch"
+     ],
+     "why": "hoch → höher"
+    },
+    {
+     "de": "Ich empfehle ___ diesen Fonds.",
+     "answer": "Ihnen",
+     "options": [
+      "Ihnen",
+      "Sie",
+      "Ihr"
+     ],
+     "fr": "Je vous recommande ce fonds.",
+     "why": "empfehlen + datif."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Quel fonds choisir ?",
+  "context": "Au comité d'investissement, on compare deux fonds.",
+  "lines": [
+   {
+    "who": "Herr Brunner",
+    "de": "Wir vergleichen heute zwei Fonds. Was denken Sie, Thomas?",
+    "fr": "Aujourd'hui, nous comparons deux fonds. Qu'en pensez-vous, Thomas ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Fonds A hat eine höhere Rendite, aber auch ein höheres Risiko.",
+    "fr": "Le fonds A a un rendement plus élevé, mais aussi un risque plus élevé."
+   },
+   {
+    "who": "Herr Brunner",
+    "de": "Und Fonds B?",
+    "fr": "Et le fonds B ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Fonds B ist stabiler und die Gebühren sind niedriger.",
+    "fr": "Le fonds B est plus stable et les frais sont plus bas."
+   },
+   {
+    "who": "Herr Brunner",
+    "de": "Für unsere Kunden ist Stabilität am wichtigsten. Wir nehmen Fonds B.",
+    "fr": "Pour nos clients, la stabilité est le plus important. Nous prenons le fonds B."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quel fonds a le rendement le plus élevé ?",
+    "options": [
+     "Le fonds A",
+     "Le fonds B",
+     "Les deux pareil"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quels sont les avantages du fonds B ?",
+    "options": [
+     "Plus stable, frais plus bas",
+     "Rendement plus élevé",
+     "Plus de risque"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quel fonds choisissent-ils ?",
+    "options": [
+     "Le fonds B",
+     "Le fonds A",
+     "Aucun des deux"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

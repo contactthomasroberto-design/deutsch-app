@@ -1,0 +1,438 @@
+{
+ "id": "u17",
+ "level": "A2",
+ "title": "Les règles",
+ "desc": "wollen, dürfen, sollen ; règles au bureau",
+ "lessons": [
+  {
+   "id": "u17l1",
+   "title": "Vouloir et avoir le droit",
+   "tip": {
+    "title": "wollen et dürfen",
+    "body": "<table><tr><th></th><th>wollen</th><th>dürfen</th></tr><tr><td>ich</td><td>will</td><td>darf</td></tr><tr><td>du</td><td>willst</td><td>darfst</td></tr><tr><td>er / sie</td><td>will</td><td>darf</td></tr><tr><td>wir</td><td>wollen</td><td>dürfen</td></tr><tr><td>ihr</td><td>wollt</td><td>dürft</td></tr><tr><td>sie / Sie</td><td>wollen</td><td>dürfen</td></tr></table><p><span class=\"de\">wollen</span> = vouloir (plus direct que <span class=\"de\">möchten</span>). <span class=\"de\">dürfen</span> = avoir le droit ; <span class=\"de\">nicht dürfen</span> = interdiction.</p><p>Attention : <span class=\"de\">Ich will</span> ne veut pas dire « je veux » au sens futur (pas de lien avec l'anglais <i>will</i>).</p>"
+   },
+   "words": [
+    {
+     "de": "wollen",
+     "fr": "vouloir",
+     "ex": "Ich will Deutsch lernen.",
+     "exfr": "Je veux apprendre l'allemand."
+    },
+    {
+     "de": "dürfen",
+     "fr": "avoir le droit / pouvoir",
+     "ex": "Darf ich hier sitzen?",
+     "exfr": "Puis-je m'asseoir ici ?"
+    },
+    {
+     "de": "erlaubt",
+     "fr": "autorisé",
+     "ex": "Das ist nicht erlaubt.",
+     "exfr": "Ce n'est pas autorisé."
+    },
+    {
+     "de": "verboten",
+     "fr": "interdit",
+     "ex": "Rauchen ist hier verboten.",
+     "exfr": "Il est interdit de fumer ici."
+    },
+    {
+     "de": "rauchen",
+     "fr": "fumer",
+     "ex": "Rauchen Sie?",
+     "exfr": "Vous fumez ?"
+    },
+    {
+     "de": "parken",
+     "fr": "se garer",
+     "ex": "Kann ich hier parken?",
+     "exfr": "Puis-je me garer ici ?"
+    },
+    {
+     "de": "Regel",
+     "art": "die",
+     "fr": "la règle",
+     "pl": "die Regeln",
+     "ex": "Das ist eine wichtige Regel.",
+     "exfr": "C'est une règle importante."
+    },
+    {
+     "de": "Pause",
+     "art": "die",
+     "fr": "la pause",
+     "ex": "Wir machen eine Pause.",
+     "exfr": "Nous faisons une pause."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Darf ich kurz stören?",
+     "fr": "Puis-je vous déranger un instant ?"
+    },
+    {
+     "de": "Hier darf man nicht parken.",
+     "fr": "On n'a pas le droit de se garer ici."
+    },
+    {
+     "de": "Wir wollen um zwölf Uhr Pause machen.",
+     "fr": "Nous voulons faire une pause à midi."
+    },
+    {
+     "de": "Im Büro ist Rauchen verboten.",
+     "fr": "Il est interdit de fumer au bureau."
+    }
+   ],
+   "drills": [
+    {
+     "de": "___ ich hier parken?",
+     "answer": "Darf",
+     "options": [
+      "Darf",
+      "Darfst",
+      "Dürfen"
+     ],
+     "fr": "Ai-je le droit de me garer ici ?"
+    },
+    {
+     "de": "Er ___ nach Hause gehen.",
+     "answer": "will",
+     "options": [
+      "will",
+      "wollt",
+      "willt"
+     ],
+     "fr": "Il veut rentrer à la maison."
+    },
+    {
+     "de": "Du ___ hier nicht rauchen.",
+     "answer": "darfst",
+     "options": [
+      "darfst",
+      "darf",
+      "dürft"
+     ],
+     "fr": "Tu n'as pas le droit de fumer ici."
+    },
+    {
+     "de": "Wir ___ eine Pause machen.",
+     "answer": "wollen",
+     "options": [
+      "wollen",
+      "will",
+      "wollt"
+     ],
+     "fr": "Nous voulons faire une pause."
+    }
+   ]
+  },
+  {
+   "id": "u17l2",
+   "title": "Consignes",
+   "tip": {
+    "title": "sollen et man",
+    "body": "<p><span class=\"de\">sollen</span> = devoir, quand l'obligation vient <b>de quelqu'un d'autre</b> (consigne, conseil) : <span class=\"de\">Der Chef sagt, ich soll den Bericht schicken.</span></p><p><span class=\"de\">Soll ich…?</span> = « Veux-tu que je… ? » : <span class=\"de\">Soll ich das Fenster aufmachen?</span></p><p><span class=\"de\">man</span> = on, toujours avec le verbe à la 3e personne : <span class=\"de\">man muss, man darf nicht</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "sollen",
+     "fr": "devoir (consigne)",
+     "ex": "Was soll ich machen?",
+     "exfr": "Que dois-je faire ?"
+    },
+    {
+     "de": "man",
+     "fr": "on",
+     "ex": "Man spricht hier Deutsch.",
+     "exfr": "Ici, on parle allemand."
+    },
+    {
+     "de": "Aufgabe",
+     "art": "die",
+     "fr": "la tâche",
+     "pl": "die Aufgaben",
+     "ex": "Das ist meine Aufgabe.",
+     "exfr": "C'est ma tâche."
+    },
+    {
+     "de": "Frist",
+     "art": "die",
+     "fr": "le délai",
+     "ex": "Die Frist endet am Freitag.",
+     "exfr": "Le délai expire vendredi."
+    },
+    {
+     "de": "erledigen",
+     "fr": "régler / s'occuper de",
+     "ex": "Ich erledige das sofort.",
+     "exfr": "Je m'en occupe tout de suite."
+    },
+    {
+     "de": "vergessen",
+     "fr": "oublier",
+     "ex": "Ich habe den Termin vergessen!",
+     "exfr": "J'ai oublié le rendez-vous !"
+    },
+    {
+     "de": "pünktlich",
+     "fr": "à l'heure / ponctuel",
+     "ex": "Sei bitte pünktlich.",
+     "exfr": "Sois à l'heure, s'il te plaît."
+    },
+    {
+     "de": "wichtig",
+     "fr": "important",
+     "ex": "Das ist sehr wichtig.",
+     "exfr": "C'est très important."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Der Chef sagt, ich soll den Bericht bis Freitag schicken.",
+     "fr": "Le chef dit que je dois envoyer le rapport d'ici vendredi."
+    },
+    {
+     "de": "Man muss in der Schweiz pünktlich sein.",
+     "fr": "En Suisse, il faut être ponctuel."
+    },
+    {
+     "de": "Soll ich das Fenster aufmachen?",
+     "fr": "Veux-tu que j'ouvre la fenêtre ?"
+    },
+    {
+     "de": "Vergiss die Frist nicht!",
+     "fr": "N'oublie pas le délai !"
+    }
+   ],
+   "drills": [
+    {
+     "de": "___ ich dir helfen?",
+     "answer": "Soll",
+     "options": [
+      "Soll",
+      "Sollst",
+      "Sollen"
+     ],
+     "fr": "Veux-tu que je t'aide ?",
+     "why": "Proposer son aide : Soll ich…?"
+    },
+    {
+     "de": "Hier ___ man nicht rauchen.",
+     "answer": "darf",
+     "options": [
+      "darf",
+      "dürfen",
+      "darfst"
+     ],
+     "fr": "Ici, on n'a pas le droit de fumer.",
+     "why": "man + 3e personne du singulier."
+    },
+    {
+     "de": "In der Schweiz ___ man pünktlich sein.",
+     "answer": "muss",
+     "options": [
+      "muss",
+      "müssen",
+      "musst"
+     ],
+     "fr": "En Suisse, il faut être ponctuel."
+    },
+    {
+     "de": "Du ___ den Bericht heute schicken. (consigne du chef)",
+     "answer": "sollst",
+     "options": [
+      "sollst",
+      "soll",
+      "sollt"
+     ],
+     "fr": "Tu dois envoyer le rapport aujourd'hui."
+    }
+   ]
+  },
+  {
+   "id": "u17l3",
+   "title": "Règles au bureau",
+   "tip": {
+    "title": "Sécurité et données",
+    "body": "<p>Dans la finance suisse, la confidentialité est centrale (secret bancaire, protection des données). Vocabulaire clé : <span class=\"de\">vertraulich</span> (confidentiel), <span class=\"de\">die Daten</span> (les données), <span class=\"de\">das Passwort</span>.</p><p>Formulation typique d'une règle : <span class=\"de\">Man darf … nicht …</span> ou <span class=\"de\">… ist verboten</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "Sicherheit",
+     "art": "die",
+     "fr": "la sécurité",
+     "ex": "Sicherheit ist sehr wichtig.",
+     "exfr": "La sécurité est très importante."
+    },
+    {
+     "de": "Passwort",
+     "art": "das",
+     "fr": "le mot de passe",
+     "ex": "Ändern Sie Ihr Passwort regelmäßig.",
+     "exfr": "Changez régulièrement votre mot de passe."
+    },
+    {
+     "de": "Ausweis",
+     "art": "der",
+     "fr": "le badge / la carte d'identité",
+     "ex": "Ich habe meinen Ausweis vergessen.",
+     "exfr": "J'ai oublié mon badge."
+    },
+    {
+     "de": "vertraulich",
+     "fr": "confidentiel",
+     "ex": "Diese Information ist vertraulich.",
+     "exfr": "Cette information est confidentielle."
+    },
+    {
+     "de": "Daten",
+     "art": "die",
+     "fr": "les données",
+     "plonly": true,
+     "note": "toujours au pluriel",
+     "ex": "Die Daten sind auf dem Server.",
+     "exfr": "Les données sont sur le serveur."
+    },
+    {
+     "de": "speichern",
+     "fr": "enregistrer",
+     "ex": "Vergiss nicht zu speichern!",
+     "exfr": "N'oublie pas d'enregistrer !"
+    },
+    {
+     "de": "löschen",
+     "fr": "supprimer",
+     "ex": "Bitte nichts löschen!",
+     "exfr": "Ne supprimez rien, s'il vous plaît !"
+    },
+    {
+     "de": "teilen",
+     "fr": "partager",
+     "ex": "Kannst du das Dokument mit mir teilen?",
+     "exfr": "Peux-tu partager le document avec moi ?"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Man darf das Passwort nicht teilen.",
+     "fr": "On ne doit pas partager le mot de passe."
+    },
+    {
+     "de": "Kundendaten sind vertraulich.",
+     "fr": "Les données clients sont confidentielles."
+    },
+    {
+     "de": "Ohne Ausweis darf man nicht ins Gebäude.",
+     "fr": "Sans badge, on ne peut pas entrer dans le bâtiment."
+    },
+    {
+     "de": "Du sollst die alten Dateien nicht löschen.",
+     "fr": "Tu ne dois pas supprimer les anciens fichiers."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Man ___ das Passwort nicht teilen.",
+     "answer": "darf",
+     "options": [
+      "darf",
+      "dürfen",
+      "darfst"
+     ],
+     "fr": "On ne doit pas partager le mot de passe."
+    },
+    {
+     "de": "Ich ___ meinen Ausweis zeigen.",
+     "answer": "muss",
+     "options": [
+      "muss",
+      "müssen",
+      "musst"
+     ],
+     "fr": "Je dois montrer mon badge."
+    },
+    {
+     "de": "___ Daten sind vertraulich.",
+     "answer": "Die",
+     "options": [
+      "Die",
+      "Der",
+      "Das"
+     ],
+     "fr": "Les données sont confidentielles.",
+     "why": "die Daten : toujours au pluriel."
+    },
+    {
+     "de": "Kannst du die Datei ___?",
+     "answer": "speichern",
+     "options": [
+      "speichern",
+      "speicherst",
+      "gespeichert"
+     ],
+     "fr": "Peux-tu enregistrer le fichier ?",
+     "why": "können + infinitif à la fin."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Premier jour : les règles",
+  "context": "Le service informatique accueille Thomas.",
+  "lines": [
+   {
+    "who": "IT",
+    "de": "Willkommen! Hier ist Ihr Ausweis. Ohne Ausweis dürfen Sie nicht ins Gebäude.",
+    "fr": "Bienvenue ! Voici votre badge. Sans badge, vous ne pouvez pas entrer dans le bâtiment."
+   },
+   {
+    "who": "Thomas",
+    "de": "Danke. Darf ich meinen eigenen Laptop benutzen?",
+    "fr": "Merci. Ai-je le droit d'utiliser mon propre ordinateur portable ?"
+   },
+   {
+    "who": "IT",
+    "de": "Nein, das ist leider verboten. Sie bekommen einen Firmenlaptop.",
+    "fr": "Non, c'est malheureusement interdit. Vous recevez un portable de l'entreprise."
+   },
+   {
+    "who": "Thomas",
+    "de": "Und das Passwort?",
+    "fr": "Et le mot de passe ?"
+   },
+   {
+    "who": "IT",
+    "de": "Sie sollen es alle drei Monate ändern und nie teilen.",
+    "fr": "Vous devez le changer tous les trois mois et ne jamais le partager."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Que se passe-t-il sans badge ?",
+    "options": [
+     "On ne peut pas entrer",
+     "On paie une amende",
+     "Rien"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Thomas peut-il utiliser son propre ordinateur ?",
+    "options": [
+     "Non, c'est interdit",
+     "Oui",
+     "Seulement le vendredi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tous les combien faut-il changer le mot de passe ?",
+    "options": [
+     "Tous les trois mois",
+     "Chaque semaine",
+     "Jamais"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

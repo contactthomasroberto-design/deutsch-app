@@ -1,0 +1,438 @@
+{
+ "id": "u13",
+ "level": "A2",
+ "title": "Mon week-end",
+ "desc": "Raconter au passé avec haben",
+ "lessons": [
+  {
+   "id": "u13l1",
+   "title": "Qu'as-tu fait ?",
+   "tip": {
+    "title": "Le passé composé (Perfekt)",
+    "body": "<p>Pour parler du passé à l'oral, on utilise surtout le <b>Perfekt</b> : <span class=\"de\">haben</span> conjugué en 2e position + <b>participe à la fin</b>.</p><p>Verbes réguliers : <b>ge</b> + radical + <b>t</b> : machen → <span class=\"de\">gemacht</span>, kaufen → <span class=\"de\">gekauft</span>, arbeiten → <span class=\"de\">gearbeitet</span>.</p><p><span class=\"de\">Ich habe gestern gearbeitet.</span> (J'ai travaillé hier.)</p>"
+   },
+   "words": [
+    {
+     "de": "gestern",
+     "fr": "hier",
+     "ex": "Gestern war ich im Büro.",
+     "exfr": "Hier, j'étais au bureau."
+    },
+    {
+     "de": "letzte Woche",
+     "fr": "la semaine dernière",
+     "ex": "Letzte Woche war ich in Bern.",
+     "exfr": "La semaine dernière, j'étais à Berne."
+    },
+    {
+     "de": "gemacht",
+     "fr": "fait (participe de machen)",
+     "ex": "Was hast du gestern gemacht?",
+     "exfr": "Qu'as-tu fait hier ?"
+    },
+    {
+     "de": "gekauft",
+     "fr": "acheté",
+     "ex": "Ich habe ein Buch gekauft.",
+     "exfr": "J'ai acheté un livre."
+    },
+    {
+     "de": "gearbeitet",
+     "fr": "travaillé",
+     "ex": "Wir haben lange gearbeitet.",
+     "exfr": "Nous avons travaillé longtemps."
+    },
+    {
+     "de": "gelernt",
+     "fr": "appris / étudié",
+     "ex": "Ich habe viel gelernt.",
+     "exfr": "J'ai beaucoup appris."
+    },
+    {
+     "de": "gespielt",
+     "fr": "joué",
+     "ex": "Sie hat Tennis gespielt.",
+     "exfr": "Elle a joué au tennis."
+    },
+    {
+     "de": "gekocht",
+     "fr": "cuisiné",
+     "ex": "Mein Vater hat gekocht.",
+     "exfr": "Mon père a cuisiné."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Was hast du am Wochenende gemacht?",
+     "fr": "Qu'as-tu fait ce week-end ?"
+    },
+    {
+     "de": "Ich habe Deutsch gelernt.",
+     "fr": "J'ai étudié l'allemand."
+    },
+    {
+     "de": "Gestern haben wir bis acht Uhr gearbeitet.",
+     "fr": "Hier, nous avons travaillé jusqu'à huit heures."
+    },
+    {
+     "de": "Hast du schon gekocht?",
+     "fr": "As-tu déjà cuisiné ?"
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich ___ gestern gearbeitet.",
+     "answer": "habe",
+     "options": [
+      "habe",
+      "bin",
+      "hat"
+     ],
+     "fr": "J'ai travaillé hier.",
+     "why": "arbeiten forme son passé avec haben."
+    },
+    {
+     "de": "Wir haben Fußball ___.",
+     "answer": "gespielt",
+     "options": [
+      "gespielt",
+      "spielen",
+      "gespielen"
+     ],
+     "fr": "Nous avons joué au foot.",
+     "why": "Verbe régulier : ge-…-t."
+    },
+    {
+     "de": "Was ___ du gemacht?",
+     "answer": "hast",
+     "options": [
+      "hast",
+      "hat",
+      "bist"
+     ],
+     "fr": "Qu'as-tu fait ?"
+    },
+    {
+     "de": "___",
+     "answer": "Ich habe gestern Tennis gespielt.",
+     "options": [
+      "Ich habe gestern Tennis gespielt.",
+      "Ich habe gespielt gestern Tennis.",
+      "Ich gestern habe Tennis gespielt."
+     ],
+     "fr": "J'ai joué au tennis hier.",
+     "why": "Le participe va tout à la fin."
+    }
+   ]
+  },
+  {
+   "id": "u13l2",
+   "title": "Participes irréguliers",
+   "tip": {
+    "title": "Les verbes forts",
+    "body": "<p>Les verbes irréguliers font leur participe en <b>ge-…-en</b>, souvent avec un changement de voyelle :</p><table><tr><th>infinitif</th><th>participe</th></tr><tr><td>essen</td><td>gegessen</td></tr><tr><td>trinken</td><td>getrunken</td></tr><tr><td>lesen</td><td>gelesen</td></tr><tr><td>sehen</td><td>gesehen</td></tr><tr><td>schreiben</td><td>geschrieben</td></tr><tr><td>nehmen</td><td>genommen</td></tr><tr><td>sprechen</td><td>gesprochen</td></tr><tr><td>finden</td><td>gefunden</td></tr></table><p>Il faut les apprendre par cœur, comme en français (pris, vu, écrit).</p>"
+   },
+   "words": [
+    {
+     "de": "gegessen",
+     "fr": "mangé",
+     "ex": "Ich habe schon gegessen.",
+     "exfr": "J'ai déjà mangé."
+    },
+    {
+     "de": "getrunken",
+     "fr": "bu",
+     "ex": "Wir haben Kaffee getrunken.",
+     "exfr": "Nous avons bu un café."
+    },
+    {
+     "de": "gelesen",
+     "fr": "lu",
+     "ex": "Hast du das Buch gelesen?",
+     "exfr": "As-tu lu le livre ?"
+    },
+    {
+     "de": "gesehen",
+     "fr": "vu",
+     "ex": "Ich habe den Film gesehen.",
+     "exfr": "J'ai vu le film."
+    },
+    {
+     "de": "geschrieben",
+     "fr": "écrit",
+     "ex": "Sie hat eine E-Mail geschrieben.",
+     "exfr": "Elle a écrit un e-mail."
+    },
+    {
+     "de": "genommen",
+     "fr": "pris",
+     "ex": "Ich habe den Zug genommen.",
+     "exfr": "J'ai pris le train."
+    },
+    {
+     "de": "gesprochen",
+     "fr": "parlé",
+     "ex": "Wir haben mit dem Chef gesprochen.",
+     "exfr": "Nous avons parlé avec le chef."
+    },
+    {
+     "de": "gefunden",
+     "fr": "trouvé",
+     "ex": "Hast du den Schlüssel gefunden?",
+     "exfr": "As-tu trouvé la clé ?"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich habe heute noch nichts gegessen.",
+     "fr": "Je n'ai encore rien mangé aujourd'hui."
+    },
+    {
+     "de": "Hast du die E-Mail schon gelesen?",
+     "fr": "As-tu déjà lu l'e-mail ?"
+    },
+    {
+     "de": "Wir haben lange über das Projekt gesprochen.",
+     "fr": "Nous avons longuement parlé du projet."
+    },
+    {
+     "de": "Er hat den Bericht geschrieben.",
+     "fr": "Il a écrit le rapport."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich habe einen Apfel ___.",
+     "answer": "gegessen",
+     "options": [
+      "gegessen",
+      "geesst",
+      "gegesst"
+     ],
+     "fr": "J'ai mangé une pomme.",
+     "why": "essen → gegessen"
+    },
+    {
+     "de": "Hast du den Film ___?",
+     "answer": "gesehen",
+     "options": [
+      "gesehen",
+      "gesieht",
+      "gesehnt"
+     ],
+     "fr": "As-tu vu le film ?",
+     "why": "sehen → gesehen"
+    },
+    {
+     "de": "Sie hat zwei Bücher ___.",
+     "answer": "gelesen",
+     "options": [
+      "gelesen",
+      "geliest",
+      "gelest"
+     ],
+     "fr": "Elle a lu deux livres.",
+     "why": "lesen → gelesen"
+    },
+    {
+     "de": "Wir haben Wasser ___.",
+     "answer": "getrunken",
+     "options": [
+      "getrunken",
+      "getrinkt",
+      "getranken"
+     ],
+     "fr": "Nous avons bu de l'eau.",
+     "why": "trinken → getrunken"
+    }
+   ]
+  },
+  {
+   "id": "u13l3",
+   "title": "Particules et -ieren",
+   "tip": {
+    "title": "Où mettre ge- ?",
+    "body": "<p><b>Verbes séparables</b> : ge- se glisse entre la particule et le verbe : einkaufen → <span class=\"de\">eingekauft</span>, anrufen → <span class=\"de\">angerufen</span>.</p><p><b>Préfixes inséparables</b> (be-, ver-, er-, ent-…) : <b>pas de ge-</b> : bezahlen → <span class=\"de\">bezahlt</span>, verstehen → <span class=\"de\">verstanden</span>.</p><p><b>Verbes en -ieren</b> : pas de ge- non plus : telefonieren → <span class=\"de\">telefoniert</span>, studieren → <span class=\"de\">studiert</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "eingekauft",
+     "fr": "fait les courses",
+     "ex": "Ich habe im Supermarkt eingekauft.",
+     "exfr": "J'ai fait les courses au supermarché."
+    },
+    {
+     "de": "angerufen",
+     "fr": "appelé (au téléphone)",
+     "ex": "Hat der Kunde angerufen?",
+     "exfr": "Le client a-t-il appelé ?"
+    },
+    {
+     "de": "aufgeräumt",
+     "fr": "rangé",
+     "ex": "Ich habe mein Zimmer aufgeräumt.",
+     "exfr": "J'ai rangé ma chambre."
+    },
+    {
+     "de": "bezahlt",
+     "fr": "payé",
+     "ex": "Hast du schon bezahlt?",
+     "exfr": "As-tu déjà payé ?"
+    },
+    {
+     "de": "verstanden",
+     "fr": "compris",
+     "ex": "Ich habe alles verstanden.",
+     "exfr": "J'ai tout compris."
+    },
+    {
+     "de": "besucht",
+     "fr": "rendu visite / visité",
+     "ex": "Wir haben unsere Eltern besucht.",
+     "exfr": "Nous avons rendu visite à nos parents."
+    },
+    {
+     "de": "telefoniert",
+     "fr": "téléphoné",
+     "ex": "Ich habe mit Frau Huber telefoniert.",
+     "exfr": "J'ai téléphoné à Madame Huber."
+    },
+    {
+     "de": "studiert",
+     "fr": "étudié (à l'université)",
+     "ex": "Sie hat in Zürich studiert.",
+     "exfr": "Elle a fait ses études à Zurich."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich habe am Samstag eingekauft und aufgeräumt.",
+     "fr": "Samedi, j'ai fait les courses et rangé."
+    },
+    {
+     "de": "Frau Huber hat heute Morgen angerufen.",
+     "fr": "Madame Huber a appelé ce matin."
+    },
+    {
+     "de": "Hast du alles verstanden?",
+     "fr": "As-tu tout compris ?"
+    },
+    {
+     "de": "Ich habe in Frankreich studiert.",
+     "fr": "J'ai fait mes études en France."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich habe gestern ___.",
+     "answer": "eingekauft",
+     "options": [
+      "eingekauft",
+      "geeinkauft",
+      "einkaufte"
+     ],
+     "fr": "Hier, j'ai fait les courses.",
+     "why": "Séparable : ein-ge-kauft."
+    },
+    {
+     "de": "Er hat mich ___.",
+     "answer": "angerufen",
+     "options": [
+      "angerufen",
+      "geanrufen",
+      "anrufen"
+     ],
+     "fr": "Il m'a appelé.",
+     "why": "Séparable : an-ge-rufen."
+    },
+    {
+     "de": "Ich habe die Rechnung ___.",
+     "answer": "bezahlt",
+     "options": [
+      "bezahlt",
+      "gebezahlt",
+      "bezahlen"
+     ],
+     "fr": "J'ai payé la facture.",
+     "why": "Préfixe be- : pas de ge-."
+    },
+    {
+     "de": "Sie hat Wirtschaft ___.",
+     "answer": "studiert",
+     "options": [
+      "studiert",
+      "gestudiert",
+      "studieren"
+     ],
+     "fr": "Elle a étudié l'économie.",
+     "why": "Verbe en -ieren : pas de ge-."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Lundi au bureau",
+  "context": "Lea demande à Thomas comment s'est passé son week-end.",
+  "lines": [
+   {
+    "who": "Lea",
+    "de": "Hallo Thomas! Wie war dein Wochenende?",
+    "fr": "Salut Thomas ! Comment était ton week-end ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Gut, danke. Am Samstag habe ich eingekauft und gekocht.",
+    "fr": "Bien, merci. Samedi, j'ai fait les courses et cuisiné."
+   },
+   {
+    "who": "Lea",
+    "de": "Und am Sonntag?",
+    "fr": "Et dimanche ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Am Sonntag habe ich meine Eltern angerufen und ein Buch gelesen.",
+    "fr": "Dimanche, j'ai appelé mes parents et lu un livre."
+   },
+   {
+    "who": "Lea",
+    "de": "Ich habe nur geschlafen und Serien gesehen!",
+    "fr": "Moi, j'ai seulement dormi et regardé des séries !"
+   },
+   {
+    "who": "Thomas",
+    "de": "Das klingt auch gut!",
+    "fr": "Ça a l'air bien aussi !"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Qu'a fait Thomas samedi ?",
+    "options": [
+     "Les courses et la cuisine",
+     "Il a lu un livre",
+     "Il a dormi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Qui Thomas a-t-il appelé dimanche ?",
+    "options": [
+     "Ses parents",
+     "Lea",
+     "Son chef"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Qu'a fait Lea ?",
+    "options": [
+     "Dormir et regarder des séries",
+     "Du sport",
+     "Travailler"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

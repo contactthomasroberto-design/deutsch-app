@@ -1,0 +1,452 @@
+{
+ "id": "u25",
+ "level": "B1",
+ "title": "Présenter son entreprise",
+ "desc": "Les propositions relatives",
+ "lessons": [
+  {
+   "id": "u25l1",
+   "title": "Qui, que : der, die, das",
+   "tip": {
+    "title": "La proposition relative",
+    "body": "<p>Le pronom relatif reprend le genre du nom (<span class=\"de\">der, die, das</span>, pluriel <span class=\"de\">die</span>). Le verbe conjugué va <b>à la fin</b>.</p><p><span class=\"de\">Das ist die Kollegin, die unsere Kunden betreut.</span></p><p>La relative est toujours entre virgules.</p>"
+   },
+   "words": [
+    {
+     "de": "Mitarbeiter",
+     "art": "der",
+     "fr": "l'employé / le collaborateur",
+     "ex": "Die Firma hat 50 Mitarbeiter.",
+     "exfr": "L'entreprise compte 50 collaborateurs."
+    },
+    {
+     "de": "Hauptsitz",
+     "art": "der",
+     "fr": "le siège",
+     "ex": "Der Hauptsitz ist in Zürich.",
+     "exfr": "Le siège est à Zurich."
+    },
+    {
+     "de": "Niederlassung",
+     "art": "die",
+     "fr": "la succursale",
+     "pl": "die Niederlassungen",
+     "ex": "Wir haben eine Niederlassung in Lugano.",
+     "exfr": "Nous avons une succursale à Lugano."
+    },
+    {
+     "de": "Dienstleister",
+     "art": "der",
+     "fr": "le prestataire",
+     "ex": "Wir arbeiten mit einem externen Dienstleister.",
+     "exfr": "Nous travaillons avec un prestataire externe."
+    },
+    {
+     "de": "anbieten",
+     "fr": "proposer",
+     "ex": "Was bieten Sie an?",
+     "exfr": "Que proposez-vous ?"
+    },
+    {
+     "de": "betreuen",
+     "fr": "s'occuper de / suivre (clients)",
+     "ex": "Sie betreut zwanzig Kunden.",
+     "exfr": "Elle suit vingt clients."
+    },
+    {
+     "de": "weltweit",
+     "fr": "dans le monde entier",
+     "ex": "Die Bank ist weltweit tätig.",
+     "exfr": "La banque opère dans le monde entier."
+    },
+    {
+     "de": "Dienstleistung",
+     "art": "die",
+     "fr": "le service",
+     "pl": "die Dienstleistungen",
+     "ex": "Unsere Dienstleistungen sind flexibel.",
+     "exfr": "Nos services sont flexibles."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Wir sind ein Dienstleister, der unabhängige Vermögensverwalter unterstützt.",
+     "fr": "Nous sommes un prestataire qui soutient des gérants de fortune indépendants."
+    },
+    {
+     "de": "Das ist die Kollegin, die unsere Kunden betreut.",
+     "fr": "C'est la collègue qui s'occupe de nos clients."
+    },
+    {
+     "de": "Unser Hauptsitz ist in Genf.",
+     "fr": "Notre siège est à Genève."
+    },
+    {
+     "de": "Wir bieten Dienstleistungen an, die Zeit sparen.",
+     "fr": "Nous proposons des services qui font gagner du temps."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Das ist der Kollege, ___ aus Basel kommt.",
+     "answer": "der",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "fr": "C'est le collègue qui vient de Bâle."
+    },
+    {
+     "de": "Das ist die Firma, ___ Fonds anbietet.",
+     "answer": "die",
+     "options": [
+      "die",
+      "der",
+      "das"
+     ],
+     "fr": "C'est l'entreprise qui propose des fonds."
+    },
+    {
+     "de": "Das ist das Büro, ___ neu ist.",
+     "answer": "das",
+     "options": [
+      "das",
+      "der",
+      "die"
+     ],
+     "fr": "C'est le bureau qui est neuf."
+    },
+    {
+     "de": "___",
+     "answer": "Das ist der Kunde, der morgen kommt.",
+     "options": [
+      "Das ist der Kunde, der morgen kommt.",
+      "Das ist der Kunde, der kommt morgen.",
+      "Das ist der Kunde, kommt der morgen."
+     ],
+     "fr": "C'est le client qui vient demain.",
+     "why": "Dans la relative, le verbe va à la fin."
+    }
+   ]
+  },
+  {
+   "id": "u25l2",
+   "title": "Que, à qui, avec lesquels",
+   "tip": {
+    "title": "Relatif à l'accusatif et au datif",
+    "body": "<table><tr><th></th><th>nom.</th><th>acc.</th><th>dat.</th></tr><tr><td>masc.</td><td>der</td><td><b>den</b></td><td><b>dem</b></td></tr><tr><td>fém.</td><td>die</td><td>die</td><td><b>der</b></td></tr><tr><td>neutre</td><td>das</td><td>das</td><td><b>dem</b></td></tr><tr><td>pluriel</td><td>die</td><td>die</td><td><b>denen</b></td></tr></table><p>Le cas dépend du rôle <b>dans la relative</b> : <span class=\"de\">der Kunde, den ich kenne</span> (kennen + acc.), <span class=\"de\">die Partner, mit denen wir arbeiten</span> (mit + dat.).</p>"
+   },
+   "words": [
+    {
+     "de": "unterstützen",
+     "fr": "soutenir",
+     "ex": "Wir unterstützen unsere Kunden.",
+     "exfr": "Nous soutenons nos clients."
+    },
+    {
+     "de": "Partner",
+     "art": "der",
+     "fr": "le partenaire",
+     "ex": "Er ist unser wichtigster Partner.",
+     "exfr": "C'est notre principal partenaire."
+    },
+    {
+     "de": "Zusammenarbeit",
+     "art": "die",
+     "fr": "la collaboration",
+     "ex": "Danke für die gute Zusammenarbeit.",
+     "exfr": "Merci pour l'excellente collaboration."
+    },
+    {
+     "de": "vertrauen",
+     "fr": "faire confiance",
+     "ex": "Ich vertraue dir.",
+     "exfr": "Je te fais confiance."
+    },
+    {
+     "de": "Ansprechpartner",
+     "art": "der",
+     "fr": "l'interlocuteur",
+     "ex": "Wer ist Ihr Ansprechpartner?",
+     "exfr": "Qui est votre interlocuteur ?"
+    },
+    {
+     "de": "zufrieden",
+     "fr": "satisfait",
+     "ex": "Sind Sie mit dem Service zufrieden?",
+     "exfr": "Êtes-vous satisfait du service ?"
+    },
+    {
+     "de": "langjährig",
+     "fr": "de longue date",
+     "ex": "Wir haben viele langjährige Kunden.",
+     "exfr": "Nous avons beaucoup de clients de longue date."
+    },
+    {
+     "de": "Auftrag",
+     "art": "der",
+     "fr": "le mandat / la commande",
+     "pl": "die Aufträge",
+     "ex": "Wir haben einen neuen Auftrag bekommen.",
+     "exfr": "Nous avons obtenu un nouveau mandat."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Das ist der Kunde, den ich gestern getroffen habe.",
+     "fr": "C'est le client que j'ai rencontré hier."
+    },
+    {
+     "de": "Die Kollegin, der ich helfe, ist neu.",
+     "fr": "La collègue que j'aide est nouvelle."
+    },
+    {
+     "de": "Das sind die Partner, mit denen wir arbeiten.",
+     "fr": "Ce sont les partenaires avec lesquels nous travaillons."
+    },
+    {
+     "de": "Herr Weber ist der Ansprechpartner, dem Sie alle Fragen stellen können.",
+     "fr": "M. Weber est l'interlocuteur à qui vous pouvez poser toutes vos questions."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Das ist der Kunde, ___ ich kenne.",
+     "answer": "den",
+     "options": [
+      "den",
+      "der",
+      "dem"
+     ],
+     "fr": "C'est le client que je connais.",
+     "why": "kennen + accusatif : den."
+    },
+    {
+     "de": "Das ist die Kollegin, ___ ich helfe.",
+     "answer": "der",
+     "options": [
+      "der",
+      "die",
+      "den"
+     ],
+     "fr": "C'est la collègue que j'aide.",
+     "why": "helfen + datif : der."
+    },
+    {
+     "de": "Das ist der Partner, mit ___ wir arbeiten.",
+     "answer": "dem",
+     "options": [
+      "dem",
+      "den",
+      "der"
+     ],
+     "fr": "C'est le partenaire avec qui nous travaillons.",
+     "why": "mit + datif : dem."
+    },
+    {
+     "de": "Das sind die Kunden, mit ___ wir sprechen.",
+     "answer": "denen",
+     "options": [
+      "denen",
+      "den",
+      "die"
+     ],
+     "fr": "Ce sont les clients avec qui nous parlons.",
+     "why": "Datif pluriel : denen."
+    }
+   ]
+  },
+  {
+   "id": "u25l3",
+   "title": "Le pitch",
+   "tip": {
+    "title": "Présenter une offre de services",
+    "body": "<p>Un pitch efficace répond à trois questions : qui êtes-vous, quel problème résolvez-vous, quelle valeur ajoutée (<span class=\"de\">der Mehrwert</span>) ?</p><p><span class=\"de\">Wir entlasten … von …</span> (nous déchargeons … de …), <span class=\"de\">sich konzentrieren auf</span> (se concentrer sur).</p>"
+   },
+   "words": [
+    {
+     "de": "Netzwerk",
+     "art": "das",
+     "fr": "le réseau",
+     "ex": "Unser Netzwerk ist sehr groß.",
+     "exfr": "Notre réseau est très étendu."
+    },
+    {
+     "de": "Plattform",
+     "art": "die",
+     "fr": "la plateforme",
+     "ex": "Die Plattform ist einfach zu benutzen.",
+     "exfr": "La plateforme est simple à utiliser."
+    },
+    {
+     "de": "Verwaltung",
+     "art": "die",
+     "fr": "l'administration / la gestion",
+     "ex": "Die Verwaltung kostet viel Zeit.",
+     "exfr": "L'administration prend beaucoup de temps."
+    },
+    {
+     "de": "Gemeinschaft",
+     "art": "die",
+     "fr": "la communauté",
+     "ex": "Wir sind eine Gemeinschaft von Vermögensverwaltern.",
+     "exfr": "Nous sommes une communauté de gérants de fortune."
+    },
+    {
+     "de": "Mehrwert",
+     "art": "der",
+     "fr": "la valeur ajoutée",
+     "ex": "Was ist der Mehrwert für den Kunden?",
+     "exfr": "Quelle est la valeur ajoutée pour le client ?"
+    },
+    {
+     "de": "entlasten",
+     "fr": "décharger / soulager",
+     "ex": "Wir entlasten unsere Mitglieder.",
+     "exfr": "Nous déchargeons nos membres."
+    },
+    {
+     "de": "sich konzentrieren",
+     "fr": "se concentrer",
+     "ex": "Ich muss mich konzentrieren.",
+     "exfr": "Je dois me concentrer."
+    },
+    {
+     "de": "Kerngeschäft",
+     "art": "das",
+     "fr": "le cœur de métier",
+     "ex": "Die Anlageberatung ist unser Kerngeschäft.",
+     "exfr": "Le conseil en placement est notre cœur de métier."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Wir entlasten Vermögensverwalter von der Administration.",
+     "fr": "Nous déchargeons les gérants de fortune de l'administratif."
+    },
+    {
+     "de": "So können sie sich auf ihr Kerngeschäft konzentrieren.",
+     "fr": "Ainsi, ils peuvent se concentrer sur leur cœur de métier."
+    },
+    {
+     "de": "Unsere Gemeinschaft bietet einen echten Mehrwert.",
+     "fr": "Notre communauté apporte une réelle valeur ajoutée."
+    },
+    {
+     "de": "Die Plattform, die wir anbieten, spart viel Zeit.",
+     "fr": "La plateforme que nous proposons fait gagner beaucoup de temps."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Wir konzentrieren ___ auf das Kerngeschäft.",
+     "answer": "uns",
+     "options": [
+      "uns",
+      "sich",
+      "unser"
+     ],
+     "fr": "Nous nous concentrons sur le cœur de métier."
+    },
+    {
+     "de": "Er konzentriert sich ___ die Kunden.",
+     "answer": "auf",
+     "options": [
+      "auf",
+      "an",
+      "für"
+     ],
+     "fr": "Il se concentre sur les clients.",
+     "why": "sich konzentrieren auf."
+    },
+    {
+     "de": "Die Plattform, ___ wir anbieten, ist neu.",
+     "answer": "die",
+     "options": [
+      "die",
+      "der",
+      "den"
+     ],
+     "fr": "La plateforme que nous proposons est nouvelle.",
+     "why": "Accusatif féminin : die."
+    },
+    {
+     "de": "Das ist ein echter ___ für Kunden.",
+     "answer": "Mehrwert",
+     "options": [
+      "Mehrwert",
+      "Kerngeschäft",
+      "Netzwerk"
+     ],
+     "fr": "C'est une vraie valeur ajoutée pour les clients."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Un pitch en dix minutes",
+  "context": "Thomas présente l'offre de son entreprise à un gérant indépendant.",
+  "lines": [
+   {
+    "who": "Thomas",
+    "de": "Guten Tag, Herr Meier. Darf ich Ihnen kurz unser Angebot vorstellen?",
+    "fr": "Bonjour, Monsieur Meier. Puis-je vous présenter brièvement notre offre ?"
+   },
+   {
+    "who": "Herr Meier",
+    "de": "Gern, aber ich habe nur zehn Minuten.",
+    "fr": "Volontiers, mais je n'ai que dix minutes."
+   },
+   {
+    "who": "Thomas",
+    "de": "Wir sind ein Netzwerk, das unabhängige Vermögensverwalter bei Compliance und Administration entlastet.",
+    "fr": "Nous sommes un réseau qui décharge les gérants indépendants de la compliance et de l'administratif."
+   },
+   {
+    "who": "Herr Meier",
+    "de": "Und was ist der Mehrwert für mich?",
+    "fr": "Et quelle est la valeur ajoutée pour moi ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Sie sparen Zeit und können sich auf Ihre Kunden konzentrieren.",
+    "fr": "Vous gagnez du temps et pouvez vous concentrer sur vos clients."
+   },
+   {
+    "who": "Herr Meier",
+    "de": "Interessant. Schicken Sie mir bitte eine Präsentation.",
+    "fr": "Intéressant. Envoyez-moi une présentation, s'il vous plaît."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Combien de temps M. Meier a-t-il ?",
+    "options": [
+     "Dix minutes",
+     "Une heure",
+     "Toute la matinée"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quelle est la valeur ajoutée présentée ?",
+    "options": [
+     "Gagner du temps et se concentrer sur les clients",
+     "Des frais plus bas",
+     "Un meilleur rendement"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quelle est la suite ?",
+    "options": [
+     "Thomas envoie une présentation",
+     "M. Meier signe tout de suite",
+     "Ils se revoient le lendemain"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

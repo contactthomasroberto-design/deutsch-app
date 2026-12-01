@@ -1,0 +1,453 @@
+{
+ "id": "u18",
+ "level": "A2",
+ "title": "Décrire précisément",
+ "desc": "L'adjectif devant le nom",
+ "lessons": [
+  {
+   "id": "u18l1",
+   "title": "Après der, die, das",
+   "tip": {
+    "title": "Adjectif après l'article défini",
+    "body": "<p>Devant un nom, l'adjectif prend une terminaison. Après <span class=\"de\">der, die, das</span>, c'est simple :</p><ul><li><b>-e</b> au nominatif singulier (et à l'accusatif féminin/neutre)</li><li><b>-en</b> partout ailleurs (pluriel, datif, accusatif masculin)</li></ul><p><span class=\"de\">der neue Kollege</span> — <span class=\"de\">den neuen Kollegen</span> — <span class=\"de\">die neuen Kollegen</span></p>"
+   },
+   "words": [
+    {
+     "de": "schnell",
+     "fr": "rapide / vite",
+     "ex": "Der Zug ist sehr schnell.",
+     "exfr": "Le train est très rapide."
+    },
+    {
+     "de": "modern",
+     "fr": "moderne",
+     "ex": "Das Büro ist modern.",
+     "exfr": "Le bureau est moderne."
+    },
+    {
+     "de": "hell",
+     "fr": "clair / lumineux",
+     "ex": "Die Wohnung ist hell.",
+     "exfr": "L'appartement est lumineux."
+    },
+    {
+     "de": "dunkel",
+     "fr": "sombre",
+     "ex": "Im Winter ist es früh dunkel.",
+     "exfr": "En hiver, il fait nuit tôt."
+    },
+    {
+     "de": "schwer",
+     "fr": "lourd / difficile",
+     "ex": "Der Koffer ist schwer.",
+     "exfr": "La valise est lourde."
+    },
+    {
+     "de": "leicht",
+     "fr": "léger / facile",
+     "ex": "Die Übung ist leicht.",
+     "exfr": "L'exercice est facile."
+    },
+    {
+     "de": "bequem",
+     "fr": "confortable",
+     "ex": "Das Sofa ist bequem.",
+     "exfr": "Le canapé est confortable."
+    },
+    {
+     "de": "interessant",
+     "fr": "intéressant",
+     "ex": "Das ist eine interessante Frage.",
+     "exfr": "C'est une question intéressante."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Der neue Kollege kommt aus Basel.",
+     "fr": "Le nouveau collègue vient de Bâle."
+    },
+    {
+     "de": "Die moderne Küche gefällt mir.",
+     "fr": "La cuisine moderne me plaît."
+    },
+    {
+     "de": "Das alte Büro war dunkel.",
+     "fr": "L'ancien bureau était sombre."
+    },
+    {
+     "de": "Ich mag die neuen Kollegen.",
+     "fr": "J'aime bien les nouveaux collègues."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Der ___ Kollege ist nett.",
+     "answer": "neue",
+     "options": [
+      "neue",
+      "neuen",
+      "neuer"
+     ],
+     "fr": "Le nouveau collègue est sympa.",
+     "why": "Nominatif singulier après der : -e."
+    },
+    {
+     "de": "Ich kenne den ___ Kollegen.",
+     "answer": "neuen",
+     "options": [
+      "neuen",
+      "neue",
+      "neuer"
+     ],
+     "fr": "Je connais le nouveau collègue.",
+     "why": "Accusatif masculin : -en."
+    },
+    {
+     "de": "Die ___ Wohnung ist hell.",
+     "answer": "kleine",
+     "options": [
+      "kleine",
+      "kleinen",
+      "kleiner"
+     ],
+     "fr": "Le petit appartement est lumineux."
+    },
+    {
+     "de": "Die ___ Kollegen sind nett.",
+     "answer": "neuen",
+     "options": [
+      "neuen",
+      "neue",
+      "neues"
+     ],
+     "fr": "Les nouveaux collègues sont sympas.",
+     "why": "Pluriel : -en."
+    }
+   ]
+  },
+  {
+   "id": "u18l2",
+   "title": "Après ein, eine",
+   "tip": {
+    "title": "Adjectif après ein / eine",
+    "body": "<p>Après <span class=\"de\">ein</span>, l'article ne montre pas le genre : c'est <b>l'adjectif</b> qui le montre.</p><table><tr><th></th><th>nominatif</th><th>accusatif</th></tr><tr><td>masc.</td><td>ein neu<b>er</b> Laptop</td><td>einen neu<b>en</b> Laptop</td></tr><tr><td>fém.</td><td>eine neu<b>e</b> Stelle</td><td>eine neu<b>e</b> Stelle</td></tr><tr><td>neutre</td><td>ein neu<b>es</b> Angebot</td><td>ein neu<b>es</b> Angebot</td></tr></table>"
+   },
+   "words": [
+    {
+     "de": "Laptop",
+     "art": "der",
+     "fr": "l'ordinateur portable",
+     "ex": "Mein Laptop ist zu langsam.",
+     "exfr": "Mon ordinateur portable est trop lent."
+    },
+    {
+     "de": "Gerät",
+     "art": "das",
+     "fr": "l'appareil",
+     "pl": "die Geräte",
+     "ex": "Das Gerät funktioniert nicht.",
+     "exfr": "L'appareil ne fonctionne pas."
+    },
+    {
+     "de": "Angebot",
+     "art": "das",
+     "fr": "l'offre",
+     "pl": "die Angebote",
+     "ex": "Das Angebot ist gut.",
+     "exfr": "L'offre est bonne."
+    },
+    {
+     "de": "Lösung",
+     "art": "die",
+     "fr": "la solution",
+     "pl": "die Lösungen",
+     "ex": "Wir brauchen eine Lösung.",
+     "exfr": "Nous avons besoin d'une solution."
+    },
+    {
+     "de": "Vorschlag",
+     "art": "der",
+     "fr": "la proposition",
+     "pl": "die Vorschläge",
+     "ex": "Haben Sie einen Vorschlag?",
+     "exfr": "Avez-vous une proposition ?"
+    },
+    {
+     "de": "Erfahrung",
+     "art": "die",
+     "fr": "l'expérience",
+     "pl": "die Erfahrungen",
+     "ex": "Ich habe Erfahrung im Finanzbereich.",
+     "exfr": "J'ai de l'expérience dans la finance."
+    },
+    {
+     "de": "Stelle",
+     "art": "die",
+     "fr": "le poste / l'emploi",
+     "pl": "die Stellen",
+     "ex": "Ich suche eine neue Stelle.",
+     "exfr": "Je cherche un nouveau poste."
+    },
+    {
+     "de": "Vertrag",
+     "art": "der",
+     "fr": "le contrat",
+     "pl": "die Verträge",
+     "ex": "Der Vertrag beginnt im Januar.",
+     "exfr": "Le contrat commence en janvier."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich brauche einen neuen Laptop.",
+     "fr": "J'ai besoin d'un nouvel ordinateur portable."
+    },
+    {
+     "de": "Das ist ein gutes Angebot.",
+     "fr": "C'est une bonne offre."
+    },
+    {
+     "de": "Wir haben eine einfache Lösung.",
+     "fr": "Nous avons une solution simple."
+    },
+    {
+     "de": "Sie hat eine interessante Stelle in Zürich gefunden.",
+     "fr": "Elle a trouvé un poste intéressant à Zurich."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Das ist ein ___ Vorschlag.",
+     "answer": "guter",
+     "options": [
+      "guter",
+      "gute",
+      "gutes"
+     ],
+     "fr": "C'est une bonne proposition.",
+     "why": "der Vorschlag → ein guter."
+    },
+    {
+     "de": "Das ist ein ___ Angebot.",
+     "answer": "gutes",
+     "options": [
+      "gutes",
+      "guter",
+      "gute"
+     ],
+     "fr": "C'est une bonne offre.",
+     "why": "das Angebot → ein gutes."
+    },
+    {
+     "de": "Das ist eine ___ Lösung.",
+     "answer": "gute",
+     "options": [
+      "gute",
+      "guter",
+      "guten"
+     ],
+     "fr": "C'est une bonne solution."
+    },
+    {
+     "de": "Ich habe einen ___ Vertrag.",
+     "answer": "neuen",
+     "options": [
+      "neuen",
+      "neuer",
+      "neues"
+     ],
+     "fr": "J'ai un nouveau contrat.",
+     "why": "Accusatif masculin : einen neuen."
+    }
+   ]
+  },
+  {
+   "id": "u18l3",
+   "title": "Décrire un placement",
+   "tip": {
+    "title": "Adjectifs de la finance",
+    "body": "<p>Les adjectifs se déclinent aussi sans article, surtout au pluriel : <span class=\"de\">sichere Anlagen</span>, <span class=\"de\">hohe Gebühren</span>.</p><p>Attention : <span class=\"de\">hoch</span> perd son c devant une terminaison : <span class=\"de\">ein hohes Risiko</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "sicher",
+     "fr": "sûr",
+     "ex": "Ist das eine sichere Anlage?",
+     "exfr": "Est-ce un placement sûr ?"
+    },
+    {
+     "de": "riskant",
+     "fr": "risqué",
+     "ex": "Diese Strategie ist riskant.",
+     "exfr": "Cette stratégie est risquée."
+    },
+    {
+     "de": "langfristig",
+     "fr": "à long terme",
+     "ex": "Wir denken langfristig.",
+     "exfr": "Nous pensons à long terme."
+    },
+    {
+     "de": "kurzfristig",
+     "fr": "à court terme",
+     "ex": "Das ist nur ein kurzfristiges Problem.",
+     "exfr": "Ce n'est qu'un problème à court terme."
+    },
+    {
+     "de": "stabil",
+     "fr": "stable",
+     "ex": "Der Franken ist stabil.",
+     "exfr": "Le franc est stable."
+    },
+    {
+     "de": "hoch",
+     "fr": "élevé / haut",
+     "ex": "Die Inflation ist hoch.",
+     "exfr": "L'inflation est élevée."
+    },
+    {
+     "de": "niedrig",
+     "fr": "bas / faible",
+     "ex": "Die Kosten sind niedrig.",
+     "exfr": "Les coûts sont bas."
+    },
+    {
+     "de": "Anleihe",
+     "art": "die",
+     "fr": "l'obligation",
+     "pl": "die Anleihen",
+     "ex": "Die Anleihe bringt drei Prozent.",
+     "exfr": "L'obligation rapporte trois pour cent."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Der Kunde sucht eine sichere Anlage.",
+     "fr": "Le client cherche un placement sûr."
+    },
+    {
+     "de": "Das ist ein langfristiges Portfolio.",
+     "fr": "C'est un portefeuille à long terme."
+    },
+    {
+     "de": "Wir empfehlen eine stabile Strategie.",
+     "fr": "Nous recommandons une stratégie stable."
+    },
+    {
+     "de": "Diese Anleihe hat ein niedriges Risiko.",
+     "fr": "Cette obligation a un faible risque."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Der Kunde will eine ___ Anlage.",
+     "answer": "sichere",
+     "options": [
+      "sichere",
+      "sicherer",
+      "sicheren"
+     ],
+     "fr": "Le client veut un placement sûr."
+    },
+    {
+     "de": "Das ist ein ___ Fonds.",
+     "answer": "stabiler",
+     "options": [
+      "stabiler",
+      "stabile",
+      "stabiles"
+     ],
+     "fr": "C'est un fonds stable.",
+     "why": "der Fonds → ein stabiler."
+    },
+    {
+     "de": "Das Portfolio hat ein ___ Risiko.",
+     "answer": "niedriges",
+     "options": [
+      "niedriges",
+      "niedriger",
+      "niedrige"
+     ],
+     "fr": "Le portefeuille a un faible risque.",
+     "why": "das Risiko → ein niedriges."
+    },
+    {
+     "de": "Das ist ein ___ Risiko. (élevé)",
+     "answer": "hohes",
+     "options": [
+      "hohes",
+      "hoches",
+      "hoher"
+     ],
+     "fr": "C'est un risque élevé.",
+     "why": "hoch → hoh- devant une terminaison."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Un client au téléphone",
+  "context": "Un client appelle pour placer de l'argent.",
+  "lines": [
+   {
+    "who": "Herr Keller",
+    "de": "Ich habe 200 000 Franken und suche eine sichere Anlage.",
+    "fr": "J'ai 200 000 francs et je cherche un placement sûr."
+   },
+   {
+    "who": "Thomas",
+    "de": "Möchten Sie langfristig oder kurzfristig anlegen?",
+    "fr": "Souhaitez-vous investir à long ou à court terme ?"
+   },
+   {
+    "who": "Herr Keller",
+    "de": "Langfristig. Aber ich will kein hohes Risiko.",
+    "fr": "À long terme. Mais je ne veux pas de risque élevé."
+   },
+   {
+    "who": "Thomas",
+    "de": "Dann ist ein stabiler Fonds mit guten Anleihen eine interessante Lösung.",
+    "fr": "Alors un fonds stable avec de bonnes obligations est une solution intéressante."
+   },
+   {
+    "who": "Herr Keller",
+    "de": "Das klingt gut. Schicken Sie mir ein Angebot?",
+    "fr": "Ça me paraît bien. Vous m'envoyez une offre ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Gern, Sie bekommen es morgen per E-Mail.",
+    "fr": "Volontiers, vous la recevrez demain par e-mail."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Combien M. Keller veut-il placer ?",
+    "options": [
+     "200 000 francs",
+     "20 000 francs",
+     "2 millions de francs"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quel horizon de placement ?",
+    "options": [
+     "Long terme",
+     "Court terme",
+     "Il ne sait pas"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Que propose Thomas ?",
+    "options": [
+     "Un fonds stable avec des obligations",
+     "Des actions risquées",
+     "Un compte épargne"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

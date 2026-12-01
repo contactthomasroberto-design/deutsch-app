@@ -1,0 +1,445 @@
+{
+ "id": "u14",
+ "level": "A2",
+ "title": "Voyages",
+ "desc": "Le passé avec sein, raconter une histoire",
+ "lessons": [
+  {
+   "id": "u14l1",
+   "title": "Je suis allé…",
+   "tip": {
+    "title": "sein ou haben ?",
+    "body": "<p>On utilise <span class=\"de\">sein</span> avec les verbes de <b>déplacement</b> (aller, venir, voler…) et de <b>changement d'état</b>, ainsi qu'avec <span class=\"de\">bleiben</span> (rester), <span class=\"de\">sein</span> (être) et <span class=\"de\">passieren</span> (arriver).</p><p><span class=\"de\">Ich bin nach Bern gefahren.</span> — <span class=\"de\">Wir sind zu Hause geblieben.</span></p><p>Tous les autres verbes prennent <span class=\"de\">haben</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "gegangen",
+     "fr": "allé (à pied)",
+     "ex": "Wir sind ins Kino gegangen.",
+     "exfr": "Nous sommes allés au cinéma."
+    },
+    {
+     "de": "gefahren",
+     "fr": "allé (en véhicule)",
+     "ex": "Ich bin mit dem Zug gefahren.",
+     "exfr": "J'y suis allé en train."
+    },
+    {
+     "de": "gekommen",
+     "fr": "venu / arrivé",
+     "ex": "Wann bist du gekommen?",
+     "exfr": "Quand es-tu arrivé ?"
+    },
+    {
+     "de": "geflogen",
+     "fr": "allé en avion",
+     "ex": "Sie ist nach Berlin geflogen.",
+     "exfr": "Elle est allée à Berlin en avion."
+    },
+    {
+     "de": "geblieben",
+     "fr": "resté",
+     "ex": "Ich bin zu Hause geblieben.",
+     "exfr": "Je suis resté à la maison."
+    },
+    {
+     "de": "gewesen",
+     "fr": "été",
+     "ex": "Ich bin noch nie in Wien gewesen.",
+     "exfr": "Je ne suis jamais allé à Vienne."
+    },
+    {
+     "de": "passiert",
+     "fr": "arrivé (s'est passé)",
+     "ex": "Was ist passiert?",
+     "exfr": "Que s'est-il passé ?"
+    },
+    {
+     "de": "Urlaub",
+     "art": "der",
+     "fr": "les vacances",
+     "ex": "Der Urlaub war super.",
+     "exfr": "Les vacances étaient super."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich bin am Freitag nach Zürich gefahren.",
+     "fr": "Vendredi, je suis allé à Zurich."
+    },
+    {
+     "de": "Wir sind im Urlaub nach Italien geflogen.",
+     "fr": "En vacances, nous sommes allés en Italie en avion."
+    },
+    {
+     "de": "Bist du gestern zu Hause geblieben?",
+     "fr": "Es-tu resté à la maison hier ?"
+    },
+    {
+     "de": "Der Zug ist zu spät gekommen.",
+     "fr": "Le train est arrivé en retard."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich ___ nach Bern gefahren.",
+     "answer": "bin",
+     "options": [
+      "bin",
+      "habe",
+      "ist"
+     ],
+     "fr": "Je suis allé à Berne.",
+     "why": "Déplacement → sein."
+    },
+    {
+     "de": "Wir ___ Pizza gegessen.",
+     "answer": "haben",
+     "options": [
+      "haben",
+      "sind",
+      "hat"
+     ],
+     "fr": "Nous avons mangé une pizza.",
+     "why": "Pas de déplacement → haben."
+    },
+    {
+     "de": "Sie ___ zu Hause geblieben.",
+     "answer": "ist",
+     "options": [
+      "ist",
+      "hat",
+      "sind"
+     ],
+     "fr": "Elle est restée à la maison.",
+     "why": "bleiben → sein."
+    },
+    {
+     "de": "Was ___ passiert?",
+     "answer": "ist",
+     "options": [
+      "ist",
+      "hat",
+      "bist"
+     ],
+     "fr": "Que s'est-il passé ?",
+     "why": "passieren → sein."
+    }
+   ]
+  },
+  {
+   "id": "u14l2",
+   "title": "Le voyage",
+   "tip": {
+    "title": "Possessifs à l'accusatif",
+    "body": "<p>Les possessifs se déclinent comme <span class=\"de\">ein</span> : au masculin accusatif, ils prennent <b>-en</b>.</p><table><tr><th></th><th>nominatif</th><th>accusatif</th></tr><tr><td>masc.</td><td>mein Pass</td><td><b>meinen</b> Pass</td></tr><tr><td>fém.</td><td>meine Reise</td><td>meine Reise</td></tr><tr><td>neutre</td><td>mein Zimmer</td><td>mein Zimmer</td></tr></table><p><span class=\"de\">Hast du deinen Pass?</span> (As-tu ton passeport ?)</p>"
+   },
+   "words": [
+    {
+     "de": "Reise",
+     "art": "die",
+     "fr": "le voyage",
+     "pl": "die Reisen",
+     "ex": "Gute Reise!",
+     "exfr": "Bon voyage !"
+    },
+    {
+     "de": "Koffer",
+     "art": "der",
+     "fr": "la valise",
+     "ex": "Mein Koffer ist zu schwer.",
+     "exfr": "Ma valise est trop lourde."
+    },
+    {
+     "de": "Flugzeug",
+     "art": "das",
+     "fr": "l'avion",
+     "pl": "die Flugzeuge",
+     "ex": "Das Flugzeug landet um zehn Uhr.",
+     "exfr": "L'avion atterrit à dix heures."
+    },
+    {
+     "de": "Grenze",
+     "art": "die",
+     "fr": "la frontière",
+     "ex": "Basel liegt an der Grenze.",
+     "exfr": "Bâle est à la frontière."
+    },
+    {
+     "de": "Pass",
+     "art": "der",
+     "fr": "le passeport",
+     "ex": "Vergiss deinen Pass nicht!",
+     "exfr": "N'oublie pas ton passeport !"
+    },
+    {
+     "de": "buchen",
+     "fr": "réserver",
+     "ex": "Ich habe ein Hotel gebucht.",
+     "exfr": "J'ai réservé un hôtel."
+    },
+    {
+     "de": "Zimmer",
+     "art": "das",
+     "fr": "la chambre / la pièce",
+     "ex": "Das Zimmer ist ruhig.",
+     "exfr": "La chambre est calme."
+    },
+    {
+     "de": "Unterkunft",
+     "art": "die",
+     "fr": "le logement (en voyage)",
+     "ex": "Die Unterkunft war sehr günstig.",
+     "exfr": "Le logement était très bon marché."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich habe die Reise online gebucht.",
+     "fr": "J'ai réservé le voyage en ligne."
+    },
+    {
+     "de": "Hast du deinen Pass dabei?",
+     "fr": "As-tu ton passeport sur toi ?"
+    },
+    {
+     "de": "Das Zimmer hat einen Blick auf den See.",
+     "fr": "La chambre a vue sur le lac."
+    },
+    {
+     "de": "Wir sind mit dem Flugzeug nach Wien geflogen.",
+     "fr": "Nous sommes allés à Vienne en avion."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich ___ ein Zimmer gebucht.",
+     "answer": "habe",
+     "options": [
+      "habe",
+      "bin",
+      "hat"
+     ],
+     "fr": "J'ai réservé une chambre."
+    },
+    {
+     "de": "Wir ___ nach London geflogen.",
+     "answer": "sind",
+     "options": [
+      "sind",
+      "haben",
+      "ist"
+     ],
+     "fr": "Nous sommes allés à Londres en avion."
+    },
+    {
+     "de": "___ Koffer ist schwer.",
+     "answer": "Der",
+     "options": [
+      "Der",
+      "Die",
+      "Das"
+     ],
+     "fr": "La valise est lourde.",
+     "why": "der Koffer"
+    },
+    {
+     "de": "Hast du ___ Pass?",
+     "answer": "deinen",
+     "options": [
+      "deinen",
+      "dein",
+      "deine"
+     ],
+     "fr": "As-tu ton passeport ?",
+     "why": "der Pass → accusatif : deinen."
+    }
+   ]
+  },
+  {
+   "id": "u14l3",
+   "title": "Raconter une histoire",
+   "tip": {
+    "title": "Enchaîner les étapes",
+    "body": "<p>Pour structurer un récit : <span class=\"de\">zuerst</span> (d'abord), <span class=\"de\">dann</span> (puis), <span class=\"de\">danach</span> (ensuite), <span class=\"de\">später</span> (plus tard), <span class=\"de\">schließlich</span> (finalement).</p><p>Ces mots occupent la 1re place : le verbe reste <b>en 2e position</b>, le sujet passe derrière.</p><p><span class=\"de\">Dann sind wir nach Hause gefahren.</span></p>"
+   },
+   "words": [
+    {
+     "de": "zuerst",
+     "fr": "d'abord",
+     "ex": "Zuerst trinke ich einen Kaffee.",
+     "exfr": "D'abord, je bois un café."
+    },
+    {
+     "de": "danach",
+     "fr": "ensuite / après ça",
+     "ex": "Danach haben wir gegessen.",
+     "exfr": "Ensuite, nous avons mangé."
+    },
+    {
+     "de": "später",
+     "fr": "plus tard",
+     "ex": "Bis später!",
+     "exfr": "À plus tard !"
+    },
+    {
+     "de": "am Ende",
+     "fr": "à la fin",
+     "ex": "Am Ende war alles gut.",
+     "exfr": "À la fin, tout allait bien."
+    },
+    {
+     "de": "schließlich",
+     "fr": "finalement",
+     "ex": "Schließlich haben wir den Zug genommen.",
+     "exfr": "Finalement, nous avons pris le train."
+    },
+    {
+     "de": "vorgestern",
+     "fr": "avant-hier",
+     "ex": "Vorgestern war Montag.",
+     "exfr": "Avant-hier, c'était lundi."
+    },
+    {
+     "de": "plötzlich",
+     "fr": "soudain",
+     "ex": "Plötzlich war das Licht aus.",
+     "exfr": "Soudain, la lumière s'est éteinte."
+    },
+    {
+     "de": "dann",
+     "fr": "puis / ensuite",
+     "ex": "Zuerst Deutsch, dann Englisch.",
+     "exfr": "D'abord l'allemand, puis l'anglais."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Zuerst sind wir nach Bern gefahren, dann nach Basel.",
+     "fr": "D'abord nous sommes allés à Berne, puis à Bâle."
+    },
+    {
+     "de": "Danach haben wir in einem Restaurant gegessen.",
+     "fr": "Ensuite, nous avons mangé dans un restaurant."
+    },
+    {
+     "de": "Plötzlich ist der Zug stehen geblieben.",
+     "fr": "Soudain, le train s'est arrêté."
+    },
+    {
+     "de": "Am Ende sind wir sehr spät angekommen.",
+     "fr": "À la fin, nous sommes arrivés très tard."
+    }
+   ],
+   "drills": [
+    {
+     "de": "___",
+     "answer": "Dann sind wir nach Hause gefahren.",
+     "options": [
+      "Dann sind wir nach Hause gefahren.",
+      "Dann wir sind nach Hause gefahren.",
+      "Dann sind nach Hause wir gefahren."
+     ],
+     "fr": "Puis nous sommes rentrés.",
+     "why": "Verbe en 2e position, sujet juste après."
+    },
+    {
+     "de": "Zuerst ___ ich gegessen.",
+     "answer": "habe",
+     "options": [
+      "habe",
+      "bin",
+      "ist"
+     ],
+     "fr": "D'abord, j'ai mangé."
+    },
+    {
+     "de": "Danach ___ wir ins Kino gegangen.",
+     "answer": "sind",
+     "options": [
+      "sind",
+      "haben",
+      "ist"
+     ],
+     "fr": "Ensuite, nous sommes allés au cinéma."
+    },
+    {
+     "de": "Wir sind spät ___.",
+     "answer": "angekommen",
+     "options": [
+      "angekommen",
+      "geankommen",
+      "ankommen"
+     ],
+     "fr": "Nous sommes arrivés tard.",
+     "why": "Séparable : an-ge-kommen ; ankommen prend sein."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Un voyage d'affaires",
+  "context": "Thomas revient d'un rendez-vous à Londres.",
+  "lines": [
+   {
+    "who": "Frau Huber",
+    "de": "Wie war die Reise nach London?",
+    "fr": "Comment était le voyage à Londres ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Zuerst ist das Flugzeug zu spät abgeflogen.",
+    "fr": "D'abord, l'avion a décollé en retard."
+   },
+   {
+    "who": "Frau Huber",
+    "de": "Oh nein! Und dann?",
+    "fr": "Oh non ! Et ensuite ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Dann habe ich den Kunden getroffen. Das Meeting ist sehr gut gelaufen.",
+    "fr": "Ensuite, j'ai rencontré le client. La réunion s'est très bien passée."
+   },
+   {
+    "who": "Frau Huber",
+    "de": "Super! Sind Sie lange geblieben?",
+    "fr": "Super ! Vous êtes resté longtemps ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Nein, ich bin am Abend zurückgeflogen.",
+    "fr": "Non, je suis rentré en avion le soir même."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quel problème Thomas a-t-il eu ?",
+    "options": [
+     "L'avion est parti en retard",
+     "Il a perdu son passeport",
+     "Le client était absent"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Comment s'est passée la réunion ?",
+    "options": [
+     "Très bien",
+     "Mal",
+     "Elle a été annulée"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quand est-il rentré ?",
+    "options": [
+     "Le soir même",
+     "Le lendemain",
+     "La semaine suivante"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

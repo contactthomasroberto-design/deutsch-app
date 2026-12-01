@@ -1,0 +1,444 @@
+{
+ "id": "u23",
+ "level": "A2",
+ "title": "Projets d'avenir",
+ "desc": "werden, futur et souhaits",
+ "lessons": [
+  {
+   "id": "u23l1",
+   "title": "Devenir, futur",
+   "tip": {
+    "title": "werden",
+    "body": "<table><tr><th></th><th>werden</th></tr><tr><td>ich</td><td>werde</td></tr><tr><td>du</td><td>wirst</td></tr><tr><td>er / sie / es</td><td>wird</td></tr><tr><td>wir</td><td>werden</td></tr><tr><td>ihr</td><td>werdet</td></tr><tr><td>sie / Sie</td><td>werden</td></tr></table><p>Seul : <b>devenir</b> : <span class=\"de\">Er wird Vater.</span> (Il va être père.)</p><p>+ infinitif à la fin : <b>futur</b> : <span class=\"de\">Ich werde in Zürich arbeiten.</span> Souvent, le présent suffit : <span class=\"de\">Morgen arbeite ich.</span></p>"
+   },
+   "words": [
+    {
+     "de": "werden",
+     "fr": "devenir",
+     "ex": "Ich möchte Analyst werden.",
+     "exfr": "Je veux devenir analyste."
+    },
+    {
+     "de": "Zukunft",
+     "art": "die",
+     "fr": "l'avenir",
+     "ex": "Die Zukunft ist offen.",
+     "exfr": "L'avenir est ouvert."
+    },
+    {
+     "de": "Plan",
+     "art": "der",
+     "fr": "le plan / le projet",
+     "pl": "die Pläne",
+     "ex": "Was ist dein Plan?",
+     "exfr": "Quel est ton plan ?"
+    },
+    {
+     "de": "planen",
+     "fr": "planifier",
+     "ex": "Wir planen eine Reise.",
+     "exfr": "Nous planifions un voyage."
+    },
+    {
+     "de": "nächstes Jahr",
+     "fr": "l'année prochaine",
+     "ex": "Nächstes Jahr ziehe ich nach Zürich.",
+     "exfr": "L'année prochaine, je déménage à Zurich."
+    },
+    {
+     "de": "vielleicht",
+     "fr": "peut-être",
+     "ex": "Vielleicht komme ich später.",
+     "exfr": "Je viendrai peut-être plus tard."
+    },
+    {
+     "de": "wahrscheinlich",
+     "fr": "probablement",
+     "ex": "Es wird wahrscheinlich regnen.",
+     "exfr": "Il va probablement pleuvoir."
+    },
+    {
+     "de": "bestimmt",
+     "fr": "certainement",
+     "ex": "Das wird bestimmt gut.",
+     "exfr": "Ça va certainement bien se passer."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Es wird morgen kalt.",
+     "fr": "Il fera froid demain."
+    },
+    {
+     "de": "Ich werde nächstes Jahr in Zürich arbeiten.",
+     "fr": "Je travaillerai à Zurich l'année prochaine."
+    },
+    {
+     "de": "Die Zinsen werden wahrscheinlich sinken.",
+     "fr": "Les taux vont probablement baisser."
+    },
+    {
+     "de": "Er wird bald Vater.",
+     "fr": "Il va bientôt être père."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich ___ nächstes Jahr in Zürich arbeiten.",
+     "answer": "werde",
+     "options": [
+      "werde",
+      "wird",
+      "werden"
+     ],
+     "fr": "Je travaillerai à Zurich l'année prochaine."
+    },
+    {
+     "de": "Es ___ morgen regnen.",
+     "answer": "wird",
+     "options": [
+      "wird",
+      "werdet",
+      "wirst"
+     ],
+     "fr": "Il pleuvra demain."
+    },
+    {
+     "de": "Du ___ das bestimmt schaffen.",
+     "answer": "wirst",
+     "options": [
+      "wirst",
+      "wird",
+      "werdest"
+     ],
+     "fr": "Tu vas certainement y arriver."
+    },
+    {
+     "de": "Sie möchte Ärztin ___.",
+     "answer": "werden",
+     "options": [
+      "werden",
+      "wird",
+      "worden"
+     ],
+     "fr": "Elle veut devenir médecin."
+    }
+   ]
+  },
+  {
+   "id": "u23l2",
+   "title": "La carrière",
+   "tip": {
+    "title": "Parler de sa carrière",
+    "body": "<p>Expressions utiles : <span class=\"de\">Karriere machen</span> (faire carrière), <span class=\"de\">eine Weiterbildung machen</span> (suivre une formation), <span class=\"de\">sich selbstständig machen</span> (se mettre à son compte), <span class=\"de\">befördert werden</span> (être promu).</p><p>En Suisse, on parle rarement de son salaire (<span class=\"de\">das Gehalt</span>) : sujet délicat.</p>"
+   },
+   "words": [
+    {
+     "de": "Karriere",
+     "art": "die",
+     "fr": "la carrière",
+     "ex": "Er macht Karriere bei einer Bank.",
+     "exfr": "Il fait carrière dans une banque."
+    },
+    {
+     "de": "Gehalt",
+     "art": "das",
+     "fr": "le salaire",
+     "pl": "die Gehälter",
+     "ex": "Das Gehalt ist gut.",
+     "exfr": "Le salaire est bon."
+    },
+    {
+     "de": "Beförderung",
+     "art": "die",
+     "fr": "la promotion",
+     "ex": "Sie hat eine Beförderung bekommen.",
+     "exfr": "Elle a obtenu une promotion."
+    },
+    {
+     "de": "Weiterbildung",
+     "art": "die",
+     "fr": "la formation continue",
+     "ex": "Ich mache eine Weiterbildung.",
+     "exfr": "Je suis une formation continue."
+    },
+    {
+     "de": "Zertifikat",
+     "art": "das",
+     "fr": "le certificat",
+     "pl": "die Zertifikate",
+     "ex": "Das Zertifikat ist international anerkannt.",
+     "exfr": "Le certificat est reconnu internationalement."
+    },
+    {
+     "de": "verdienen",
+     "fr": "gagner (de l'argent)",
+     "ex": "Wie viel verdient ein Analyst?",
+     "exfr": "Combien gagne un analyste ?"
+    },
+    {
+     "de": "kündigen",
+     "fr": "démissionner / résilier",
+     "ex": "Er hat gestern gekündigt.",
+     "exfr": "Il a démissionné hier."
+    },
+    {
+     "de": "selbstständig",
+     "fr": "indépendant (à son compte)",
+     "ex": "Ich möchte später selbstständig sein.",
+     "exfr": "Plus tard, je veux être à mon compte."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "In fünf Jahren möchte ich ein eigenes Team leiten.",
+     "fr": "Dans cinq ans, je voudrais diriger ma propre équipe."
+    },
+    {
+     "de": "Ich mache eine Weiterbildung, weil ich mehr verdienen will.",
+     "fr": "Je suis une formation parce que je veux gagner plus."
+    },
+    {
+     "de": "Viele Vermögensverwalter machen sich selbstständig.",
+     "fr": "Beaucoup de gérants de fortune se mettent à leur compte."
+    },
+    {
+     "de": "Nach der Beförderung hatte sie mehr Verantwortung.",
+     "fr": "Après la promotion, elle avait plus de responsabilités."
+    }
+   ],
+   "drills": [
+    {
+     "de": "In fünf Jahren ___ ich Portfoliomanager sein.",
+     "answer": "werde",
+     "options": [
+      "werde",
+      "wird",
+      "wurde"
+     ],
+     "fr": "Dans cinq ans, je serai gérant de portefeuille."
+    },
+    {
+     "de": "Er ___ viel Geld.",
+     "answer": "verdient",
+     "options": [
+      "verdient",
+      "verdienen",
+      "verdienst"
+     ],
+     "fr": "Il gagne beaucoup d'argent."
+    },
+    {
+     "de": "Ich mache ___ Weiterbildung.",
+     "answer": "eine",
+     "options": [
+      "eine",
+      "ein",
+      "einen"
+     ],
+     "fr": "Je suis une formation.",
+     "why": "die Weiterbildung → eine."
+    },
+    {
+     "de": "Sie ___ sich selbstständig gemacht.",
+     "answer": "hat",
+     "options": [
+      "hat",
+      "ist",
+      "wird"
+     ],
+     "fr": "Elle s'est mise à son compte.",
+     "why": "machen → haben."
+    }
+   ]
+  },
+  {
+   "id": "u23l3",
+   "title": "J'aimerais…",
+   "tip": {
+    "title": "Exprimer un souhait",
+    "body": "<p>Le conditionnel (<span class=\"de\">Konjunktiv II</span>) des verbes les plus fréquents :</p><table><tr><th></th><th>werden</th><th>haben</th><th>sein</th></tr><tr><td>ich</td><td>würde</td><td>hätte</td><td>wäre</td></tr><tr><td>du</td><td>würdest</td><td>hättest</td><td>wär(e)st</td></tr><tr><td>er / sie</td><td>würde</td><td>hätte</td><td>wäre</td></tr></table><p><span class=\"de\">Ich würde gern …</span> (j'aimerais faire…), <span class=\"de\">Ich hätte gern …</span> (j'aimerais avoir…), <span class=\"de\">Das wäre super.</span></p>"
+   },
+   "words": [
+    {
+     "de": "würde",
+     "fr": "ferais (conditionnel)",
+     "ex": "Ich würde gern in Zürich wohnen.",
+     "exfr": "J'aimerais habiter à Zurich."
+    },
+    {
+     "de": "hätte",
+     "fr": "aurais",
+     "ex": "Ich hätte gern einen Kaffee.",
+     "exfr": "J'aimerais un café."
+    },
+    {
+     "de": "wäre",
+     "fr": "serais / serait",
+     "ex": "Das wäre super!",
+     "exfr": "Ce serait super !"
+    },
+    {
+     "de": "Möglichkeit",
+     "art": "die",
+     "fr": "la possibilité",
+     "pl": "die Möglichkeiten",
+     "ex": "Gibt es eine Möglichkeit?",
+     "exfr": "Y a-t-il une possibilité ?"
+    },
+    {
+     "de": "Chance",
+     "art": "die",
+     "fr": "l'opportunité / la chance",
+     "ex": "Das ist eine große Chance.",
+     "exfr": "C'est une grande opportunité."
+    },
+    {
+     "de": "Unternehmen",
+     "art": "das",
+     "fr": "l'entreprise",
+     "ex": "Das Unternehmen hat 500 Mitarbeiter.",
+     "exfr": "L'entreprise compte 500 employés."
+    },
+    {
+     "de": "gründen",
+     "fr": "fonder / créer",
+     "ex": "Er hat ein Start-up gegründet.",
+     "exfr": "Il a fondé une start-up."
+    },
+    {
+     "de": "Erfolg",
+     "art": "der",
+     "fr": "le succès",
+     "ex": "Viel Erfolg!",
+     "exfr": "Bonne chance !"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich würde gern ein eigenes Unternehmen gründen.",
+     "fr": "J'aimerais créer ma propre entreprise."
+    },
+    {
+     "de": "Wenn ich mehr Zeit hätte, würde ich mehr reisen.",
+     "fr": "Si j'avais plus de temps, je voyagerais plus."
+    },
+    {
+     "de": "Es wäre eine tolle Chance für mich.",
+     "fr": "Ce serait une super opportunité pour moi."
+    },
+    {
+     "de": "Wir wünschen Ihnen viel Erfolg!",
+     "fr": "Nous vous souhaitons beaucoup de succès !"
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich ___ gern einen Tee. (j'aimerais avoir)",
+     "answer": "hätte",
+     "options": [
+      "hätte",
+      "hatte",
+      "habe"
+     ],
+     "fr": "J'aimerais un thé."
+    },
+    {
+     "de": "Das ___ toll! (ce serait)",
+     "answer": "wäre",
+     "options": [
+      "wäre",
+      "war",
+      "würde"
+     ],
+     "fr": "Ce serait génial !"
+    },
+    {
+     "de": "Ich ___ gern mehr reisen.",
+     "answer": "würde",
+     "options": [
+      "würde",
+      "wurde",
+      "werde"
+     ],
+     "fr": "J'aimerais voyager plus."
+    },
+    {
+     "de": "___ du mir helfen? (poli)",
+     "answer": "Würdest",
+     "options": [
+      "Würdest",
+      "Wurdest",
+      "Wirst"
+     ],
+     "fr": "Pourrais-tu m'aider ?"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Projets d'avenir",
+  "context": "Marco et Thomas parlent de l'après-études.",
+  "lines": [
+   {
+    "who": "Marco",
+    "de": "Was sind deine Pläne nach dem Studium?",
+    "fr": "Quels sont tes projets après les études ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Ich werde zuerst noch ein Praktikum machen. Danach würde ich gern in Zürich arbeiten.",
+    "fr": "Je vais d'abord faire encore un stage. Ensuite, j'aimerais travailler à Zurich."
+   },
+   {
+    "who": "Marco",
+    "de": "In einer großen Bank?",
+    "fr": "Dans une grande banque ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Lieber nicht. Ich wäre gern in einem kleinen, unabhängigen Team.",
+    "fr": "Plutôt pas. J'aimerais être dans une petite équipe indépendante."
+   },
+   {
+    "who": "Marco",
+    "de": "Und irgendwann ein eigenes Unternehmen?",
+    "fr": "Et un jour, ta propre entreprise ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Vielleicht! Das wäre mein Traum.",
+    "fr": "Peut-être ! Ce serait mon rêve."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Que fera Thomas d'abord ?",
+    "options": [
+     "Un stage",
+     "Un voyage",
+     "Un MBA"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Où préférerait-il travailler ?",
+    "options": [
+     "Dans une petite équipe indépendante",
+     "Dans une grande banque",
+     "À Genève"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quel est son rêve ?",
+    "options": [
+     "Créer sa propre entreprise",
+     "Devenir professeur",
+     "Vivre à Berlin"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,452 @@
+{
+ "id": "u21",
+ "level": "A2",
+ "title": "Santé et entretien",
+ "desc": "Les verbes pronominaux",
+ "lessons": [
+  {
+   "id": "u21l1",
+   "title": "Se réjouir, se dépêcher",
+   "tip": {
+    "title": "Les verbes avec sich",
+    "body": "<table><tr><th></th><th>sich freuen</th></tr><tr><td>ich</td><td>freue <b>mich</b></td></tr><tr><td>du</td><td>freust <b>dich</b></td></tr><tr><td>er / sie</td><td>freut <b>sich</b></td></tr><tr><td>wir</td><td>freuen <b>uns</b></td></tr><tr><td>ihr</td><td>freut <b>euch</b></td></tr><tr><td>sie / Sie</td><td>freuen <b>sich</b></td></tr></table><p>Beaucoup ont une préposition fixe : <span class=\"de\">sich freuen auf</span> (attendre avec impatience), <span class=\"de\">sich interessieren für</span> (s'intéresser à), <span class=\"de\">sich erinnern an</span> (se souvenir de).</p>"
+   },
+   "words": [
+    {
+     "de": "sich freuen",
+     "fr": "se réjouir",
+     "ex": "Ich freue mich auf das Wochenende.",
+     "exfr": "J'ai hâte d'être au week-end."
+    },
+    {
+     "de": "sich fühlen",
+     "fr": "se sentir",
+     "ex": "Wie fühlst du dich?",
+     "exfr": "Comment te sens-tu ?"
+    },
+    {
+     "de": "sich ausruhen",
+     "fr": "se reposer",
+     "ex": "Am Sonntag ruhe ich mich aus.",
+     "exfr": "Le dimanche, je me repose."
+    },
+    {
+     "de": "sich beeilen",
+     "fr": "se dépêcher",
+     "ex": "Beeil dich, der Zug fährt!",
+     "exfr": "Dépêche-toi, le train part !"
+    },
+    {
+     "de": "sich vorstellen",
+     "fr": "se présenter",
+     "ex": "Darf ich mich vorstellen?",
+     "exfr": "Puis-je me présenter ?"
+    },
+    {
+     "de": "sich treffen",
+     "fr": "se retrouver / se rencontrer",
+     "ex": "Wir treffen uns um acht.",
+     "exfr": "On se retrouve à huit heures."
+    },
+    {
+     "de": "sich erinnern",
+     "fr": "se souvenir",
+     "ex": "Erinnerst du dich an mich?",
+     "exfr": "Tu te souviens de moi ?"
+    },
+    {
+     "de": "sich interessieren",
+     "fr": "s'intéresser",
+     "ex": "Ich interessiere mich für Finanzen.",
+     "exfr": "Je m'intéresse à la finance."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich freue mich sehr, Sie kennenzulernen.",
+     "fr": "Je suis ravi de faire votre connaissance."
+    },
+    {
+     "de": "Wir müssen uns beeilen.",
+     "fr": "Nous devons nous dépêcher."
+    },
+    {
+     "de": "Ich fühle mich heute nicht gut.",
+     "fr": "Je ne me sens pas bien aujourd'hui."
+    },
+    {
+     "de": "Wo treffen wir uns?",
+     "fr": "Où est-ce qu'on se retrouve ?"
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich freue ___ auf den Urlaub.",
+     "answer": "mich",
+     "options": [
+      "mich",
+      "mir",
+      "sich"
+     ],
+     "fr": "J'ai hâte d'être en vacances."
+    },
+    {
+     "de": "Wie fühlst du ___?",
+     "answer": "dich",
+     "options": [
+      "dich",
+      "dir",
+      "sich"
+     ],
+     "fr": "Comment te sens-tu ?"
+    },
+    {
+     "de": "Er interessiert ___ für Sport.",
+     "answer": "sich",
+     "options": [
+      "sich",
+      "ihn",
+      "ihm"
+     ],
+     "fr": "Il s'intéresse au sport."
+    },
+    {
+     "de": "Wir treffen ___ am Bahnhof.",
+     "answer": "uns",
+     "options": [
+      "uns",
+      "sich",
+      "euch"
+     ],
+     "fr": "On se retrouve à la gare."
+    }
+   ]
+  },
+  {
+   "id": "u21l2",
+   "title": "La santé",
+   "tip": {
+    "title": "Dire où on a mal",
+    "body": "<p><span class=\"de\">Mir tut … weh</span> (datif) : <span class=\"de\">Mir tut der Kopf weh.</span> = J'ai mal à la tête.</p><p>Ou avec <span class=\"de\">-schmerzen</span> : <span class=\"de\">Ich habe Kopfschmerzen / Rückenschmerzen.</span></p><p>En Suisse, l'employeur demande souvent un certificat médical (<span class=\"de\">das Arztzeugnis</span>) à partir de 3 jours d'absence.</p>"
+   },
+   "words": [
+    {
+     "de": "Kopf",
+     "art": "der",
+     "fr": "la tête",
+     "pl": "die Köpfe",
+     "ex": "Mein Kopf tut weh.",
+     "exfr": "J'ai mal à la tête."
+    },
+    {
+     "de": "Bauch",
+     "art": "der",
+     "fr": "le ventre",
+     "ex": "Der Bauch tut mir weh.",
+     "exfr": "J'ai mal au ventre."
+    },
+    {
+     "de": "Rücken",
+     "art": "der",
+     "fr": "le dos",
+     "ex": "Mein Rücken tut weh.",
+     "exfr": "J'ai mal au dos."
+    },
+    {
+     "de": "Erkältung",
+     "art": "die",
+     "fr": "le rhume",
+     "ex": "Ich habe eine Erkältung.",
+     "exfr": "J'ai un rhume."
+    },
+    {
+     "de": "Fieber",
+     "art": "das",
+     "fr": "la fièvre",
+     "ex": "Hast du Fieber?",
+     "exfr": "As-tu de la fièvre ?"
+    },
+    {
+     "de": "Tablette",
+     "art": "die",
+     "fr": "le comprimé",
+     "pl": "die Tabletten",
+     "ex": "Nimm eine Tablette.",
+     "exfr": "Prends un comprimé."
+    },
+    {
+     "de": "wehtun",
+     "fr": "faire mal",
+     "ex": "Was tut dir weh?",
+     "exfr": "Où as-tu mal ?"
+    },
+    {
+     "de": "Krankenhaus",
+     "art": "das",
+     "fr": "l'hôpital",
+     "ex": "Sie ist im Krankenhaus.",
+     "exfr": "Elle est à l'hôpital."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich fühle mich krank und habe Fieber.",
+     "fr": "Je me sens malade et j'ai de la fièvre."
+    },
+    {
+     "de": "Mir tut der Kopf weh.",
+     "fr": "J'ai mal à la tête."
+    },
+    {
+     "de": "Ich habe mich erkältet und bleibe heute zu Hause.",
+     "fr": "J'ai pris froid et je reste à la maison aujourd'hui."
+    },
+    {
+     "de": "Sie müssen zwei Tabletten pro Tag nehmen.",
+     "fr": "Vous devez prendre deux comprimés par jour."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Mir tut der Rücken ___.",
+     "answer": "weh",
+     "options": [
+      "weh",
+      "schlecht",
+      "krank"
+     ],
+     "fr": "J'ai mal au dos."
+    },
+    {
+     "de": "___ tut der Kopf weh.",
+     "answer": "Mir",
+     "options": [
+      "Mir",
+      "Mich",
+      "Ich"
+     ],
+     "fr": "J'ai mal à la tête.",
+     "why": "wehtun + datif : mir."
+    },
+    {
+     "de": "Ich habe ___ Erkältung.",
+     "answer": "eine",
+     "options": [
+      "eine",
+      "ein",
+      "einen"
+     ],
+     "fr": "J'ai un rhume.",
+     "why": "die Erkältung → eine."
+    },
+    {
+     "de": "Ich ___ mich krank.",
+     "answer": "fühle",
+     "options": [
+      "fühle",
+      "fühlt",
+      "fühlen"
+     ],
+     "fr": "Je me sens malade."
+    }
+   ]
+  },
+  {
+   "id": "u21l3",
+   "title": "L'entretien d'embauche",
+   "tip": {
+    "title": "Se présenter professionnellement",
+    "body": "<p>Structures utiles :</p><ul><li><span class=\"de\">Ich bewerbe mich um die Stelle als …</span> (je postule au poste de…)</li><li><span class=\"de\">Ich interessiere mich besonders für …</span></li><li><span class=\"de\">Meine Stärke ist …</span></li><li><span class=\"de\">Ich freue mich auf das Gespräch.</span></li></ul><p><span class=\"de\">sich freuen auf</span> = attendre quelque chose de futur ; <span class=\"de\">sich freuen über</span> = être content de quelque chose qui a eu lieu.</p>"
+   },
+   "words": [
+    {
+     "de": "Lebenslauf",
+     "art": "der",
+     "fr": "le CV",
+     "ex": "Ich schicke Ihnen meinen Lebenslauf.",
+     "exfr": "Je vous envoie mon CV."
+    },
+    {
+     "de": "Bewerbung",
+     "art": "die",
+     "fr": "la candidature",
+     "pl": "die Bewerbungen",
+     "ex": "Danke für Ihre Bewerbung.",
+     "exfr": "Merci pour votre candidature."
+    },
+    {
+     "de": "sich bewerben",
+     "fr": "postuler",
+     "ex": "Ich bewerbe mich als Analyst.",
+     "exfr": "Je postule comme analyste."
+    },
+    {
+     "de": "Vorstellungsgespräch",
+     "art": "das",
+     "fr": "l'entretien d'embauche",
+     "ex": "Morgen habe ich ein Vorstellungsgespräch.",
+     "exfr": "Demain, j'ai un entretien d'embauche."
+    },
+    {
+     "de": "Stärke",
+     "art": "die",
+     "fr": "le point fort",
+     "pl": "die Stärken",
+     "ex": "Meine Stärke ist die Analyse.",
+     "exfr": "Mon point fort, c'est l'analyse."
+    },
+    {
+     "de": "Schwäche",
+     "art": "die",
+     "fr": "le point faible",
+     "pl": "die Schwächen",
+     "ex": "Meine Schwäche: Ich bin manchmal ungeduldig.",
+     "exfr": "Mon point faible : je suis parfois impatient."
+    },
+    {
+     "de": "Ziel",
+     "art": "das",
+     "fr": "l'objectif",
+     "pl": "die Ziele",
+     "ex": "Mein Ziel ist eine Stelle in Zürich.",
+     "exfr": "Mon objectif est un poste à Zurich."
+    },
+    {
+     "de": "Ausbildung",
+     "art": "die",
+     "fr": "la formation",
+     "ex": "Ich habe eine Ausbildung in Finanzen.",
+     "exfr": "J'ai une formation en finance."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich bewerbe mich um die Stelle als Analyst.",
+     "fr": "Je postule au poste d'analyste."
+    },
+    {
+     "de": "Darf ich mich kurz vorstellen?",
+     "fr": "Puis-je me présenter brièvement ?"
+    },
+    {
+     "de": "Ich interessiere mich besonders für Vermögensverwaltung.",
+     "fr": "Je m'intéresse particulièrement à la gestion de fortune."
+    },
+    {
+     "de": "Meine größte Stärke ist meine Genauigkeit.",
+     "fr": "Mon plus grand atout est ma rigueur."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich bewerbe ___ um die Stelle.",
+     "answer": "mich",
+     "options": [
+      "mich",
+      "mir",
+      "sich"
+     ],
+     "fr": "Je postule au poste."
+    },
+    {
+     "de": "Ich interessiere mich ___ Finanzen.",
+     "answer": "für",
+     "options": [
+      "für",
+      "an",
+      "auf"
+     ],
+     "fr": "Je m'intéresse à la finance.",
+     "why": "sich interessieren für."
+    },
+    {
+     "de": "Ich freue mich ___ das Gespräch.",
+     "answer": "auf",
+     "options": [
+      "auf",
+      "für",
+      "über"
+     ],
+     "fr": "Je me réjouis de l'entretien (à venir).",
+     "why": "Futur : sich freuen auf."
+    },
+    {
+     "de": "___ Lebenslauf ist aktuell.",
+     "answer": "Mein",
+     "options": [
+      "Mein",
+      "Meine",
+      "Meinen"
+     ],
+     "fr": "Mon CV est à jour.",
+     "why": "der Lebenslauf → mein."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "L'entretien",
+  "context": "Thomas passe un entretien dans une société de gestion à Zurich.",
+  "lines": [
+   {
+    "who": "Frau Steiner",
+    "de": "Guten Tag, Herr Roberto. Bitte setzen Sie sich. Stellen Sie sich kurz vor.",
+    "fr": "Bonjour, Monsieur Roberto. Asseyez-vous, je vous prie. Présentez-vous brièvement."
+   },
+   {
+    "who": "Thomas",
+    "de": "Gern. Ich studiere Finanzen und arbeite als Assistent bei einem Dienstleister für Vermögensverwalter in Genf.",
+    "fr": "Volontiers. J'étudie la finance et je travaille comme assistant chez un prestataire pour gérants de fortune à Genève."
+   },
+   {
+    "who": "Frau Steiner",
+    "de": "Warum möchten Sie in Zürich arbeiten?",
+    "fr": "Pourquoi souhaitez-vous travailler à Zurich ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Weil Zürich das wichtigste Finanzzentrum der Schweiz ist und ich mein Deutsch verbessern möchte.",
+    "fr": "Parce que Zurich est la principale place financière de Suisse et que je veux améliorer mon allemand."
+   },
+   {
+    "who": "Frau Steiner",
+    "de": "Und was ist Ihre größte Stärke?",
+    "fr": "Et quel est votre plus grand atout ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Ich arbeite sehr genau und gern im Team.",
+    "fr": "Je travaille de façon très rigoureuse et j'aime le travail d'équipe."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Que fait Thomas actuellement ?",
+    "options": [
+     "Il étudie et travaille comme assistant",
+     "Il est analyste à Zurich",
+     "Il cherche son premier emploi après ses études"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Pourquoi veut-il travailler à Zurich ?",
+    "options": [
+     "Place financière et progrès en allemand",
+     "Pour se rapprocher de sa famille",
+     "Pour le salaire"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quel est son point fort ?",
+    "options": [
+     "La rigueur et le travail d'équipe",
+     "La rapidité",
+     "Les langues"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

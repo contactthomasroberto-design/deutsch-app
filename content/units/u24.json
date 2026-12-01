@@ -1,0 +1,450 @@
+{
+ "id": "u24",
+ "level": "A2",
+ "title": "E-mails professionnels",
+ "desc": "Formules, politesse, suivi",
+ "lessons": [
+  {
+   "id": "u24l1",
+   "title": "Ouvrir et fermer",
+   "tip": {
+    "title": "Les formules d'un e-mail",
+    "body": "<table><tr><th>situation</th><th>début</th><th>fin</th></tr><tr><td>formel, inconnu</td><td>Sehr geehrte Damen und Herren,</td><td>Mit freundlichen Grüßen</td></tr><tr><td>formel, nom connu</td><td>Sehr geehrte Frau Keller, / Sehr geehrter Herr Weber,</td><td>Freundliche Grüße</td></tr><tr><td>collègue, client connu</td><td>Liebe Anna, / Lieber Marco,</td><td>Viele Grüße / Beste Grüße</td></tr></table><p>Après la virgule de l'appel, on commence par une <b>minuscule</b> : <span class=\"de\">Sehr geehrte Frau Keller, vielen Dank …</span></p><p>En Suisse, on n'écrit pas ß : <span class=\"de\">Grüsse</span>. Les deux sont acceptés ici.</p>"
+   },
+   "words": [
+    {
+     "de": "Sehr geehrte Damen und Herren",
+     "fr": "Madame, Monsieur",
+     "ex": "Sehr geehrte Damen und Herren, ich schreibe Ihnen wegen meiner Bewerbung.",
+     "exfr": "Madame, Monsieur, je vous écris au sujet de ma candidature."
+    },
+    {
+     "de": "Sehr geehrter Herr",
+     "fr": "Monsieur (+ nom, formel)",
+     "ex": "Sehr geehrter Herr Weber, vielen Dank für Ihre Nachricht.",
+     "exfr": "Monsieur Weber, merci beaucoup pour votre message."
+    },
+    {
+     "de": "Liebe Kolleginnen und Kollegen",
+     "fr": "Chères et chers collègues",
+     "ex": "Liebe Kolleginnen und Kollegen, die Besprechung ist morgen um neun.",
+     "exfr": "Chers collègues, la réunion a lieu demain à neuf heures."
+    },
+    {
+     "de": "Mit freundlichen Grüßen",
+     "fr": "Cordialement (formel)",
+     "alt": [
+      "Mit freundlichen Grüssen"
+     ],
+     "ex": "Mit freundlichen Grüßen, Thomas Roberto",
+     "exfr": "Cordialement, Thomas Roberto"
+    },
+    {
+     "de": "Freundliche Grüße",
+     "fr": "Bien cordialement",
+     "alt": [
+      "Freundliche Grüsse"
+     ],
+     "ex": "Freundliche Grüße aus Genf",
+     "exfr": "Bien cordialement, depuis Genève"
+    },
+    {
+     "de": "Viele Grüße",
+     "fr": "Bien à vous (amical)",
+     "alt": [
+      "Viele Grüsse"
+     ],
+     "ex": "Viele Grüße und bis bald!",
+     "exfr": "Bien à toi et à bientôt !"
+    },
+    {
+     "de": "Betreff",
+     "art": "der",
+     "fr": "l'objet (d'un e-mail)",
+     "ex": "Was steht im Betreff?",
+     "exfr": "Qu'y a-t-il dans l'objet ?"
+    },
+    {
+     "de": "Anhang",
+     "art": "der",
+     "fr": "la pièce jointe",
+     "ex": "Im Anhang finden Sie den Bericht.",
+     "exfr": "Vous trouverez le rapport en pièce jointe."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Sehr geehrte Frau Keller, vielen Dank für Ihre E-Mail.",
+     "fr": "Madame Keller, merci beaucoup pour votre e-mail."
+    },
+    {
+     "de": "Im Anhang sende ich Ihnen die Unterlagen.",
+     "fr": "Je vous envoie les documents en pièce jointe."
+    },
+    {
+     "de": "Ich freue mich auf Ihre Antwort.",
+     "fr": "Dans l'attente de votre réponse."
+    },
+    {
+     "de": "Bei Fragen stehe ich Ihnen gern zur Verfügung.",
+     "fr": "Je reste à votre disposition pour toute question."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Sehr ___ Herr Weber,",
+     "answer": "geehrter",
+     "options": [
+      "geehrter",
+      "geehrte",
+      "geehrten"
+     ],
+     "fr": "Monsieur Weber,",
+     "why": "Herr → geehrter."
+    },
+    {
+     "de": "Sehr ___ Frau Keller,",
+     "answer": "geehrte",
+     "options": [
+      "geehrte",
+      "geehrter",
+      "geehrten"
+     ],
+     "fr": "Madame Keller,",
+     "why": "Frau → geehrte."
+    },
+    {
+     "de": "Mit freundlichen ___",
+     "answer": "Grüßen",
+     "options": [
+      "Grüßen",
+      "Grüße",
+      "Gruß"
+     ],
+     "fr": "Cordialement",
+     "why": "mit + datif pluriel : Grüßen."
+    },
+    {
+     "de": "Im ___ finden Sie den Bericht.",
+     "answer": "Anhang",
+     "options": [
+      "Anhang",
+      "Betreff",
+      "Brief"
+     ],
+     "fr": "Vous trouverez le rapport en pièce jointe."
+    }
+   ]
+  },
+  {
+   "id": "u24l2",
+   "title": "Demander poliment",
+   "tip": {
+    "title": "La politesse au conditionnel",
+    "body": "<p>Pour demander poliment :</p><ul><li><span class=\"de\">Könnten Sie mir … schicken?</span> (Pourriez-vous…)</li><li><span class=\"de\">Wäre es möglich, …?</span> (Serait-il possible de…)</li><li><span class=\"de\">Ich wäre Ihnen dankbar, wenn …</span> (Je vous serais reconnaissant de…)</li></ul><p><span class=\"de\">bitten um</span> = demander quelque chose : <span class=\"de\">Ich bitte Sie um einen Rückruf.</span></p>"
+   },
+   "words": [
+    {
+     "de": "könnten",
+     "fr": "pourriez / pourrions",
+     "ex": "Könnten Sie mir helfen?",
+     "exfr": "Pourriez-vous m'aider ?"
+    },
+    {
+     "de": "dankbar",
+     "fr": "reconnaissant",
+     "ex": "Ich bin Ihnen sehr dankbar.",
+     "exfr": "Je vous suis très reconnaissant."
+    },
+    {
+     "de": "möglich",
+     "fr": "possible",
+     "ex": "Ist das möglich?",
+     "exfr": "Est-ce possible ?"
+    },
+    {
+     "de": "Unterlagen",
+     "art": "die",
+     "fr": "les documents",
+     "plonly": true,
+     "note": "toujours au pluriel",
+     "ex": "Bitte schicken Sie mir die Unterlagen.",
+     "exfr": "Veuillez m'envoyer les documents."
+    },
+    {
+     "de": "bitten",
+     "fr": "demander (une faveur)",
+     "ex": "Darf ich Sie um einen Termin bitten?",
+     "exfr": "Puis-je vous demander un rendez-vous ?"
+    },
+    {
+     "de": "bestätigen",
+     "fr": "confirmer",
+     "ex": "Können Sie den Termin bestätigen?",
+     "exfr": "Pouvez-vous confirmer le rendez-vous ?"
+    },
+    {
+     "de": "Antwort",
+     "art": "die",
+     "fr": "la réponse",
+     "pl": "die Antworten",
+     "ex": "Danke für die schnelle Antwort.",
+     "exfr": "Merci pour votre réponse rapide."
+    },
+    {
+     "de": "zur Verfügung stehen",
+     "fr": "être à disposition",
+     "ex": "Ich stehe Ihnen gern zur Verfügung.",
+     "exfr": "Je reste volontiers à votre disposition."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Könnten Sie mir bitte die Unterlagen bis Freitag schicken?",
+     "fr": "Pourriez-vous m'envoyer les documents d'ici vendredi ?"
+    },
+    {
+     "de": "Wäre es möglich, den Termin zu verschieben?",
+     "fr": "Serait-il possible de reporter le rendez-vous ?"
+    },
+    {
+     "de": "Ich wäre Ihnen dankbar, wenn Sie mich zurückrufen könnten.",
+     "fr": "Je vous serais reconnaissant de bien vouloir me rappeler."
+    },
+    {
+     "de": "Bitte bestätigen Sie den Termin.",
+     "fr": "Merci de confirmer le rendez-vous."
+    }
+   ],
+   "drills": [
+    {
+     "de": "___ Sie mir bitte helfen? (pourriez-vous)",
+     "answer": "Könnten",
+     "options": [
+      "Könnten",
+      "Konnten",
+      "Könntet"
+     ],
+     "fr": "Pourriez-vous m'aider ?",
+     "why": "Conditionnel : avec tréma."
+    },
+    {
+     "de": "___ es möglich, morgen zu kommen?",
+     "answer": "Wäre",
+     "options": [
+      "Wäre",
+      "War",
+      "Würde"
+     ],
+     "fr": "Serait-il possible de venir demain ?"
+    },
+    {
+     "de": "Ich ___ Ihnen dankbar.",
+     "answer": "wäre",
+     "options": [
+      "wäre",
+      "würde",
+      "hätte"
+     ],
+     "fr": "Je vous serais reconnaissant."
+    },
+    {
+     "de": "Ich bitte Sie ___ einen Rückruf.",
+     "answer": "um",
+     "options": [
+      "um",
+      "für",
+      "auf"
+     ],
+     "fr": "Je vous demande de me rappeler.",
+     "why": "bitten um + accusatif."
+    }
+   ]
+  },
+  {
+   "id": "u24l3",
+   "title": "Réunion et suivi",
+   "tip": {
+    "title": "Le suivi par écrit",
+    "body": "<p>Après une réunion, on envoie souvent <span class=\"de\">das Protokoll</span> (le compte rendu).</p><p>Verbes séparables très fréquents au bureau : <span class=\"de\">zusammenfassen</span> (résumer), <span class=\"de\">nachfragen</span> (relancer), <span class=\"de\">weiterleiten</span> (transférer) : <span class=\"de\">Ich leite Ihnen die E-Mail weiter.</span></p>"
+   },
+   "words": [
+    {
+     "de": "Protokoll",
+     "art": "das",
+     "fr": "le compte rendu",
+     "ex": "Wer schreibt das Protokoll?",
+     "exfr": "Qui rédige le compte rendu ?"
+    },
+    {
+     "de": "Tagesordnung",
+     "art": "die",
+     "fr": "l'ordre du jour",
+     "ex": "Was steht auf der Tagesordnung?",
+     "exfr": "Qu'y a-t-il à l'ordre du jour ?"
+    },
+    {
+     "de": "Punkt",
+     "art": "der",
+     "fr": "le point",
+     "pl": "die Punkte",
+     "ex": "Der nächste Punkt ist das Budget.",
+     "exfr": "Le point suivant est le budget."
+    },
+    {
+     "de": "zusammenfassen",
+     "fr": "résumer",
+     "ex": "Kannst du das kurz zusammenfassen?",
+     "exfr": "Peux-tu résumer ça brièvement ?"
+    },
+    {
+     "de": "nachfragen",
+     "fr": "relancer / redemander",
+     "ex": "Ich frage morgen noch einmal nach.",
+     "exfr": "Je relance demain."
+    },
+    {
+     "de": "weiterleiten",
+     "fr": "transférer",
+     "ex": "Ich leite Ihnen die E-Mail weiter.",
+     "exfr": "Je vous transfère l'e-mail."
+    },
+    {
+     "de": "Rückmeldung",
+     "art": "die",
+     "fr": "le retour (feedback)",
+     "ex": "Danke für die schnelle Rückmeldung.",
+     "exfr": "Merci pour votre retour rapide."
+    },
+    {
+     "de": "dringend",
+     "fr": "urgent",
+     "ex": "Es ist dringend!",
+     "exfr": "C'est urgent !"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Im Anhang finden Sie das Protokoll der Besprechung.",
+     "fr": "Vous trouverez en pièce jointe le compte rendu de la réunion."
+    },
+    {
+     "de": "Ich fasse die wichtigsten Punkte kurz zusammen.",
+     "fr": "Je résume brièvement les points principaux."
+    },
+    {
+     "de": "Könnten Sie mir bis morgen eine Rückmeldung geben?",
+     "fr": "Pourriez-vous me faire un retour d'ici demain ?"
+    },
+    {
+     "de": "Ich habe Ihre Anfrage an meinen Kollegen weitergeleitet.",
+     "fr": "J'ai transféré votre demande à mon collègue."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich ___ die Punkte kurz zusammen.",
+     "answer": "fasse",
+     "options": [
+      "fasse",
+      "zusammenfasse",
+      "fasst"
+     ],
+     "fr": "Je résume brièvement les points.",
+     "why": "Séparable : la particule part à la fin."
+    },
+    {
+     "de": "Ich habe die E-Mail ___.",
+     "answer": "weitergeleitet",
+     "options": [
+      "weitergeleitet",
+      "geweiterleitet",
+      "weiterleitet"
+     ],
+     "fr": "J'ai transféré l'e-mail."
+    },
+    {
+     "de": "Das ist ___! Bitte sofort antworten.",
+     "answer": "dringend",
+     "options": [
+      "dringend",
+      "möglich",
+      "dankbar"
+     ],
+     "fr": "C'est urgent ! Merci de répondre tout de suite."
+    },
+    {
+     "de": "Ich frage morgen ___.",
+     "answer": "nach",
+     "options": [
+      "nach",
+      "an",
+      "zu"
+     ],
+     "fr": "Je relance demain.",
+     "why": "nachfragen."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Un échange d'e-mails",
+  "context": "Thomas écrit à un prospect après une réunion.",
+  "lines": [
+   {
+    "who": "Thomas",
+    "de": "Sehr geehrter Herr Brunner, vielen Dank für das Gespräch heute.",
+    "fr": "Monsieur Brunner, merci beaucoup pour notre entretien d'aujourd'hui."
+   },
+   {
+    "who": "Thomas",
+    "de": "Im Anhang finden Sie das Protokoll und unser Angebot.",
+    "fr": "Vous trouverez en pièce jointe le compte rendu et notre offre."
+   },
+   {
+    "who": "Thomas",
+    "de": "Könnten Sie mir bis Freitag eine Rückmeldung geben? Mit freundlichen Grüßen, Thomas Roberto",
+    "fr": "Pourriez-vous me faire un retour d'ici vendredi ? Cordialement, Thomas Roberto"
+   },
+   {
+    "who": "Herr Brunner",
+    "de": "Sehr geehrter Herr Roberto, danke für die Unterlagen.",
+    "fr": "Monsieur Roberto, merci pour les documents."
+   },
+   {
+    "who": "Herr Brunner",
+    "de": "Ich leite das Angebot an unseren Finanzchef weiter und melde mich nächste Woche. Freundliche Grüße, Peter Brunner",
+    "fr": "Je transfère l'offre à notre directeur financier et je reviens vers vous la semaine prochaine. Bien cordialement, Peter Brunner"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Qu'a envoyé Thomas ?",
+    "options": [
+     "Le compte rendu et l'offre",
+     "Une facture",
+     "Son CV"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Pour quand Thomas souhaite-t-il un retour ?",
+    "options": [
+     "Vendredi",
+     "Demain",
+     "Le mois prochain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Que fait M. Brunner ?",
+    "options": [
+     "Il transfère l'offre à son directeur financier",
+     "Il refuse l'offre",
+     "Il appelle Thomas"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

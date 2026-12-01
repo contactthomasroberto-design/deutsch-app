@@ -1,0 +1,442 @@
+{
+ "id": "u28",
+ "level": "B1",
+ "title": "Hypothèses et négociation",
+ "desc": "Le subjonctif II",
+ "lessons": [
+  {
+   "id": "u28l1",
+   "title": "Si j'étais…",
+   "tip": {
+    "title": "L'hypothèse irréelle",
+    "body": "<p><span class=\"de\">wenn</span> + subjonctif II, puis subjonctif II dans la principale :</p><p><span class=\"de\">Wenn ich mehr Zeit hätte, würde ich mehr reisen.</span></p><p>Pour la plupart des verbes : <span class=\"de\">würde</span> + infinitif. Pour <span class=\"de\">sein, haben</span> et les modaux, on utilise leur forme propre : <span class=\"de\">wäre, hätte, könnte, müsste, dürfte</span>.</p><p><span class=\"de\">An deiner Stelle würde ich …</span> (à ta place, je…).</p>"
+   },
+   "words": [
+    {
+     "de": "an deiner Stelle",
+     "fr": "à ta place",
+     "ex": "An deiner Stelle würde ich das Angebot annehmen.",
+     "exfr": "À ta place, j'accepterais l'offre."
+    },
+    {
+     "de": "eigentlich",
+     "fr": "en fait / normalement",
+     "ex": "Eigentlich habe ich keine Zeit.",
+     "exfr": "En fait, je n'ai pas le temps."
+    },
+    {
+     "de": "sonst",
+     "fr": "sinon",
+     "ex": "Beeil dich, sonst verpassen wir den Zug.",
+     "exfr": "Dépêche-toi, sinon on rate le train."
+    },
+    {
+     "de": "Fall",
+     "art": "der",
+     "fr": "le cas",
+     "pl": "die Fälle",
+     "ex": "In diesem Fall rufe ich Sie an.",
+     "exfr": "Dans ce cas, je vous appelle."
+    },
+    {
+     "de": "Bedingung",
+     "art": "die",
+     "fr": "la condition",
+     "pl": "die Bedingungen",
+     "ex": "Unter einer Bedingung: Sie zahlen bis Freitag.",
+     "exfr": "À une condition : vous payez d'ici vendredi."
+    },
+    {
+     "de": "akzeptieren",
+     "fr": "accepter",
+     "ex": "Wir akzeptieren Ihren Vorschlag.",
+     "exfr": "Nous acceptons votre proposition."
+    },
+    {
+     "de": "Kompromiss",
+     "art": "der",
+     "fr": "le compromis",
+     "ex": "Wir müssen einen Kompromiss finden.",
+     "exfr": "Nous devons trouver un compromis."
+    },
+    {
+     "de": "ehrlich",
+     "fr": "honnête / franchement",
+     "ex": "Ehrlich gesagt, das gefällt mir nicht.",
+     "exfr": "Pour être honnête, ça ne me plaît pas."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Wenn ich mehr Geld hätte, würde ich eine Wohnung kaufen.",
+     "fr": "Si j'avais plus d'argent, j'achèterais un appartement."
+    },
+    {
+     "de": "Wenn ich du wäre, würde ich kündigen.",
+     "fr": "Si j'étais toi, je démissionnerais."
+    },
+    {
+     "de": "An deiner Stelle würde ich mehr sparen.",
+     "fr": "À ta place, j'épargnerais plus."
+    },
+    {
+     "de": "Ich hätte gern mehr Zeit, aber das geht leider nicht.",
+     "fr": "J'aimerais avoir plus de temps, mais ce n'est malheureusement pas possible."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Wenn ich Zeit ___, würde ich kommen.",
+     "answer": "hätte",
+     "options": [
+      "hätte",
+      "hatte",
+      "habe"
+     ],
+     "fr": "Si j'avais le temps, je viendrais."
+    },
+    {
+     "de": "Wenn ich reich ___, würde ich reisen.",
+     "answer": "wäre",
+     "options": [
+      "wäre",
+      "war",
+      "bin"
+     ],
+     "fr": "Si j'étais riche, je voyagerais."
+    },
+    {
+     "de": "An deiner Stelle ___ ich das nicht machen.",
+     "answer": "würde",
+     "options": [
+      "würde",
+      "werde",
+      "wurde"
+     ],
+     "fr": "À ta place, je ne ferais pas ça."
+    },
+    {
+     "de": "Wenn er Zeit hätte, ___ er kommen.",
+     "answer": "würde",
+     "options": [
+      "würde",
+      "wird",
+      "wurde"
+     ],
+     "fr": "S'il avait le temps, il viendrait."
+    }
+   ]
+  },
+  {
+   "id": "u28l2",
+   "title": "Négocier",
+   "tip": {
+    "title": "Négocier poliment",
+    "body": "<p>Le subjonctif II adoucit les propositions : <span class=\"de\">Wir könnten Ihnen … anbieten.</span> (nous pourrions vous proposer…), <span class=\"de\">Wäre das für Sie in Ordnung?</span></p><p>Verbes avec datif : <span class=\"de\">zustimmen</span> (être d'accord avec), <span class=\"de\">entgegenkommen</span> (faire un geste envers). <span class=\"de\">sich etwas überlegen</span> : réfléchir à quelque chose (pronom au datif : <span class=\"de\">Ich überlege es mir.</span>).</p>"
+   },
+   "words": [
+    {
+     "de": "verhandeln",
+     "fr": "négocier",
+     "ex": "Wir verhandeln über den Preis.",
+     "exfr": "Nous négocions le prix."
+    },
+    {
+     "de": "Rabatt",
+     "art": "der",
+     "fr": "la remise",
+     "ex": "Bekomme ich einen Rabatt?",
+     "exfr": "Est-ce que j'ai droit à une remise ?"
+    },
+    {
+     "de": "Konditionen",
+     "art": "die",
+     "fr": "les conditions (commerciales)",
+     "plonly": true,
+     "note": "toujours au pluriel",
+     "ex": "Die Konditionen sind fair.",
+     "exfr": "Les conditions sont équitables."
+    },
+    {
+     "de": "annehmen",
+     "fr": "accepter (une offre)",
+     "ex": "Wir nehmen Ihr Angebot an.",
+     "exfr": "Nous acceptons votre offre."
+    },
+    {
+     "de": "Spielraum",
+     "art": "der",
+     "fr": "la marge de manœuvre",
+     "ex": "Beim Preis haben wir wenig Spielraum.",
+     "exfr": "Sur le prix, nous avons peu de marge."
+    },
+    {
+     "de": "zustimmen",
+     "fr": "être d'accord / approuver",
+     "ex": "Ich stimme Ihnen zu.",
+     "exfr": "Je suis d'accord avec vous."
+    },
+    {
+     "de": "überlegen",
+     "fr": "réfléchir",
+     "ex": "Ich muss es mir überlegen.",
+     "exfr": "Je dois y réfléchir."
+    },
+    {
+     "de": "Entgegenkommen",
+     "art": "das",
+     "fr": "le geste commercial",
+     "ex": "Danke für Ihr Entgegenkommen.",
+     "exfr": "Merci pour votre geste."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Könnten Sie uns beim Preis entgegenkommen?",
+     "fr": "Pourriez-vous faire un geste sur le prix ?"
+    },
+    {
+     "de": "Wir könnten Ihnen einen Rabatt von zehn Prozent anbieten.",
+     "fr": "Nous pourrions vous proposer une remise de dix pour cent."
+    },
+    {
+     "de": "Unter diesen Konditionen würden wir zustimmen.",
+     "fr": "À ces conditions, nous serions d'accord."
+    },
+    {
+     "de": "Ich würde es mir gern noch überlegen.",
+     "fr": "J'aimerais encore y réfléchir."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Wir ___ Ihnen einen Rabatt anbieten. (pourrions)",
+     "answer": "könnten",
+     "options": [
+      "könnten",
+      "konnten",
+      "können"
+     ],
+     "fr": "Nous pourrions vous proposer une remise."
+    },
+    {
+     "de": "Ich stimme ___ zu.",
+     "answer": "Ihnen",
+     "options": [
+      "Ihnen",
+      "Sie",
+      "Ihr"
+     ],
+     "fr": "Je suis d'accord avec vous.",
+     "why": "zustimmen + datif."
+    },
+    {
+     "de": "Wir nehmen das Angebot ___.",
+     "answer": "an",
+     "options": [
+      "an",
+      "auf",
+      "zu"
+     ],
+     "fr": "Nous acceptons l'offre.",
+     "why": "annehmen."
+    },
+    {
+     "de": "Ich muss es ___ überlegen.",
+     "answer": "mir",
+     "options": [
+      "mir",
+      "mich",
+      "ich"
+     ],
+     "fr": "Je dois y réfléchir.",
+     "why": "sich (datif) etwas überlegen."
+    }
+   ]
+  },
+  {
+   "id": "u28l3",
+   "title": "Conseiller un client",
+   "tip": {
+    "title": "Donner un conseil",
+    "body": "<p><span class=\"de\">raten</span> + datif : <span class=\"de\">Ich rate Ihnen, …zu…</span> ou plus doux <span class=\"de\">Ich würde Ihnen raten, …</span>.</p><p><span class=\"de\">Es wäre sinnvoll, … zu …</span> (il serait judicieux de…).</p><p><span class=\"de\">sich lohnen</span> : valoir la peine : <span class=\"de\">Das lohnt sich.</span></p>"
+   },
+   "words": [
+    {
+     "de": "raten",
+     "fr": "conseiller",
+     "ex": "Was raten Sie mir?",
+     "exfr": "Que me conseillez-vous ?"
+    },
+    {
+     "de": "Rat",
+     "art": "der",
+     "fr": "le conseil",
+     "ex": "Danke für den Rat.",
+     "exfr": "Merci pour le conseil."
+    },
+    {
+     "de": "Empfehlung",
+     "art": "die",
+     "fr": "la recommandation",
+     "pl": "die Empfehlungen",
+     "ex": "Das ist unsere Empfehlung.",
+     "exfr": "C'est notre recommandation."
+    },
+    {
+     "de": "vorsichtig",
+     "fr": "prudent",
+     "ex": "Seien Sie vorsichtig!",
+     "exfr": "Soyez prudent !"
+    },
+    {
+     "de": "sich lohnen",
+     "fr": "valoir la peine",
+     "ex": "Das lohnt sich nicht.",
+     "exfr": "Ça n'en vaut pas la peine."
+    },
+    {
+     "de": "Vermögen",
+     "art": "das",
+     "fr": "la fortune / le patrimoine",
+     "ex": "Sein Vermögen ist groß.",
+     "exfr": "Sa fortune est importante."
+    },
+    {
+     "de": "verteilen",
+     "fr": "répartir",
+     "ex": "Wir verteilen das Risiko.",
+     "exfr": "Nous répartissons le risque."
+    },
+    {
+     "de": "Liquidität",
+     "art": "die",
+     "fr": "les liquidités",
+     "ex": "Wir halten zehn Prozent Liquidität.",
+     "exfr": "Nous gardons dix pour cent de liquidités."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich würde Ihnen raten, das Risiko besser zu verteilen.",
+     "fr": "Je vous conseillerais de mieux répartir le risque."
+    },
+    {
+     "de": "Es wäre sinnvoll, mehr Liquidität zu halten.",
+     "fr": "Il serait judicieux de garder plus de liquidités."
+    },
+    {
+     "de": "In Ihrer Situation wäre ich vorsichtig.",
+     "fr": "Dans votre situation, je serais prudent."
+    },
+    {
+     "de": "Eine Investition in Anleihen könnte sich lohnen.",
+     "fr": "Un investissement en obligations pourrait valoir la peine."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich ___ Ihnen raten, vorsichtig zu sein.",
+     "answer": "würde",
+     "options": [
+      "würde",
+      "wurde",
+      "werde"
+     ],
+     "fr": "Je vous conseillerais d'être prudent."
+    },
+    {
+     "de": "Es ___ sinnvoll, mehr zu sparen.",
+     "answer": "wäre",
+     "options": [
+      "wäre",
+      "war",
+      "würde"
+     ],
+     "fr": "Il serait judicieux d'épargner plus."
+    },
+    {
+     "de": "Das lohnt ___ nicht.",
+     "answer": "sich",
+     "options": [
+      "sich",
+      "es",
+      "ihn"
+     ],
+     "fr": "Ça n'en vaut pas la peine."
+    },
+    {
+     "de": "Ich rate ___, mehr Liquidität zu halten.",
+     "answer": "Ihnen",
+     "options": [
+      "Ihnen",
+      "Sie",
+      "Ihr"
+     ],
+     "fr": "Je vous conseille de garder plus de liquidités.",
+     "why": "raten + datif."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Négociation des frais",
+  "context": "Un client discute les frais de gestion.",
+  "lines": [
+   {
+    "who": "Herr Keller",
+    "de": "Die Verwaltungsgebühr von einem Prozent ist mir zu hoch.",
+    "fr": "Les frais de gestion de un pour cent sont trop élevés pour moi."
+   },
+   {
+    "who": "Thomas",
+    "de": "Ich verstehe. Wir könnten Ihnen 0,8 Prozent anbieten, wenn Sie das Mandat für drei Jahre unterschreiben.",
+    "fr": "Je comprends. Nous pourrions vous proposer 0,8 %, si vous signez le mandat pour trois ans."
+   },
+   {
+    "who": "Herr Keller",
+    "de": "Und wenn ich mehr Vermögen bringe?",
+    "fr": "Et si j'apporte plus de patrimoine ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Ab zwei Millionen Franken wären es 0,7 Prozent.",
+    "fr": "À partir de deux millions de francs, ce serait 0,7 %."
+   },
+   {
+    "who": "Herr Keller",
+    "de": "Das klingt fair. Ich muss es mir aber noch überlegen.",
+    "fr": "Ça me semble équitable. Mais je dois encore y réfléchir."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quels sont les frais au départ ?",
+    "options": [
+     "1 %",
+     "0,8 %",
+     "0,7 %"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "À quelle condition les frais passent-ils à 0,8 % ?",
+    "options": [
+     "Signer pour trois ans",
+     "Apporter deux millions",
+     "Payer d'avance"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Que décide le client ?",
+    "options": [
+     "Il va réfléchir",
+     "Il signe tout de suite",
+     "Il refuse"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

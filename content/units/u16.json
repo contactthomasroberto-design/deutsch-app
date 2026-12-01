@@ -1,0 +1,448 @@
+{
+ "id": "u16",
+ "level": "A2",
+ "title": "Où est quoi ?",
+ "desc": "Prépositions de lieu, la maison",
+ "lessons": [
+  {
+   "id": "u16l1",
+   "title": "Sur, sous, à côté",
+   "tip": {
+    "title": "Wo? → datif",
+    "body": "<p>Neuf prépositions indiquent une position : <span class=\"de\">in, an, auf, unter, über, vor, hinter, neben, zwischen</span>.</p><p>Quand on dit <b>où se trouve</b> quelque chose (question <span class=\"de\">Wo?</span>), elles sont suivies du <b>datif</b> :</p><p><span class=\"de\">Das Handy liegt auf dem Tisch.</span><br><span class=\"de\">Ich warte vor der Tür.</span></p><p><span class=\"de\">an</span> = contre une surface verticale ou au bord : <span class=\"de\">an der Wand</span>, <span class=\"de\">an der Ecke</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "auf",
+     "fr": "sur",
+     "ex": "Das Handy liegt auf dem Tisch.",
+     "exfr": "Le portable est sur la table."
+    },
+    {
+     "de": "unter",
+     "fr": "sous",
+     "ex": "Die Katze ist unter dem Bett.",
+     "exfr": "Le chat est sous le lit."
+    },
+    {
+     "de": "neben",
+     "fr": "à côté de",
+     "ex": "Die Bank ist neben der Post.",
+     "exfr": "La banque est à côté de la poste."
+    },
+    {
+     "de": "vor",
+     "fr": "devant / avant",
+     "ex": "Ich warte vor dem Bahnhof.",
+     "exfr": "J'attends devant la gare."
+    },
+    {
+     "de": "hinter",
+     "fr": "derrière",
+     "ex": "Der Garten ist hinter dem Haus.",
+     "exfr": "Le jardin est derrière la maison."
+    },
+    {
+     "de": "zwischen",
+     "fr": "entre",
+     "ex": "Lausanne liegt zwischen Genf und Bern.",
+     "exfr": "Lausanne se trouve entre Genève et Berne."
+    },
+    {
+     "de": "an",
+     "fr": "à / contre (surface)",
+     "ex": "Das Bild hängt an der Wand.",
+     "exfr": "Le tableau est accroché au mur."
+    },
+    {
+     "de": "liegen",
+     "fr": "être posé (à plat) / se trouver",
+     "ex": "Wo liegt mein Schlüssel?",
+     "exfr": "Où est ma clé ?"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Der Drucker steht neben dem Fenster.",
+     "fr": "L'imprimante est à côté de la fenêtre."
+    },
+    {
+     "de": "Die Tasse steht auf dem Tisch.",
+     "fr": "La tasse est sur la table."
+    },
+    {
+     "de": "Ich warte vor dem Büro auf dich.",
+     "fr": "Je t'attends devant le bureau."
+    },
+    {
+     "de": "Das Café ist zwischen der Bank und der Apotheke.",
+     "fr": "Le café est entre la banque et la pharmacie."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Das Buch liegt auf ___ Tisch.",
+     "answer": "dem",
+     "options": [
+      "dem",
+      "den",
+      "der"
+     ],
+     "fr": "Le livre est sur la table.",
+     "why": "Wo? → datif : dem."
+    },
+    {
+     "de": "Ich warte vor ___ Tür.",
+     "answer": "der",
+     "options": [
+      "der",
+      "die",
+      "dem"
+     ],
+     "fr": "J'attends devant la porte.",
+     "why": "die Tür → datif : der."
+    },
+    {
+     "de": "Der Drucker steht neben ___ Fenster.",
+     "answer": "dem",
+     "options": [
+      "dem",
+      "das",
+      "den"
+     ],
+     "fr": "L'imprimante est à côté de la fenêtre.",
+     "why": "das → dem au datif."
+    },
+    {
+     "de": "Die Lampe hängt über ___ Tisch.",
+     "answer": "dem",
+     "options": [
+      "dem",
+      "den",
+      "der"
+     ],
+     "fr": "La lampe est suspendue au-dessus de la table."
+    }
+   ]
+  },
+  {
+   "id": "u16l2",
+   "title": "Où ? Vers où ?",
+   "tip": {
+    "title": "Wo? (datif) ou Wohin? (accusatif)",
+    "body": "<p>Les mêmes prépositions prennent l'<b>accusatif</b> quand il y a un <b>mouvement vers</b> un endroit (<span class=\"de\">Wohin?</span>).</p><table><tr><th>mouvement (Wohin? + acc.)</th><th>position (Wo? + dat.)</th></tr><tr><td>legen : Ich lege das Buch auf <b>den</b> Tisch.</td><td>liegen : Das Buch liegt auf <b>dem</b> Tisch.</td></tr><tr><td>stellen : Ich stelle die Tasse auf <b>den</b> Tisch.</td><td>stehen : Die Tasse steht auf <b>dem</b> Tisch.</td></tr><tr><td>hängen : Ich hänge das Bild an <b>die</b> Wand.</td><td>hängen : Das Bild hängt an <b>der</b> Wand.</td></tr></table>"
+   },
+   "words": [
+    {
+     "de": "wohin",
+     "fr": "où (direction)",
+     "ex": "Wohin fährst du im Urlaub?",
+     "exfr": "Où vas-tu en vacances ?"
+    },
+    {
+     "de": "legen",
+     "fr": "poser (à plat)",
+     "ex": "Leg das Handy bitte auf den Tisch.",
+     "exfr": "Pose le portable sur la table, s'il te plaît."
+    },
+    {
+     "de": "stellen",
+     "fr": "poser (debout) / mettre",
+     "ex": "Ich stelle die Flasche in den Kühlschrank.",
+     "exfr": "Je mets la bouteille au réfrigérateur."
+    },
+    {
+     "de": "stehen",
+     "fr": "être (debout) / se trouver",
+     "ex": "Der Kaffee steht auf dem Tisch.",
+     "exfr": "Le café est sur la table."
+    },
+    {
+     "de": "hängen",
+     "fr": "accrocher / être accroché",
+     "ex": "Ich hänge das Bild an die Wand.",
+     "exfr": "J'accroche le tableau au mur."
+    },
+    {
+     "de": "setzen",
+     "fr": "asseoir / poser",
+     "ex": "Setz dich bitte!",
+     "exfr": "Assieds-toi, s'il te plaît !"
+    },
+    {
+     "de": "sitzen",
+     "fr": "être assis",
+     "ex": "Wir sitzen im Büro.",
+     "exfr": "Nous sommes assis au bureau."
+    },
+    {
+     "de": "Wand",
+     "art": "die",
+     "fr": "le mur",
+     "pl": "die Wände",
+     "ex": "Die Wand ist weiß.",
+     "exfr": "Le mur est blanc."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich lege den Bericht auf deinen Tisch.",
+     "fr": "Je pose le rapport sur ton bureau."
+    },
+    {
+     "de": "Der Bericht liegt auf deinem Tisch.",
+     "fr": "Le rapport est sur ton bureau."
+    },
+    {
+     "de": "Wohin stellen wir den Drucker?",
+     "fr": "Où met-on l'imprimante ?"
+    },
+    {
+     "de": "Wir hängen die Karte an die Wand.",
+     "fr": "Nous accrochons la carte au mur."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich lege das Buch auf ___ Tisch.",
+     "answer": "den",
+     "options": [
+      "den",
+      "dem",
+      "der"
+     ],
+     "fr": "Je pose le livre sur la table.",
+     "why": "Mouvement (Wohin?) → accusatif."
+    },
+    {
+     "de": "Das Buch liegt auf ___ Tisch.",
+     "answer": "dem",
+     "options": [
+      "dem",
+      "den",
+      "der"
+     ],
+     "fr": "Le livre est sur la table.",
+     "why": "Position (Wo?) → datif."
+    },
+    {
+     "de": "Ich hänge das Bild an ___ Wand.",
+     "answer": "die",
+     "options": [
+      "die",
+      "der",
+      "den"
+     ],
+     "fr": "J'accroche le tableau au mur.",
+     "why": "Mouvement → accusatif : die."
+    },
+    {
+     "de": "Das Bild hängt an ___ Wand.",
+     "answer": "der",
+     "options": [
+      "der",
+      "die",
+      "den"
+     ],
+     "fr": "Le tableau est accroché au mur.",
+     "why": "Position → datif : der."
+    }
+   ]
+  },
+  {
+   "id": "u16l3",
+   "title": "À la maison",
+   "tip": {
+    "title": "im, ins, am",
+    "body": "<p>Contractions très fréquentes : <span class=\"de\">in dem → im</span> (position), <span class=\"de\">in das → ins</span> (mouvement), <span class=\"de\">an dem → am</span>.</p><p><span class=\"de\">Die Milch ist im Kühlschrank.</span> — <span class=\"de\">Ich gehe ins Bad.</span></p><p>En Suisse, on compte les pièces : une <span class=\"de\">3,5-Zimmer-Wohnung</span> a 3 pièces et demie (la cuisine ouverte compte pour une demie).</p>"
+   },
+   "words": [
+    {
+     "de": "Küche",
+     "art": "die",
+     "fr": "la cuisine",
+     "ex": "Die Küche ist klein, aber modern.",
+     "exfr": "La cuisine est petite mais moderne."
+    },
+    {
+     "de": "Schlafzimmer",
+     "art": "das",
+     "fr": "la chambre à coucher",
+     "ex": "Das Schlafzimmer ist ruhig.",
+     "exfr": "La chambre est calme."
+    },
+    {
+     "de": "Bad",
+     "art": "das",
+     "fr": "la salle de bain",
+     "ex": "Das Bad ist neu.",
+     "exfr": "La salle de bain est neuve."
+    },
+    {
+     "de": "Wohnzimmer",
+     "art": "das",
+     "fr": "le salon",
+     "ex": "Wir sitzen im Wohnzimmer.",
+     "exfr": "Nous sommes assis au salon."
+    },
+    {
+     "de": "Kühlschrank",
+     "art": "der",
+     "fr": "le réfrigérateur",
+     "ex": "Die Milch ist im Kühlschrank.",
+     "exfr": "Le lait est au réfrigérateur."
+    },
+    {
+     "de": "Bett",
+     "art": "das",
+     "fr": "le lit",
+     "pl": "die Betten",
+     "ex": "Das Bett ist bequem.",
+     "exfr": "Le lit est confortable."
+    },
+    {
+     "de": "Schrank",
+     "art": "der",
+     "fr": "l'armoire / le placard",
+     "ex": "Die Hemden hängen im Schrank.",
+     "exfr": "Les chemises sont dans l'armoire."
+    },
+    {
+     "de": "Miete",
+     "art": "die",
+     "fr": "le loyer",
+     "ex": "Die Miete in Zürich ist hoch.",
+     "exfr": "Le loyer à Zurich est élevé."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Die Wohnung hat drei Zimmer und eine große Küche.",
+     "fr": "L'appartement a trois pièces et une grande cuisine."
+    },
+    {
+     "de": "Ich stelle die Milch in den Kühlschrank.",
+     "fr": "Je mets le lait au réfrigérateur."
+    },
+    {
+     "de": "Die Schuhe stehen unter dem Bett.",
+     "fr": "Les chaussures sont sous le lit."
+    },
+    {
+     "de": "Wie hoch ist die Miete?",
+     "fr": "À combien s'élève le loyer ?"
+    }
+   ],
+   "drills": [
+    {
+     "de": "Die Milch ist im ___.",
+     "answer": "Kühlschrank",
+     "options": [
+      "Kühlschrank",
+      "Bett",
+      "Bad"
+     ],
+     "fr": "Le lait est au réfrigérateur."
+    },
+    {
+     "de": "Ich stelle die Milch in ___ Kühlschrank.",
+     "answer": "den",
+     "options": [
+      "den",
+      "dem",
+      "der"
+     ],
+     "fr": "Je mets le lait au réfrigérateur.",
+     "why": "Mouvement → accusatif."
+    },
+    {
+     "de": "Wir essen in ___ Küche.",
+     "answer": "der",
+     "options": [
+      "der",
+      "die",
+      "den"
+     ],
+     "fr": "Nous mangeons dans la cuisine.",
+     "why": "Position → datif : der."
+    },
+    {
+     "de": "Ich gehe ___ Bett. (au lit)",
+     "answer": "ins",
+     "options": [
+      "ins",
+      "im",
+      "am"
+     ],
+     "fr": "Je vais au lit.",
+     "why": "Mouvement : in das → ins."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Visite d'appartement",
+  "context": "Thomas visite un appartement à Zurich.",
+  "lines": [
+   {
+    "who": "Vermieterin",
+    "de": "Kommen Sie herein! Hier links ist die Küche.",
+    "fr": "Entrez ! Ici, à gauche, c'est la cuisine."
+   },
+   {
+    "who": "Thomas",
+    "de": "Schön hell! Und wo ist das Schlafzimmer?",
+    "fr": "Bien lumineux ! Et où est la chambre ?"
+   },
+   {
+    "who": "Vermieterin",
+    "de": "Das Schlafzimmer ist neben dem Bad, hinter dem Wohnzimmer.",
+    "fr": "La chambre est à côté de la salle de bain, derrière le salon."
+   },
+   {
+    "who": "Thomas",
+    "de": "Gibt es einen Schrank?",
+    "fr": "Y a-t-il une armoire ?"
+   },
+   {
+    "who": "Vermieterin",
+    "de": "Ja, im Flur. Die Miete ist 2100 Franken pro Monat.",
+    "fr": "Oui, dans le couloir. Le loyer est de 2100 francs par mois."
+   },
+   {
+    "who": "Thomas",
+    "de": "Das ist teuer, aber die Lage ist super.",
+    "fr": "C'est cher, mais l'emplacement est super."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Où est la cuisine ?",
+    "options": [
+     "À gauche",
+     "À droite",
+     "À l'étage"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Où est la chambre ?",
+    "options": [
+     "À côté de la salle de bain",
+     "À côté de la cuisine",
+     "Devant le salon"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Combien coûte le loyer ?",
+    "options": [
+     "2100 francs par mois",
+     "1200 francs par mois",
+     "2100 francs par semaine"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

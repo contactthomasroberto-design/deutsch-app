@@ -1,0 +1,445 @@
+{
+ "id": "u15",
+ "level": "A2",
+ "title": "Aider et offrir",
+ "desc": "Le datif : à qui ?",
+ "lessons": [
+  {
+   "id": "u15l1",
+   "title": "mir, dir, ihm",
+   "tip": {
+    "title": "Les pronoms au datif",
+    "body": "<p>Le datif répond à « à qui ? ». Certains verbes l'exigent toujours : <span class=\"de\">helfen, danken, gefallen, gehören, schmecken</span>.</p><table><tr><th>nominatif</th><th>datif</th><th>français</th></tr><tr><td>ich</td><td>mir</td><td>me / à moi</td></tr><tr><td>du</td><td>dir</td><td>te / à toi</td></tr><tr><td>er</td><td>ihm</td><td>lui</td></tr><tr><td>sie</td><td>ihr</td><td>lui (elle)</td></tr><tr><td>wir</td><td>uns</td><td>nous</td></tr><tr><td>ihr</td><td>euch</td><td>vous</td></tr><tr><td>sie / Sie</td><td>ihnen / Ihnen</td><td>leur / vous</td></tr></table><p><span class=\"de\">Das gefällt mir.</span> = Ça me plaît.</p>"
+   },
+   "words": [
+    {
+     "de": "helfen",
+     "fr": "aider",
+     "ex": "Kann ich Ihnen helfen?",
+     "exfr": "Puis-je vous aider ?"
+    },
+    {
+     "de": "danken",
+     "fr": "remercier",
+     "ex": "Ich danke Ihnen.",
+     "exfr": "Je vous remercie."
+    },
+    {
+     "de": "gefallen",
+     "fr": "plaire",
+     "ex": "Zürich gefällt mir sehr.",
+     "exfr": "Zurich me plaît beaucoup."
+    },
+    {
+     "de": "gehören",
+     "fr": "appartenir",
+     "ex": "Wem gehört das Handy?",
+     "exfr": "À qui est le portable ?"
+    },
+    {
+     "de": "schmecken",
+     "fr": "avoir bon goût",
+     "ex": "Schmeckt es dir?",
+     "exfr": "C'est bon ?"
+    },
+    {
+     "de": "mir",
+     "fr": "me / à moi",
+     "ex": "Kannst du mir helfen?",
+     "exfr": "Peux-tu m'aider ?"
+    },
+    {
+     "de": "dir",
+     "fr": "te / à toi",
+     "ex": "Wie geht es dir?",
+     "exfr": "Comment vas-tu ?"
+    },
+    {
+     "de": "ihm",
+     "fr": "lui (à lui)",
+     "ex": "Ich gebe ihm das Buch.",
+     "exfr": "Je lui donne le livre."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Das Hemd gefällt mir.",
+     "fr": "La chemise me plaît."
+    },
+    {
+     "de": "Das Buch gehört ihm.",
+     "fr": "Le livre est à lui."
+    },
+    {
+     "de": "Ich helfe dir gern.",
+     "fr": "Je t'aide volontiers."
+    },
+    {
+     "de": "Wie schmeckt dir die Suppe?",
+     "fr": "Comment trouves-tu la soupe ?"
+    }
+   ],
+   "drills": [
+    {
+     "de": "Kannst du ___ helfen? (moi)",
+     "answer": "mir",
+     "options": [
+      "mir",
+      "mich",
+      "ich"
+     ],
+     "fr": "Peux-tu m'aider ?",
+     "why": "helfen + datif : mir."
+    },
+    {
+     "de": "Das gefällt ___. (lui)",
+     "answer": "ihm",
+     "options": [
+      "ihm",
+      "ihn",
+      "er"
+     ],
+     "fr": "Ça lui plaît.",
+     "why": "gefallen + datif : ihm."
+    },
+    {
+     "de": "Ich danke ___. (toi)",
+     "answer": "dir",
+     "options": [
+      "dir",
+      "dich",
+      "du"
+     ],
+     "fr": "Je te remercie.",
+     "why": "danken + datif : dir."
+    },
+    {
+     "de": "Das gehört ___. (à elle)",
+     "answer": "ihr",
+     "options": [
+      "ihr",
+      "sie",
+      "ihm"
+     ],
+     "fr": "C'est à elle.",
+     "why": "sie → ihr au datif."
+    }
+   ]
+  },
+  {
+   "id": "u15l2",
+   "title": "dem, der, einem",
+   "tip": {
+    "title": "Les articles au datif",
+    "body": "<table><tr><th></th><th>nominatif</th><th>datif</th></tr><tr><td>masc.</td><td>der / ein</td><td><b>dem / einem</b></td></tr><tr><td>fém.</td><td>die / eine</td><td><b>der / einer</b></td></tr><tr><td>neutre</td><td>das / ein</td><td><b>dem / einem</b></td></tr><tr><td>pluriel</td><td>die</td><td><b>den</b> (+ -n au nom)</td></tr></table><p>Prépositions <b>toujours</b> suivies du datif : <span class=\"de\">mit, bei, von, zu, nach, aus, seit</span>.</p><p><span class=\"de\">Ich gebe dem Chef den Bericht.</span> (Je donne le rapport au chef.)</p>"
+   },
+   "words": [
+    {
+     "de": "geben",
+     "fr": "donner",
+     "ex": "Gib mir bitte das Salz.",
+     "exfr": "Passe-moi le sel, s'il te plaît."
+    },
+    {
+     "de": "schenken",
+     "fr": "offrir",
+     "ex": "Was schenkst du deiner Mutter?",
+     "exfr": "Qu'offres-tu à ta mère ?"
+    },
+    {
+     "de": "zeigen",
+     "fr": "montrer",
+     "ex": "Ich zeige dir die Stadt.",
+     "exfr": "Je te montre la ville."
+    },
+    {
+     "de": "erklären",
+     "fr": "expliquer",
+     "ex": "Können Sie mir das erklären?",
+     "exfr": "Pouvez-vous m'expliquer ça ?"
+    },
+    {
+     "de": "schicken",
+     "fr": "envoyer",
+     "ex": "Ich schicke dem Kunden den Bericht.",
+     "exfr": "J'envoie le rapport au client."
+    },
+    {
+     "de": "Geschenk",
+     "art": "das",
+     "fr": "le cadeau",
+     "pl": "die Geschenke",
+     "ex": "Danke für das Geschenk!",
+     "exfr": "Merci pour le cadeau !"
+    },
+    {
+     "de": "Nachbar",
+     "art": "der",
+     "fr": "le voisin",
+     "pl": "die Nachbarn",
+     "ex": "Unser Nachbar ist sehr nett.",
+     "exfr": "Notre voisin est très gentil."
+    },
+    {
+     "de": "seit",
+     "fr": "depuis",
+     "ex": "Ich wohne seit drei Jahren in Lausanne.",
+     "exfr": "J'habite à Lausanne depuis trois ans."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich gebe dem Chef den Bericht.",
+     "fr": "Je donne le rapport au chef."
+    },
+    {
+     "de": "Wir schenken der Kollegin Blumen.",
+     "fr": "Nous offrons des fleurs à la collègue."
+    },
+    {
+     "de": "Ich fahre mit dem Zug zur Arbeit.",
+     "fr": "Je vais au travail en train."
+    },
+    {
+     "de": "Seit einem Jahr arbeite ich in Genf.",
+     "fr": "Je travaille à Genève depuis un an."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich gebe ___ Kunden die Rechnung.",
+     "answer": "dem",
+     "options": [
+      "dem",
+      "den",
+      "der"
+     ],
+     "fr": "Je donne la facture au client.",
+     "why": "der Kunde → datif : dem Kunden."
+    },
+    {
+     "de": "Wir helfen ___ Kollegin.",
+     "answer": "der",
+     "options": [
+      "der",
+      "die",
+      "dem"
+     ],
+     "fr": "Nous aidons la collègue.",
+     "why": "die → der au datif."
+    },
+    {
+     "de": "Ich fahre mit ___ Bus.",
+     "answer": "dem",
+     "options": [
+      "dem",
+      "den",
+      "der"
+     ],
+     "fr": "Je prends le bus.",
+     "why": "mit + datif ; der Bus → dem."
+    },
+    {
+     "de": "Er wohnt seit ___ Jahr hier.",
+     "answer": "einem",
+     "options": [
+      "einem",
+      "ein",
+      "einen"
+     ],
+     "fr": "Il habite ici depuis un an.",
+     "why": "seit + datif ; ein → einem."
+    }
+   ]
+  },
+  {
+   "id": "u15l3",
+   "title": "Chez le médecin, au travail",
+   "tip": {
+    "title": "bei, zu, von",
+    "body": "<p><span class=\"de\">bei</span> = chez / auprès de (là où l'on est) : <span class=\"de\">Ich bin beim Arzt.</span></p><p><span class=\"de\">zu</span> = chez / vers (là où l'on va) : <span class=\"de\">Ich gehe zum Arzt.</span></p><p><span class=\"de\">von</span> = de (provenance d'une personne) : <span class=\"de\">ein Geschenk von meiner Mutter</span></p><p>Contractions : bei dem → <b>beim</b>, zu dem → <b>zum</b>, zu der → <b>zur</b>, von dem → <b>vom</b>.</p>"
+   },
+   "words": [
+    {
+     "de": "Arzt",
+     "art": "der",
+     "fr": "le médecin",
+     "pl": "die Ärzte",
+     "ex": "Ich muss zum Arzt.",
+     "exfr": "Je dois aller chez le médecin."
+    },
+    {
+     "de": "Arbeit",
+     "art": "die",
+     "fr": "le travail",
+     "ex": "Ich gehe zur Arbeit.",
+     "exfr": "Je vais au travail."
+    },
+    {
+     "de": "Wohnung",
+     "art": "die",
+     "fr": "l'appartement",
+     "pl": "die Wohnungen",
+     "ex": "Die Wohnung ist hell.",
+     "exfr": "L'appartement est lumineux."
+    },
+    {
+     "de": "Friseur",
+     "art": "der",
+     "fr": "le coiffeur",
+     "ex": "Ich war beim Friseur.",
+     "exfr": "J'étais chez le coiffeur."
+    },
+    {
+     "de": "Schule",
+     "art": "die",
+     "fr": "l'école",
+     "ex": "Die Schule beginnt um acht.",
+     "exfr": "L'école commence à huit heures."
+    },
+    {
+     "de": "Universität",
+     "art": "die",
+     "fr": "l'université",
+     "ex": "Er studiert an der Universität Zürich.",
+     "exfr": "Il étudie à l'université de Zurich."
+    },
+    {
+     "de": "krank",
+     "fr": "malade",
+     "ex": "Ich bin krank.",
+     "exfr": "Je suis malade."
+    },
+    {
+     "de": "gesund",
+     "fr": "en bonne santé / sain",
+     "ex": "Bleib gesund!",
+     "exfr": "Prends soin de toi !"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich bin heute beim Arzt.",
+     "fr": "Aujourd'hui, je suis chez le médecin."
+    },
+    {
+     "de": "Nach der Arbeit gehe ich nach Hause.",
+     "fr": "Après le travail, je rentre à la maison."
+    },
+    {
+     "de": "Das Geschenk ist von meinem Bruder.",
+     "fr": "Le cadeau vient de mon frère."
+    },
+    {
+     "de": "Ich bin krank und bleibe zu Hause.",
+     "fr": "Je suis malade et je reste à la maison."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich gehe ___ Arzt.",
+     "answer": "zum",
+     "options": [
+      "zum",
+      "beim",
+      "vom"
+     ],
+     "fr": "Je vais chez le médecin.",
+     "why": "Direction : zu → zum."
+    },
+    {
+     "de": "Ich bin ___ Arzt.",
+     "answer": "beim",
+     "options": [
+      "beim",
+      "zum",
+      "nach"
+     ],
+     "fr": "Je suis chez le médecin.",
+     "why": "Lieu où l'on est : bei → beim."
+    },
+    {
+     "de": "Das Geschenk ist ___ meiner Mutter.",
+     "answer": "von",
+     "options": [
+      "von",
+      "bei",
+      "zu"
+     ],
+     "fr": "Le cadeau vient de ma mère."
+    },
+    {
+     "de": "___ der Arbeit gehe ich schwimmen.",
+     "answer": "Nach",
+     "options": [
+      "Nach",
+      "Bei",
+      "Von"
+     ],
+     "fr": "Après le travail, je vais nager.",
+     "why": "nach = après (temps)."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Un cadeau pour Anna",
+  "context": "Lea et Thomas préparent l'anniversaire d'une collègue.",
+  "lines": [
+   {
+    "who": "Lea",
+    "de": "Nächste Woche hat Anna Geburtstag. Was schenken wir ihr?",
+    "fr": "La semaine prochaine, c'est l'anniversaire d'Anna. Qu'est-ce qu'on lui offre ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Vielleicht ein Buch? Lesen gefällt ihr.",
+    "fr": "Peut-être un livre ? Elle aime lire."
+   },
+   {
+    "who": "Lea",
+    "de": "Gute Idee. Kannst du mir helfen? Ich habe keine Zeit.",
+    "fr": "Bonne idée. Tu peux m'aider ? Je n'ai pas le temps."
+   },
+   {
+    "who": "Thomas",
+    "de": "Klar. Ich gehe nach der Arbeit zur Buchhandlung.",
+    "fr": "Bien sûr. J'irai à la librairie après le travail."
+   },
+   {
+    "who": "Lea",
+    "de": "Danke! Ich gebe dir das Geld morgen.",
+    "fr": "Merci ! Je te donne l'argent demain."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Pourquoi achètent-ils un cadeau ?",
+    "options": [
+     "C'est l'anniversaire d'Anna",
+     "Anna part à la retraite",
+     "C'est Noël"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quel cadeau choisissent-ils ?",
+    "options": [
+     "Un livre",
+     "Des fleurs",
+     "Un stylo"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quand Thomas ira-t-il à la librairie ?",
+    "options": [
+     "Après le travail",
+     "Demain matin",
+     "Ce week-end"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

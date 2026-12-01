@@ -1,0 +1,429 @@
+{
+ "id": "u30",
+ "level": "B1",
+ "title": "Argumenter",
+ "desc": "obwohl, trotzdem, nuancer en réunion",
+ "lessons": [
+  {
+   "id": "u30l1",
+   "title": "Bien que, pourtant",
+   "tip": {
+    "title": "Connecteurs de concession",
+    "body": "<p><span class=\"de\">obwohl</span> (bien que) : subordonnée, <b>verbe à la fin</b>.</p><p><span class=\"de\">trotzdem</span> (pourtant / quand même) : adverbe en 1re position, <b>inversion</b>.</p><p><span class=\"de\">Obwohl es regnet, gehe ich joggen.</span> = <span class=\"de\">Es regnet. Trotzdem gehe ich joggen.</span></p><p><span class=\"de\">zwar … aber</span> = certes … mais.</p>"
+   },
+   "words": [
+    {
+     "de": "obwohl",
+     "fr": "bien que",
+     "ex": "Obwohl es regnet, gehe ich joggen.",
+     "exfr": "Bien qu'il pleuve, je vais courir."
+    },
+    {
+     "de": "trotzdem",
+     "fr": "pourtant / quand même",
+     "ex": "Es ist teuer. Trotzdem kaufe ich es.",
+     "exfr": "C'est cher. Je l'achète quand même."
+    },
+    {
+     "de": "außerdem",
+     "fr": "de plus",
+     "ex": "Außerdem ist die Lage gut.",
+     "exfr": "De plus, l'emplacement est bon."
+    },
+    {
+     "de": "jedoch",
+     "fr": "cependant",
+     "ex": "Das Angebot ist gut, jedoch zu teuer.",
+     "exfr": "L'offre est bonne, cependant trop chère."
+    },
+    {
+     "de": "allerdings",
+     "fr": "toutefois",
+     "ex": "Das stimmt, allerdings gibt es ein Risiko.",
+     "exfr": "C'est vrai, toutefois il y a un risque."
+    },
+    {
+     "de": "dagegen",
+     "fr": "en revanche",
+     "ex": "Fonds A ist riskant. Fonds B dagegen ist stabil.",
+     "exfr": "Le fonds A est risqué. Le fonds B, en revanche, est stable."
+    },
+    {
+     "de": "zwar … aber",
+     "fr": "certes … mais",
+     "ex": "Das ist zwar teuer, aber sehr gut.",
+     "exfr": "C'est certes cher, mais très bien."
+    },
+    {
+     "de": "sowie",
+     "fr": "ainsi que",
+     "ex": "Wir bieten Beratung sowie Verwaltung an.",
+     "exfr": "Nous proposons du conseil ainsi que de la gestion."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Obwohl der Markt schwach war, haben wir Gewinn gemacht.",
+     "fr": "Bien que le marché ait été faible, nous avons fait des bénéfices."
+    },
+    {
+     "de": "Die Gebühren sind hoch. Trotzdem sind die Kunden zufrieden.",
+     "fr": "Les frais sont élevés. Pourtant, les clients sont satisfaits."
+    },
+    {
+     "de": "Die Strategie ist zwar riskant, aber sie bringt mehr Rendite.",
+     "fr": "La stratégie est certes risquée, mais elle rapporte plus."
+    },
+    {
+     "de": "Außerdem müssen wir die Kosten senken.",
+     "fr": "De plus, nous devons réduire les coûts."
+    }
+   ],
+   "drills": [
+    {
+     "de": "___",
+     "answer": "Obwohl ich müde bin, arbeite ich weiter.",
+     "options": [
+      "Obwohl ich müde bin, arbeite ich weiter.",
+      "Obwohl ich bin müde, arbeite ich weiter.",
+      "Obwohl ich müde bin, ich arbeite weiter."
+     ],
+     "fr": "Bien que je sois fatigué, je continue à travailler."
+    },
+    {
+     "de": "Es regnet. ___ gehe ich spazieren.",
+     "answer": "Trotzdem",
+     "options": [
+      "Trotzdem",
+      "Obwohl",
+      "Weil"
+     ],
+     "fr": "Il pleut. Je vais quand même me promener.",
+     "why": "trotzdem + inversion."
+    },
+    {
+     "de": "___ es regnet, gehe ich spazieren.",
+     "answer": "Obwohl",
+     "options": [
+      "Obwohl",
+      "Trotzdem",
+      "Deshalb"
+     ],
+     "fr": "Bien qu'il pleuve, je vais me promener.",
+     "why": "obwohl + verbe à la fin."
+    },
+    {
+     "de": "Das ist ___ teuer, aber gut.",
+     "answer": "zwar",
+     "options": [
+      "zwar",
+      "obwohl",
+      "trotzdem"
+     ],
+     "fr": "C'est certes cher, mais bien."
+    }
+   ]
+  },
+  {
+   "id": "u30l2",
+   "title": "Débattre en réunion",
+   "tip": {
+    "title": "Prendre position",
+    "body": "<p>Exprimer son accord ou désaccord :</p><ul><li><span class=\"de\">Ich bin (nicht ganz) einverstanden.</span></li><li><span class=\"de\">Da muss ich Ihnen widersprechen.</span> (widersprechen + datif)</li><li><span class=\"de\">Einerseits …, andererseits …</span></li><li><span class=\"de\">Ich habe Bedenken, weil …</span></li></ul>"
+   },
+   "words": [
+    {
+     "de": "Standpunkt",
+     "art": "der",
+     "fr": "le point de vue",
+     "ex": "Ich verstehe Ihren Standpunkt.",
+     "exfr": "Je comprends votre point de vue."
+    },
+    {
+     "de": "Argument",
+     "art": "das",
+     "fr": "l'argument",
+     "pl": "die Argumente",
+     "ex": "Das ist ein gutes Argument.",
+     "exfr": "C'est un bon argument."
+    },
+    {
+     "de": "überzeugen",
+     "fr": "convaincre",
+     "ex": "Sie hat mich überzeugt.",
+     "exfr": "Elle m'a convaincu."
+    },
+    {
+     "de": "widersprechen",
+     "fr": "contredire",
+     "ex": "Da muss ich Ihnen widersprechen.",
+     "exfr": "Là, je dois vous contredire."
+    },
+    {
+     "de": "einverstanden",
+     "fr": "d'accord",
+     "ex": "Bist du einverstanden?",
+     "exfr": "Tu es d'accord ?"
+    },
+    {
+     "de": "Bedenken",
+     "art": "die",
+     "fr": "les réserves / les doutes",
+     "plonly": true,
+     "note": "toujours au pluriel",
+     "ex": "Ich habe Bedenken.",
+     "exfr": "J'ai des réserves."
+    },
+    {
+     "de": "berücksichtigen",
+     "fr": "prendre en compte",
+     "ex": "Wir müssen das Risiko berücksichtigen.",
+     "exfr": "Nous devons prendre en compte le risque."
+    },
+    {
+     "de": "betonen",
+     "fr": "souligner",
+     "ex": "Ich möchte betonen, dass das wichtig ist.",
+     "exfr": "Je voudrais souligner que c'est important."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich bin nicht ganz einverstanden, weil das Risiko zu hoch ist.",
+     "fr": "Je ne suis pas tout à fait d'accord, parce que le risque est trop élevé."
+    },
+    {
+     "de": "Einerseits ist die Rendite attraktiv, andererseits sind die Kosten hoch.",
+     "fr": "D'un côté, le rendement est attrayant ; de l'autre, les coûts sont élevés."
+    },
+    {
+     "de": "Ihre Argumente haben mich überzeugt.",
+     "fr": "Vos arguments m'ont convaincu."
+    },
+    {
+     "de": "Wir sollten auch die Bedenken der Kunden berücksichtigen.",
+     "fr": "Nous devrions aussi prendre en compte les réserves des clients."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich bin ___ einverstanden. (avec ça)",
+     "answer": "damit",
+     "options": [
+      "damit",
+      "dafür",
+      "darauf"
+     ],
+     "fr": "Je suis d'accord avec ça.",
+     "why": "einverstanden mit → damit."
+    },
+    {
+     "de": "Da muss ich ___ widersprechen.",
+     "answer": "Ihnen",
+     "options": [
+      "Ihnen",
+      "Sie",
+      "Ihr"
+     ],
+     "fr": "Là, je dois vous contredire.",
+     "why": "widersprechen + datif."
+    },
+    {
+     "de": "___ ist die Rendite gut, andererseits ist das Risiko hoch.",
+     "answer": "Einerseits",
+     "options": [
+      "Einerseits",
+      "Obwohl",
+      "Trotzdem"
+     ],
+     "fr": "D'un côté le rendement est bon, de l'autre le risque est élevé."
+    },
+    {
+     "de": "Er hat mich ___.",
+     "answer": "überzeugt",
+     "options": [
+      "überzeugt",
+      "geüberzeugt",
+      "überzeugen"
+     ],
+     "fr": "Il m'a convaincu.",
+     "why": "Préfixe über- inséparable : pas de ge-."
+    }
+   ]
+  },
+  {
+   "id": "u30l3",
+   "title": "Nuancer",
+   "tip": {
+    "title": "Les adverbes de nuance",
+    "body": "<p>Ces petits mots rendent un discours plus précis et plus naturel :</p><table><tr><th>allemand</th><th>sens</th></tr><tr><td>grundsätzlich</td><td>en principe</td></tr><tr><td>tatsächlich</td><td>effectivement</td></tr><tr><td>eher</td><td>plutôt</td></tr><tr><td>ziemlich</td><td>assez</td></tr><tr><td>kaum</td><td>à peine, guère</td></tr><tr><td>völlig</td><td>complètement</td></tr></table>"
+   },
+   "words": [
+    {
+     "de": "grundsätzlich",
+     "fr": "en principe",
+     "ex": "Grundsätzlich bin ich dafür.",
+     "exfr": "En principe, je suis pour."
+    },
+    {
+     "de": "tatsächlich",
+     "fr": "effectivement / en réalité",
+     "ex": "Das ist tatsächlich ein Problem.",
+     "exfr": "C'est effectivement un problème."
+    },
+    {
+     "de": "eher",
+     "fr": "plutôt",
+     "ex": "Ich bin eher skeptisch.",
+     "exfr": "Je suis plutôt sceptique."
+    },
+    {
+     "de": "ziemlich",
+     "fr": "assez",
+     "ex": "Das ist ziemlich teuer.",
+     "exfr": "C'est assez cher."
+    },
+    {
+     "de": "kaum",
+     "fr": "à peine / guère",
+     "ex": "Ich habe kaum geschlafen.",
+     "exfr": "J'ai à peine dormi."
+    },
+    {
+     "de": "völlig",
+     "fr": "complètement",
+     "ex": "Das ist völlig richtig.",
+     "exfr": "C'est tout à fait juste."
+    },
+    {
+     "de": "sicherlich",
+     "fr": "sûrement",
+     "ex": "Das ist sicherlich interessant.",
+     "exfr": "C'est sûrement intéressant."
+    },
+    {
+     "de": "zumindest",
+     "fr": "du moins",
+     "ex": "Zumindest haben wir es versucht.",
+     "exfr": "Au moins, nous avons essayé."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Grundsätzlich finde ich die Idee gut, aber die Umsetzung ist schwierig.",
+     "fr": "En principe, je trouve l'idée bonne, mais la mise en œuvre est difficile."
+    },
+    {
+     "de": "Die Kosten sind tatsächlich höher als geplant.",
+     "fr": "Les coûts sont effectivement plus élevés que prévu."
+    },
+    {
+     "de": "Ich bin eher für Fonds B.",
+     "fr": "Je suis plutôt pour le fonds B."
+    },
+    {
+     "de": "Das Risiko ist kaum zu kontrollieren.",
+     "fr": "Le risque est difficilement contrôlable."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich bin ___ dagegen. (plutôt)",
+     "answer": "eher",
+     "options": [
+      "eher",
+      "kaum",
+      "völlig"
+     ]
+    },
+    {
+     "de": "Ich habe ___ geschlafen. (à peine)",
+     "answer": "kaum",
+     "options": [
+      "kaum",
+      "eher",
+      "ziemlich"
+     ]
+    },
+    {
+     "de": "Das ist ___ richtig. (tout à fait)",
+     "answer": "völlig",
+     "options": [
+      "völlig",
+      "kaum",
+      "eher"
+     ]
+    },
+    {
+     "de": "___ bin ich einverstanden. (en principe)",
+     "answer": "Grundsätzlich",
+     "options": [
+      "Grundsätzlich",
+      "Kaum",
+      "Zumindest"
+     ]
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Acheter ou pas ?",
+  "context": "Au comité, l'équipe discute de l'achat d'une action.",
+  "lines": [
+   {
+    "who": "Lea",
+    "de": "Ich finde, wir sollten die Aktie kaufen. Die Firma wächst stark.",
+    "fr": "Je trouve qu'on devrait acheter l'action. L'entreprise croît fortement."
+   },
+   {
+    "who": "Thomas",
+    "de": "Grundsätzlich bin ich einverstanden. Allerdings ist die Bewertung ziemlich hoch.",
+    "fr": "En principe, je suis d'accord. Toutefois, la valorisation est assez élevée."
+   },
+   {
+    "who": "Lea",
+    "de": "Das stimmt zwar, aber die Gewinne steigen schnell.",
+    "fr": "C'est vrai, mais les bénéfices augmentent vite."
+   },
+   {
+    "who": "Thomas",
+    "de": "Trotzdem würde ich eher mit einer kleinen Position anfangen.",
+    "fr": "Malgré tout, je commencerais plutôt par une petite position."
+   },
+   {
+    "who": "Herr Brunner",
+    "de": "Gute Argumente. Wir kaufen, aber zuerst nur zwei Prozent des Portfolios.",
+    "fr": "Bons arguments. Nous achetons, mais d'abord seulement deux pour cent du portefeuille."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Que propose Lea ?",
+    "options": [
+     "Acheter l'action",
+     "Vendre l'action",
+     "Attendre"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quelle réserve exprime Thomas ?",
+    "options": [
+     "La valorisation est élevée",
+     "L'entreprise perd de l'argent",
+     "Le secteur est en crise"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quelle est la décision ?",
+    "options": [
+     "Acheter une petite position de 2 %",
+     "Ne rien acheter",
+     "Investir 20 % du portefeuille"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

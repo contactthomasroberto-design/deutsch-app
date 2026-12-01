@@ -1,0 +1,446 @@
+{
+ "id": "u26",
+ "level": "B1",
+ "title": "Processus et compliance",
+ "desc": "Le passif",
+ "lessons": [
+  {
+   "id": "u26l1",
+   "title": "Est vérifié",
+   "tip": {
+    "title": "Le passif (présent)",
+    "body": "<p><span class=\"de\">werden</span> conjugué + <b>participe à la fin</b> : <span class=\"de\">Der Antrag wird geprüft.</span> (La demande est vérifiée.)</p><p>L'auteur de l'action s'introduit avec <span class=\"de\">von</span> + datif : <span class=\"de\">vom Compliance-Team</span>.</p><p>Le passif est partout dans les procédures et les textes réglementaires.</p>"
+   },
+   "words": [
+    {
+     "de": "prüfen",
+     "fr": "vérifier / contrôler",
+     "ex": "Wir prüfen Ihre Unterlagen.",
+     "exfr": "Nous vérifions vos documents."
+    },
+    {
+     "de": "genehmigen",
+     "fr": "approuver",
+     "ex": "Der Chef muss das genehmigen.",
+     "exfr": "Le chef doit approuver cela."
+    },
+    {
+     "de": "unterschreiben",
+     "fr": "signer",
+     "ex": "Bitte hier unterschreiben.",
+     "exfr": "Signez ici, s'il vous plaît."
+    },
+    {
+     "de": "Formular",
+     "art": "das",
+     "fr": "le formulaire",
+     "pl": "die Formulare",
+     "ex": "Füllen Sie bitte das Formular aus.",
+     "exfr": "Remplissez le formulaire, s'il vous plaît."
+    },
+    {
+     "de": "Antrag",
+     "art": "der",
+     "fr": "la demande (officielle)",
+     "pl": "die Anträge",
+     "ex": "Ich stelle einen Antrag.",
+     "exfr": "Je dépose une demande."
+    },
+    {
+     "de": "bearbeiten",
+     "fr": "traiter",
+     "ex": "Wir bearbeiten Ihre Anfrage.",
+     "exfr": "Nous traitons votre demande."
+    },
+    {
+     "de": "einreichen",
+     "fr": "soumettre / déposer",
+     "ex": "Bitte reichen Sie die Dokumente bis Montag ein.",
+     "exfr": "Veuillez soumettre les documents d'ici lundi."
+    },
+    {
+     "de": "Prüfung",
+     "art": "die",
+     "fr": "le contrôle / l'examen",
+     "pl": "die Prüfungen",
+     "ex": "Die Prüfung dauert eine Woche.",
+     "exfr": "Le contrôle dure une semaine."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Der Antrag wird geprüft.",
+     "fr": "La demande est en cours de vérification."
+    },
+    {
+     "de": "Die Formulare werden morgen unterschrieben.",
+     "fr": "Les formulaires seront signés demain."
+    },
+    {
+     "de": "Hier wird Deutsch gesprochen.",
+     "fr": "Ici, on parle allemand."
+    },
+    {
+     "de": "Die Dokumente werden vom Compliance-Team bearbeitet.",
+     "fr": "Les documents sont traités par l'équipe compliance."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Der Antrag ___ geprüft.",
+     "answer": "wird",
+     "options": [
+      "wird",
+      "ist",
+      "hat"
+     ],
+     "fr": "La demande est vérifiée."
+    },
+    {
+     "de": "Die Formulare ___ unterschrieben.",
+     "answer": "werden",
+     "options": [
+      "werden",
+      "wird",
+      "sind"
+     ],
+     "fr": "Les formulaires sont signés."
+    },
+    {
+     "de": "Das Dossier wird ___ der Chefin genehmigt.",
+     "answer": "von",
+     "options": [
+      "von",
+      "bei",
+      "mit"
+     ],
+     "fr": "Le dossier est approuvé par la cheffe.",
+     "why": "L'auteur : von + datif."
+    },
+    {
+     "de": "Der Vertrag wird morgen ___.",
+     "answer": "unterschrieben",
+     "options": [
+      "unterschrieben",
+      "unterschreibt",
+      "unterschreiben"
+     ],
+     "fr": "Le contrat sera signé demain."
+    }
+   ]
+  },
+  {
+   "id": "u26l2",
+   "title": "A été vérifié",
+   "tip": {
+    "title": "Le passif au passé",
+    "body": "<p>Prétérit : <span class=\"de\">wurde</span> + participe : <span class=\"de\">Das Konto wurde eröffnet.</span></p><p>Perfekt : <span class=\"de\">ist … worden</span> (et non « geworden ») : <span class=\"de\">Der Antrag ist abgelehnt worden.</span></p>"
+   },
+   "words": [
+    {
+     "de": "Kontoeröffnung",
+     "art": "die",
+     "fr": "l'ouverture de compte",
+     "ex": "Die Kontoeröffnung dauert zwei Tage.",
+     "exfr": "L'ouverture de compte prend deux jours."
+    },
+    {
+     "de": "Identität",
+     "art": "die",
+     "fr": "l'identité",
+     "ex": "Wir müssen Ihre Identität prüfen.",
+     "exfr": "Nous devons vérifier votre identité."
+    },
+    {
+     "de": "überprüfen",
+     "fr": "contrôler (en détail)",
+     "ex": "Die Daten werden genau überprüft.",
+     "exfr": "Les données sont contrôlées en détail."
+    },
+    {
+     "de": "Herkunft",
+     "art": "die",
+     "fr": "l'origine (des fonds)",
+     "ex": "Die Herkunft des Geldes muss klar sein.",
+     "exfr": "L'origine de l'argent doit être claire."
+    },
+    {
+     "de": "verdächtig",
+     "fr": "suspect",
+     "ex": "Diese Transaktion ist verdächtig.",
+     "exfr": "Cette transaction est suspecte."
+    },
+    {
+     "de": "melden",
+     "fr": "signaler / déclarer",
+     "ex": "Verdächtige Fälle müssen gemeldet werden.",
+     "exfr": "Les cas suspects doivent être signalés."
+    },
+    {
+     "de": "Behörde",
+     "art": "die",
+     "fr": "l'autorité",
+     "pl": "die Behörden",
+     "ex": "Die Behörde hat geantwortet.",
+     "exfr": "L'autorité a répondu."
+    },
+    {
+     "de": "ablehnen",
+     "fr": "refuser",
+     "ex": "Wir müssen den Auftrag leider ablehnen.",
+     "exfr": "Nous devons malheureusement refuser le mandat."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Das Konto wurde gestern eröffnet.",
+     "fr": "Le compte a été ouvert hier."
+    },
+    {
+     "de": "Die Identität des Kunden wurde überprüft.",
+     "fr": "L'identité du client a été vérifiée."
+    },
+    {
+     "de": "Die Transaktion wurde der Behörde gemeldet.",
+     "fr": "La transaction a été signalée à l'autorité."
+    },
+    {
+     "de": "Der Antrag ist leider abgelehnt worden.",
+     "fr": "La demande a malheureusement été refusée."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Das Konto ___ gestern eröffnet.",
+     "answer": "wurde",
+     "options": [
+      "wurde",
+      "wird",
+      "war"
+     ],
+     "fr": "Le compte a été ouvert hier."
+    },
+    {
+     "de": "Die Dokumente ___ letzte Woche geprüft.",
+     "answer": "wurden",
+     "options": [
+      "wurden",
+      "wurde",
+      "werden"
+     ],
+     "fr": "Les documents ont été vérifiés la semaine dernière."
+    },
+    {
+     "de": "Der Antrag ist abgelehnt ___.",
+     "answer": "worden",
+     "options": [
+      "worden",
+      "geworden",
+      "wurden"
+     ],
+     "fr": "La demande a été refusée.",
+     "why": "Passif au Perfekt : worden."
+    },
+    {
+     "de": "Die Transaktion ___ gestern gemeldet.",
+     "answer": "wurde",
+     "options": [
+      "wurde",
+      "wird",
+      "würde"
+     ],
+     "fr": "La transaction a été signalée hier."
+    }
+   ]
+  },
+  {
+   "id": "u26l3",
+   "title": "La compliance",
+   "tip": {
+    "title": "Passif avec un modal",
+    "body": "<p>Modal + participe + <span class=\"de\">werden</span> à la fin : <span class=\"de\">Die Regeln müssen eingehalten werden.</span> (Les règles doivent être respectées.)</p><p>En Suisse, les gérants indépendants sont autorisés par la FINMA et surveillés par un organisme de surveillance (<span class=\"de\">die Aufsichtsorganisation</span>).</p>"
+   },
+   "words": [
+    {
+     "de": "Geldwäscherei",
+     "art": "die",
+     "fr": "le blanchiment d'argent",
+     "note": "en Allemagne : die Geldwäsche",
+     "ex": "Die Bekämpfung der Geldwäscherei ist Pflicht.",
+     "exfr": "La lutte contre le blanchiment est obligatoire."
+    },
+    {
+     "de": "Sorgfaltspflicht",
+     "art": "die",
+     "fr": "le devoir de diligence",
+     "ex": "Die Sorgfaltspflicht gilt für alle Kunden.",
+     "exfr": "Le devoir de diligence s'applique à tous les clients."
+    },
+    {
+     "de": "wirtschaftlich Berechtigte",
+     "art": "der",
+     "fr": "l'ayant droit économique",
+     "ex": "Wer ist der wirtschaftlich Berechtigte?",
+     "exfr": "Qui est l'ayant droit économique ?"
+    },
+    {
+     "de": "Risikoprofil",
+     "art": "das",
+     "fr": "le profil de risque",
+     "ex": "Das Risikoprofil des Kunden ist konservativ.",
+     "exfr": "Le profil de risque du client est prudent."
+    },
+    {
+     "de": "Aufsicht",
+     "art": "die",
+     "fr": "la surveillance",
+     "ex": "Vermögensverwalter stehen unter Aufsicht.",
+     "exfr": "Les gérants de fortune sont sous surveillance."
+    },
+    {
+     "de": "Vorschrift",
+     "art": "die",
+     "fr": "la prescription / la règle",
+     "pl": "die Vorschriften",
+     "ex": "Das ist gegen die Vorschriften.",
+     "exfr": "C'est contraire aux règles."
+    },
+    {
+     "de": "einhalten",
+     "fr": "respecter",
+     "ex": "Wir müssen alle Fristen einhalten.",
+     "exfr": "Nous devons respecter tous les délais."
+    },
+    {
+     "de": "Dokumentation",
+     "art": "die",
+     "fr": "la documentation",
+     "ex": "Die Dokumentation muss vollständig sein.",
+     "exfr": "La documentation doit être complète."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Alle Vorschriften müssen eingehalten werden.",
+     "fr": "Toutes les règles doivent être respectées."
+    },
+    {
+     "de": "Der wirtschaftlich Berechtigte muss identifiziert werden.",
+     "fr": "L'ayant droit économique doit être identifié."
+    },
+    {
+     "de": "Unabhängige Vermögensverwalter werden von einer Aufsichtsorganisation überwacht.",
+     "fr": "Les gérants indépendants sont surveillés par un organisme de surveillance."
+    },
+    {
+     "de": "Das Risikoprofil wird jedes Jahr überprüft.",
+     "fr": "Le profil de risque est revu chaque année."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Die Regeln müssen eingehalten ___.",
+     "answer": "werden",
+     "options": [
+      "werden",
+      "worden",
+      "wurden"
+     ],
+     "fr": "Les règles doivent être respectées.",
+     "why": "Modal + participe + werden."
+    },
+    {
+     "de": "Der Kunde muss identifiziert ___.",
+     "answer": "werden",
+     "options": [
+      "werden",
+      "wird",
+      "worden"
+     ],
+     "fr": "Le client doit être identifié."
+    },
+    {
+     "de": "Wir halten die Vorschriften ___.",
+     "answer": "ein",
+     "options": [
+      "ein",
+      "an",
+      "auf"
+     ],
+     "fr": "Nous respectons les règles.",
+     "why": "einhalten : séparable."
+    },
+    {
+     "de": "Das Profil ___ jedes Jahr überprüft.",
+     "answer": "wird",
+     "options": [
+      "wird",
+      "werden",
+      "ist"
+     ],
+     "fr": "Le profil est revu chaque année."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Une ouverture de compte bloquée",
+  "context": "La responsable compliance fait le point avec Thomas.",
+  "lines": [
+   {
+    "who": "Frau Graf",
+    "de": "Herr Roberto, die Kontoeröffnung für Frau Dubois ist noch nicht abgeschlossen.",
+    "fr": "Monsieur Roberto, l'ouverture de compte de Mme Dubois n'est pas encore terminée."
+   },
+   {
+    "who": "Thomas",
+    "de": "Was fehlt denn noch?",
+    "fr": "Qu'est-ce qui manque encore ?"
+   },
+   {
+    "who": "Frau Graf",
+    "de": "Die Herkunft der Gelder wurde noch nicht dokumentiert.",
+    "fr": "L'origine des fonds n'a pas encore été documentée."
+   },
+   {
+    "who": "Thomas",
+    "de": "Ich verstehe. Die Unterlagen werden morgen von der Kundin geschickt.",
+    "fr": "Je comprends. Les documents seront envoyés demain par la cliente."
+   },
+   {
+    "who": "Frau Graf",
+    "de": "Gut. Danach wird das Dossier geprüft und von der Geschäftsleitung genehmigt.",
+    "fr": "Bien. Ensuite, le dossier sera vérifié puis approuvé par la direction."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Qu'est-ce qui manque ?",
+    "options": [
+     "La documentation de l'origine des fonds",
+     "La signature du contrat",
+     "Une pièce d'identité"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quand les documents arriveront-ils ?",
+    "options": [
+     "Demain",
+     "La semaine prochaine",
+     "Ils sont déjà là"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Qui approuvera le dossier ?",
+    "options": [
+     "La direction",
+     "La FINMA",
+     "La cliente"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

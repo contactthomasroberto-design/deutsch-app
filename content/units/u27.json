@@ -1,0 +1,443 @@
+{
+ "id": "u27",
+ "level": "B1",
+ "title": "Objectifs",
+ "desc": "zu + infinitif, um … zu, damit",
+ "lessons": [
+  {
+   "id": "u27l1",
+   "title": "Essayer de…",
+   "tip": {
+    "title": "zu + infinitif",
+    "body": "<p>Après beaucoup de verbes et d'expressions, l'infinitif est précédé de <span class=\"de\">zu</span> et placé à la fin : <span class=\"de\">Ich versuche, mehr Deutsch zu sprechen.</span></p><p>Avec un verbe séparable, <span class=\"de\">zu</span> se glisse au milieu : <span class=\"de\">anrufen → anzurufen</span>.</p><p>Déclencheurs fréquents : <span class=\"de\">versuchen, vergessen, anfangen, aufhören, vorhaben, es ist wichtig / schwierig, Zeit / Lust haben</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "versuchen",
+     "fr": "essayer",
+     "ex": "Ich versuche es noch einmal.",
+     "exfr": "J'essaie encore une fois."
+    },
+    {
+     "de": "aufhören",
+     "fr": "arrêter",
+     "ex": "Hör bitte auf!",
+     "exfr": "Arrête, s'il te plaît !"
+    },
+    {
+     "de": "beginnen",
+     "fr": "commencer",
+     "ex": "Der Kurs beginnt morgen.",
+     "exfr": "Le cours commence demain."
+    },
+    {
+     "de": "vorhaben",
+     "fr": "prévoir / avoir l'intention",
+     "ex": "Was hast du heute vor?",
+     "exfr": "Qu'as-tu prévu aujourd'hui ?"
+    },
+    {
+     "de": "vorschlagen",
+     "fr": "proposer (une idée)",
+     "ex": "Ich schlage eine Pause vor.",
+     "exfr": "Je propose une pause."
+    },
+    {
+     "de": "schwierig",
+     "fr": "difficile",
+     "ex": "Das ist schwierig.",
+     "exfr": "C'est difficile."
+    },
+    {
+     "de": "einfach",
+     "fr": "simple / facile",
+     "ex": "Das ist ganz einfach.",
+     "exfr": "C'est très simple."
+    },
+    {
+     "de": "Absicht",
+     "art": "die",
+     "fr": "l'intention",
+     "ex": "Das war nicht meine Absicht.",
+     "exfr": "Ce n'était pas mon intention."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich versuche, jeden Tag Deutsch zu sprechen.",
+     "fr": "J'essaie de parler allemand tous les jours."
+    },
+    {
+     "de": "Es ist wichtig, pünktlich zu sein.",
+     "fr": "Il est important d'être ponctuel."
+    },
+    {
+     "de": "Hast du Lust, heute Abend essen zu gehen?",
+     "fr": "Tu as envie d'aller dîner ce soir ?"
+    },
+    {
+     "de": "Vergiss nicht, den Kunden anzurufen.",
+     "fr": "N'oublie pas d'appeler le client."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich versuche, mehr ___ lernen.",
+     "answer": "zu",
+     "options": [
+      "zu",
+      "um",
+      "für"
+     ],
+     "fr": "J'essaie d'apprendre plus."
+    },
+    {
+     "de": "Vergiss nicht, mich ___.",
+     "answer": "anzurufen",
+     "options": [
+      "anzurufen",
+      "zu anrufen",
+      "anrufen"
+     ],
+     "fr": "N'oublie pas de m'appeler.",
+     "why": "Séparable : an-zu-rufen."
+    },
+    {
+     "de": "Es ist schwierig, eine Wohnung ___.",
+     "answer": "zu finden",
+     "options": [
+      "zu finden",
+      "finden",
+      "zu gefunden"
+     ],
+     "fr": "C'est difficile de trouver un appartement."
+    },
+    {
+     "de": "Ich habe ___, morgen früher zu kommen.",
+     "answer": "vor",
+     "options": [
+      "vor",
+      "an",
+      "auf"
+     ],
+     "fr": "J'ai l'intention de venir plus tôt demain.",
+     "why": "vorhaben."
+    }
+   ]
+  },
+  {
+   "id": "u27l2",
+   "title": "Pour, afin que",
+   "tip": {
+    "title": "um … zu ou damit ?",
+    "body": "<p><span class=\"de\">um … zu</span> + infinitif quand le sujet est <b>le même</b> : <span class=\"de\">Ich lerne, um in Zürich zu arbeiten.</span></p><p><span class=\"de\">damit</span> + verbe à la fin quand les sujets sont <b>différents</b> : <span class=\"de\">Ich erkläre es, damit du es verstehst.</span></p>"
+   },
+   "words": [
+    {
+     "de": "um … zu",
+     "fr": "pour (+ infinitif)",
+     "ex": "Ich lerne Deutsch, um in Zürich zu arbeiten.",
+     "exfr": "J'apprends l'allemand pour travailler à Zurich."
+    },
+    {
+     "de": "damit",
+     "fr": "pour que / afin que",
+     "ex": "Ich spreche langsam, damit du mich verstehst.",
+     "exfr": "Je parle lentement pour que tu me comprennes."
+    },
+    {
+     "de": "verbessern",
+     "fr": "améliorer",
+     "ex": "Wie kann ich mein Deutsch verbessern?",
+     "exfr": "Comment puis-je améliorer mon allemand ?"
+    },
+    {
+     "de": "steigern",
+     "fr": "augmenter / accroître",
+     "ex": "Wir wollen den Umsatz steigern.",
+     "exfr": "Nous voulons augmenter le chiffre d'affaires."
+    },
+    {
+     "de": "senken",
+     "fr": "baisser / réduire",
+     "ex": "Die SNB senkt die Zinsen.",
+     "exfr": "La BNS baisse les taux."
+    },
+    {
+     "de": "gewinnen",
+     "fr": "gagner / obtenir",
+     "ex": "Wir haben einen neuen Kunden gewonnen.",
+     "exfr": "Nous avons gagné un nouveau client."
+    },
+    {
+     "de": "Effizienz",
+     "art": "die",
+     "fr": "l'efficacité",
+     "ex": "Die Effizienz ist gestiegen.",
+     "exfr": "L'efficacité a augmenté."
+    },
+    {
+     "de": "Wachstum",
+     "art": "das",
+     "fr": "la croissance",
+     "ex": "Das Wachstum ist stark.",
+     "exfr": "La croissance est forte."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich mache eine Weiterbildung, um mehr zu verdienen.",
+     "fr": "Je suis une formation pour gagner plus."
+    },
+    {
+     "de": "Wir automatisieren Prozesse, um die Effizienz zu steigern.",
+     "fr": "Nous automatisons des processus pour accroître l'efficacité."
+    },
+    {
+     "de": "Ich schicke dir die Datei, damit du sie prüfen kannst.",
+     "fr": "Je t'envoie le fichier pour que tu puisses le vérifier."
+    },
+    {
+     "de": "Die Firma senkt die Kosten, um mehr Gewinn zu machen.",
+     "fr": "L'entreprise réduit ses coûts pour faire plus de bénéfices."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich lerne, ___ die Prüfung zu bestehen.",
+     "answer": "um",
+     "options": [
+      "um",
+      "damit",
+      "zu"
+     ],
+     "fr": "J'étudie pour réussir l'examen.",
+     "why": "Même sujet : um … zu."
+    },
+    {
+     "de": "Ich erkläre es, ___ du es verstehst.",
+     "answer": "damit",
+     "options": [
+      "damit",
+      "um",
+      "dass"
+     ],
+     "fr": "Je l'explique pour que tu comprennes.",
+     "why": "Sujets différents : damit."
+    },
+    {
+     "de": "Wir sparen, ___ eine Wohnung zu kaufen.",
+     "answer": "um",
+     "options": [
+      "um",
+      "damit",
+      "für"
+     ],
+     "fr": "Nous épargnons pour acheter un appartement."
+    },
+    {
+     "de": "___",
+     "answer": "Ich arbeite viel, um Erfolg zu haben.",
+     "options": [
+      "Ich arbeite viel, um Erfolg zu haben.",
+      "Ich arbeite viel, um zu haben Erfolg.",
+      "Ich arbeite viel, damit Erfolg zu haben."
+     ],
+     "fr": "Je travaille beaucoup pour réussir.",
+     "why": "zu + infinitif tout à la fin."
+    }
+   ]
+  },
+  {
+   "id": "u27l3",
+   "title": "Les objectifs d'entreprise",
+   "tip": {
+    "title": "Parler chiffres et objectifs",
+    "body": "<p><span class=\"de\">um</span> + pourcentage = de (écart) : <span class=\"de\">Der Umsatz ist um 10 % gestiegen.</span></p><p><span class=\"de\">auf</span> + valeur = à (niveau atteint) : <span class=\"de\">Der Umsatz ist auf 5 Millionen gestiegen.</span></p><p><span class=\"de\">Unser Ziel ist es, … zu …</span> (notre objectif est de…).</p>"
+   },
+   "words": [
+    {
+     "de": "Umsatz",
+     "art": "der",
+     "fr": "le chiffre d'affaires",
+     "ex": "Der Umsatz ist um zehn Prozent gestiegen.",
+     "exfr": "Le chiffre d'affaires a augmenté de dix pour cent."
+    },
+    {
+     "de": "Gewinn",
+     "art": "der",
+     "fr": "le bénéfice",
+     "pl": "die Gewinne",
+     "ex": "Der Gewinn war höher als erwartet.",
+     "exfr": "Le bénéfice a été plus élevé que prévu."
+    },
+    {
+     "de": "Verlust",
+     "art": "der",
+     "fr": "la perte",
+     "pl": "die Verluste",
+     "ex": "Die Firma hat einen Verlust gemacht.",
+     "exfr": "L'entreprise a fait une perte."
+    },
+    {
+     "de": "Strategie",
+     "art": "die",
+     "fr": "la stratégie",
+     "ex": "Wir brauchen eine neue Strategie.",
+     "exfr": "Nous avons besoin d'une nouvelle stratégie."
+    },
+    {
+     "de": "Budget",
+     "art": "das",
+     "fr": "le budget",
+     "ex": "Das Budget ist knapp.",
+     "exfr": "Le budget est serré."
+    },
+    {
+     "de": "Prognose",
+     "art": "die",
+     "fr": "la prévision",
+     "ex": "Die Prognose für nächstes Jahr ist positiv.",
+     "exfr": "La prévision pour l'année prochaine est positive."
+    },
+    {
+     "de": "erzielen",
+     "fr": "réaliser / obtenir",
+     "ex": "Wir haben ein gutes Ergebnis erzielt.",
+     "exfr": "Nous avons obtenu un bon résultat."
+    },
+    {
+     "de": "Quartal",
+     "art": "das",
+     "fr": "le trimestre",
+     "pl": "die Quartale",
+     "ex": "Im dritten Quartal war der Markt schwach.",
+     "exfr": "Au troisième trimestre, le marché était faible."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Unser Ziel ist es, den Umsatz um fünf Prozent zu steigern.",
+     "fr": "Notre objectif est d'augmenter le chiffre d'affaires de cinq pour cent."
+    },
+    {
+     "de": "Im letzten Quartal haben wir einen Gewinn erzielt.",
+     "fr": "Au dernier trimestre, nous avons réalisé un bénéfice."
+    },
+    {
+     "de": "Um Verluste zu vermeiden, ändern wir die Strategie.",
+     "fr": "Pour éviter des pertes, nous changeons de stratégie."
+    },
+    {
+     "de": "Das Budget für nächstes Jahr wird im Dezember festgelegt.",
+     "fr": "Le budget de l'année prochaine sera fixé en décembre."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Der Umsatz ist ___ zehn Prozent gestiegen.",
+     "answer": "um",
+     "options": [
+      "um",
+      "mit",
+      "von"
+     ],
+     "fr": "Le chiffre d'affaires a augmenté de dix pour cent.",
+     "why": "Écart : um."
+    },
+    {
+     "de": "Der Umsatz ist ___ fünf Millionen gestiegen.",
+     "answer": "auf",
+     "options": [
+      "auf",
+      "um",
+      "zu"
+     ],
+     "fr": "Le chiffre d'affaires est passé à cinq millions.",
+     "why": "Niveau atteint : auf."
+    },
+    {
+     "de": "Wir haben einen Gewinn ___.",
+     "answer": "erzielt",
+     "options": [
+      "erzielt",
+      "geerzielt",
+      "erzielen"
+     ],
+     "fr": "Nous avons réalisé un bénéfice.",
+     "why": "Préfixe er- : pas de ge-."
+    },
+    {
+     "de": "Unser Ziel ist es, mehr Kunden zu ___.",
+     "answer": "gewinnen",
+     "options": [
+      "gewinnen",
+      "gewonnen",
+      "gewinnt"
+     ],
+     "fr": "Notre objectif est de gagner plus de clients."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Les objectifs de l'année",
+  "context": "Réunion de planification de l'équipe.",
+  "lines": [
+   {
+    "who": "Herr Brunner",
+    "de": "Unser Ziel für nächstes Jahr ist es, zwanzig neue Mitglieder zu gewinnen.",
+    "fr": "Notre objectif pour l'année prochaine est de gagner vingt nouveaux membres."
+   },
+   {
+    "who": "Lea",
+    "de": "Das ist ambitioniert. Wie wollen wir das schaffen?",
+    "fr": "C'est ambitieux. Comment allons-nous y arriver ?"
+   },
+   {
+    "who": "Herr Brunner",
+    "de": "Wir müssen mehr Veranstaltungen organisieren, um bekannter zu werden.",
+    "fr": "Nous devons organiser plus d'événements pour être plus connus."
+   },
+   {
+    "who": "Thomas",
+    "de": "Ich schlage vor, auch LinkedIn stärker zu nutzen, damit wir mehr Vermögensverwalter erreichen.",
+    "fr": "Je propose aussi d'utiliser davantage LinkedIn, pour toucher plus de gérants de fortune."
+   },
+   {
+    "who": "Herr Brunner",
+    "de": "Gute Idee. Bereiten Sie bitte einen Plan vor.",
+    "fr": "Bonne idée. Préparez un plan, s'il vous plaît."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quel est l'objectif ?",
+    "options": [
+     "Gagner vingt nouveaux membres",
+     "Réduire les coûts de 20 %",
+     "Ouvrir un bureau à Zurich"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Comment le chef veut-il y arriver ?",
+    "options": [
+     "En organisant plus d'événements",
+     "En baissant les prix",
+     "En recrutant"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Que propose Thomas ?",
+    "options": [
+     "Utiliser davantage LinkedIn",
+     "Envoyer des e-mails",
+     "Faire de la publicité à la radio"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

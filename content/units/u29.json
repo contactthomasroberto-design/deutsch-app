@@ -1,0 +1,442 @@
+{
+ "id": "u29",
+ "level": "B1",
+ "title": "Rapports financiers",
+ "desc": "Le génitif, lire des chiffres",
+ "lessons": [
+  {
+   "id": "u29l1",
+   "title": "Le génitif",
+   "tip": {
+    "title": "des, der",
+    "body": "<p>Le génitif exprime l'appartenance : <span class=\"de\">die Rendite des Fonds</span> (le rendement du fonds), <span class=\"de\">die Entwicklung der Inflation</span>.</p><table><tr><th></th><th>génitif</th></tr><tr><td>masc. / neutre</td><td><b>des</b> Fonds, <b>des</b> Marktes (+ -s / -es)</td></tr><tr><td>fém.</td><td><b>der</b> Inflation</td></tr><tr><td>pluriel</td><td><b>der</b> Zinsen</td></tr></table><p>Prépositions + génitif, très fréquentes à l'écrit : <span class=\"de\">wegen, während, trotz, aufgrund, innerhalb</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "wegen",
+     "fr": "à cause de",
+     "ex": "Wegen des Streiks fährt kein Zug.",
+     "exfr": "À cause de la grève, aucun train ne circule."
+    },
+    {
+     "de": "während",
+     "fr": "pendant",
+     "ex": "Während der Besprechung bitte keine Handys.",
+     "exfr": "Pendant la réunion, pas de portables, s'il vous plaît."
+    },
+    {
+     "de": "trotz",
+     "fr": "malgré",
+     "ex": "Trotz des Regens gehen wir spazieren.",
+     "exfr": "Malgré la pluie, nous allons nous promener."
+    },
+    {
+     "de": "aufgrund",
+     "fr": "en raison de",
+     "ex": "Aufgrund der Inflation steigen die Preise.",
+     "exfr": "En raison de l'inflation, les prix augmentent."
+    },
+    {
+     "de": "innerhalb",
+     "fr": "dans un délai de / à l'intérieur de",
+     "ex": "Bitte antworten Sie innerhalb einer Woche.",
+     "exfr": "Veuillez répondre dans un délai d'une semaine."
+    },
+    {
+     "de": "Entwicklung",
+     "art": "die",
+     "fr": "l'évolution",
+     "pl": "die Entwicklungen",
+     "ex": "Die Entwicklung des Marktes ist positiv.",
+     "exfr": "L'évolution du marché est positive."
+    },
+    {
+     "de": "Inflation",
+     "art": "die",
+     "fr": "l'inflation",
+     "ex": "Die Inflation liegt bei zwei Prozent.",
+     "exfr": "L'inflation est de deux pour cent."
+    },
+    {
+     "de": "Zinssatz",
+     "art": "der",
+     "fr": "le taux d'intérêt",
+     "pl": "die Zinssätze",
+     "ex": "Der Zinssatz ist niedrig.",
+     "exfr": "Le taux d'intérêt est bas."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Die Performance des Fonds war im letzten Jahr gut.",
+     "fr": "La performance du fonds a été bonne l'année dernière."
+    },
+    {
+     "de": "Wegen der hohen Inflation steigen die Zinsen.",
+     "fr": "En raison de l'inflation élevée, les taux montent."
+    },
+    {
+     "de": "Trotz der Krise ist der Franken stabil geblieben.",
+     "fr": "Malgré la crise, le franc est resté stable."
+    },
+    {
+     "de": "Während des Quartals haben wir drei neue Kunden gewonnen.",
+     "fr": "Au cours du trimestre, nous avons gagné trois nouveaux clients."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Die Rendite ___ Fonds ist gut.",
+     "answer": "des",
+     "options": [
+      "des",
+      "der",
+      "dem"
+     ],
+     "fr": "Le rendement du fonds est bon.",
+     "why": "Génitif masculin : des."
+    },
+    {
+     "de": "Die Entwicklung ___ Inflation",
+     "answer": "der",
+     "options": [
+      "der",
+      "des",
+      "die"
+     ],
+     "fr": "l'évolution de l'inflation",
+     "why": "Génitif féminin : der."
+    },
+    {
+     "de": "Wegen ___ Regens bleibe ich zu Hause.",
+     "answer": "des",
+     "options": [
+      "des",
+      "dem",
+      "den"
+     ],
+     "fr": "À cause de la pluie, je reste à la maison."
+    },
+    {
+     "de": "Trotz ___ Krise",
+     "answer": "der",
+     "options": [
+      "der",
+      "die",
+      "des"
+     ],
+     "fr": "malgré la crise"
+    }
+   ]
+  },
+  {
+   "id": "u29l2",
+   "title": "Lire un rapport",
+   "tip": {
+    "title": "Le vocabulaire des résultats",
+    "body": "<p>En Suisse, le compte de résultat s'appelle <span class=\"de\">die Erfolgsrechnung</span> (en Allemagne : <span class=\"de\">die Gewinn- und Verlustrechnung</span>).</p><p><span class=\"de\">betragen</span> = s'élever à : <span class=\"de\">Der Gewinn beträgt 2 Millionen.</span></p><p><span class=\"de\">im Vergleich zum Vorjahr</span> = par rapport à l'année précédente.</p>"
+   },
+   "words": [
+    {
+     "de": "Bilanz",
+     "art": "die",
+     "fr": "le bilan",
+     "ex": "Die Bilanz ist solide.",
+     "exfr": "Le bilan est solide."
+    },
+    {
+     "de": "Erfolgsrechnung",
+     "art": "die",
+     "fr": "le compte de résultat",
+     "ex": "Die Erfolgsrechnung zeigt einen Gewinn.",
+     "exfr": "Le compte de résultat affiche un bénéfice."
+    },
+    {
+     "de": "Ergebnis",
+     "art": "das",
+     "fr": "le résultat",
+     "pl": "die Ergebnisse",
+     "ex": "Das Ergebnis ist besser als erwartet.",
+     "exfr": "Le résultat est meilleur que prévu."
+    },
+    {
+     "de": "Anstieg",
+     "art": "der",
+     "fr": "la hausse",
+     "ex": "Wir sehen einen Anstieg der Zinsen.",
+     "exfr": "Nous observons une hausse des taux."
+    },
+    {
+     "de": "Rückgang",
+     "art": "der",
+     "fr": "la baisse / le recul",
+     "ex": "Der Rückgang war stark.",
+     "exfr": "Le recul a été fort."
+    },
+    {
+     "de": "betragen",
+     "fr": "s'élever à",
+     "ex": "Der Gewinn beträgt zwei Millionen Franken.",
+     "exfr": "Le bénéfice s'élève à deux millions de francs."
+    },
+    {
+     "de": "im Vergleich zu",
+     "fr": "par rapport à",
+     "ex": "Im Vergleich zu Genf ist Zürich teurer.",
+     "exfr": "Par rapport à Genève, Zurich est plus chère."
+    },
+    {
+     "de": "Vorjahr",
+     "art": "das",
+     "fr": "l'année précédente",
+     "ex": "Das Vorjahr war schwierig.",
+     "exfr": "L'année précédente a été difficile."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Der Umsatz beträgt 12 Millionen Franken.",
+     "fr": "Le chiffre d'affaires s'élève à 12 millions de francs."
+    },
+    {
+     "de": "Im Vergleich zum Vorjahr ist der Gewinn um 8 Prozent gestiegen.",
+     "fr": "Par rapport à l'année précédente, le bénéfice a augmenté de 8 %."
+    },
+    {
+     "de": "Der Rückgang des Umsatzes liegt am schwachen Markt.",
+     "fr": "La baisse du chiffre d'affaires s'explique par la faiblesse du marché."
+    },
+    {
+     "de": "Das Ergebnis des dritten Quartals war positiv.",
+     "fr": "Le résultat du troisième trimestre a été positif."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Der Gewinn ___ zwei Millionen.",
+     "answer": "beträgt",
+     "options": [
+      "beträgt",
+      "betragt",
+      "betragen"
+     ],
+     "fr": "Le bénéfice s'élève à deux millions.",
+     "why": "a → ä : er beträgt."
+    },
+    {
+     "de": "im Vergleich ___ Vorjahr",
+     "answer": "zum",
+     "options": [
+      "zum",
+      "zur",
+      "vom"
+     ],
+     "fr": "par rapport à l'année précédente",
+     "why": "das Vorjahr → zum."
+    },
+    {
+     "de": "der Anstieg ___ Zinsen",
+     "answer": "der",
+     "options": [
+      "der",
+      "den",
+      "des"
+     ],
+     "fr": "la hausse des taux",
+     "why": "Génitif pluriel : der."
+    },
+    {
+     "de": "Der Umsatz ist ___ 5 Prozent gestiegen.",
+     "answer": "um",
+     "options": [
+      "um",
+      "auf",
+      "mit"
+     ],
+     "fr": "Le chiffre d'affaires a augmenté de 5 %."
+    }
+   ]
+  },
+  {
+   "id": "u29l3",
+   "title": "Les chiffres",
+   "tip": {
+    "title": "Dire les chiffres",
+    "body": "<p>La virgule décimale se dit <span class=\"de\">Komma</span> : 4,2 = <span class=\"de\">vier Komma zwei</span>.</p><p><span class=\"de\">eine Million</span>, <span class=\"de\">zwei Millionen</span> ; <span class=\"de\">eine Milliarde</span> = un milliard (attention : <span class=\"de\">Billion</span> = mille milliards).</p><p>En Suisse, on écrit souvent les milliers avec une apostrophe : 1'500'000.</p>"
+   },
+   "words": [
+    {
+     "de": "Prozent",
+     "art": "das",
+     "fr": "le pour cent",
+     "ex": "Zehn Prozent sind zu viel.",
+     "exfr": "Dix pour cent, c'est trop."
+    },
+    {
+     "de": "Prozentpunkt",
+     "art": "der",
+     "fr": "le point de pourcentage",
+     "pl": "die Prozentpunkte",
+     "ex": "Die Zinsen sind um einen Prozentpunkt gestiegen.",
+     "exfr": "Les taux ont augmenté d'un point."
+    },
+    {
+     "de": "Million",
+     "art": "die",
+     "fr": "le million",
+     "pl": "die Millionen",
+     "ex": "Das Projekt kostet eine Million.",
+     "exfr": "Le projet coûte un million."
+    },
+    {
+     "de": "Milliarde",
+     "art": "die",
+     "fr": "le milliard",
+     "pl": "die Milliarden",
+     "ex": "Die Firma ist eine Milliarde wert.",
+     "exfr": "L'entreprise vaut un milliard."
+    },
+    {
+     "de": "verdoppeln",
+     "fr": "doubler",
+     "ex": "Der Gewinn hat sich verdoppelt.",
+     "exfr": "Le bénéfice a doublé."
+    },
+    {
+     "de": "halbieren",
+     "fr": "diviser par deux",
+     "ex": "Wir haben die Kosten halbiert.",
+     "exfr": "Nous avons divisé les coûts par deux."
+    },
+    {
+     "de": "insgesamt",
+     "fr": "au total",
+     "ex": "Insgesamt haben wir 50 Kunden.",
+     "exfr": "Au total, nous avons 50 clients."
+    },
+    {
+     "de": "durchschnittlich",
+     "fr": "en moyenne",
+     "ex": "Durchschnittlich arbeite ich 42 Stunden pro Woche.",
+     "exfr": "En moyenne, je travaille 42 heures par semaine."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Die Firma verwaltet insgesamt 1,5 Milliarden Franken.",
+     "fr": "La société gère au total 1,5 milliard de francs."
+    },
+    {
+     "de": "Der Gewinn hat sich in drei Jahren verdoppelt.",
+     "fr": "Le bénéfice a doublé en trois ans."
+    },
+    {
+     "de": "Die durchschnittliche Rendite liegt bei 4,2 Prozent.",
+     "fr": "Le rendement moyen est de 4,2 %."
+    },
+    {
+     "de": "Die SNB hat den Leitzins um 0,25 Prozentpunkte gesenkt.",
+     "fr": "La BNS a baissé son taux directeur de 0,25 point."
+    }
+   ],
+   "drills": [
+    {
+     "de": "1 000 000 = eine ___",
+     "answer": "Million",
+     "options": [
+      "Million",
+      "Milliarde",
+      "Billion"
+     ]
+    },
+    {
+     "de": "Der Gewinn hat sich ___. (× 2)",
+     "answer": "verdoppelt",
+     "options": [
+      "verdoppelt",
+      "halbiert",
+      "gesenkt"
+     ]
+    },
+    {
+     "de": "4,2 = vier ___ zwei",
+     "answer": "Komma",
+     "options": [
+      "Komma",
+      "Punkt",
+      "und"
+     ]
+    },
+    {
+     "de": "Die Zinsen sind um 0,5 ___ gestiegen. (points)",
+     "answer": "Prozentpunkte",
+     "options": [
+      "Prozentpunkte",
+      "Prozente",
+      "Punkte"
+     ]
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Résultats trimestriels",
+  "context": "Une analyste présente les chiffres du trimestre.",
+  "lines": [
+   {
+    "who": "Frau Graf",
+    "de": "Im dritten Quartal betrug der Umsatz 4,2 Millionen Franken.",
+    "fr": "Au troisième trimestre, le chiffre d'affaires s'est élevé à 4,2 millions de francs."
+   },
+   {
+    "who": "Thomas",
+    "de": "Das ist ein Anstieg von sechs Prozent im Vergleich zum Vorjahr, oder?",
+    "fr": "C'est une hausse de six pour cent par rapport à l'année précédente, n'est-ce pas ?"
+   },
+   {
+    "who": "Frau Graf",
+    "de": "Genau. Trotz der schwachen Märkte haben wir neue Kunden gewonnen.",
+    "fr": "Exactement. Malgré la faiblesse des marchés, nous avons gagné de nouveaux clients."
+   },
+   {
+    "who": "Thomas",
+    "de": "Und wie hat sich der Gewinn entwickelt?",
+    "fr": "Et comment le bénéfice a-t-il évolué ?"
+   },
+   {
+    "who": "Frau Graf",
+    "de": "Wegen höherer Kosten ist der Gewinn leicht zurückgegangen.",
+    "fr": "En raison de coûts plus élevés, le bénéfice a légèrement reculé."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quel est le chiffre d'affaires du trimestre ?",
+    "options": [
+     "4,2 millions de francs",
+     "6 millions de francs",
+     "42 millions de francs"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Comment a évolué le chiffre d'affaires ?",
+    "options": [
+     "+6 % sur un an",
+     "-6 % sur un an",
+     "Stable"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Pourquoi le bénéfice a-t-il baissé ?",
+    "options": [
+     "Des coûts plus élevés",
+     "Moins de clients",
+     "La baisse des marchés"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

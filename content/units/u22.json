@@ -1,0 +1,442 @@
+{
+ "id": "u22",
+ "level": "A2",
+ "title": "Mon parcours",
+ "desc": "war, hatte, konnte : raconter son passé",
+ "lessons": [
+  {
+   "id": "u22l1",
+   "title": "J'étais, j'avais",
+   "tip": {
+    "title": "war et hatte",
+    "body": "<p>Pour <span class=\"de\">sein</span> et <span class=\"de\">haben</span>, on utilise surtout le <b>prétérit</b>, même à l'oral :</p><table><tr><th></th><th>sein</th><th>haben</th></tr><tr><td>ich</td><td>war</td><td>hatte</td></tr><tr><td>du</td><td>warst</td><td>hattest</td></tr><tr><td>er / sie</td><td>war</td><td>hatte</td></tr><tr><td>wir</td><td>waren</td><td>hatten</td></tr><tr><td>ihr</td><td>wart</td><td>hattet</td></tr><tr><td>sie / Sie</td><td>waren</td><td>hatten</td></tr></table><p><span class=\"de\">Gestern war ich müde.</span> est plus naturel que <span class=\"de\">Ich bin gestern müde gewesen.</span></p>"
+   },
+   "words": [
+    {
+     "de": "war",
+     "fr": "étais / était",
+     "ex": "Gestern war ich müde.",
+     "exfr": "Hier, j'étais fatigué."
+    },
+    {
+     "de": "hatte",
+     "fr": "avais / avait",
+     "ex": "Ich hatte keine Zeit.",
+     "exfr": "Je n'avais pas le temps."
+    },
+    {
+     "de": "damals",
+     "fr": "à l'époque",
+     "ex": "Damals war alles anders.",
+     "exfr": "À l'époque, tout était différent."
+    },
+    {
+     "de": "früher",
+     "fr": "avant / autrefois",
+     "ex": "Früher habe ich in Frankreich gewohnt.",
+     "exfr": "Avant, j'habitais en France."
+    },
+    {
+     "de": "letztes Jahr",
+     "fr": "l'année dernière",
+     "ex": "Letztes Jahr war ich in Japan.",
+     "exfr": "L'année dernière, j'étais au Japon."
+    },
+    {
+     "de": "vor zwei Jahren",
+     "fr": "il y a deux ans",
+     "ex": "Vor zwei Jahren habe ich angefangen.",
+     "exfr": "J'ai commencé il y a deux ans."
+    },
+    {
+     "de": "Anfang",
+     "art": "der",
+     "fr": "le début",
+     "ex": "Am Anfang war es schwer.",
+     "exfr": "Au début, c'était difficile."
+    },
+    {
+     "de": "Ende",
+     "art": "das",
+     "fr": "la fin",
+     "ex": "Das Ende des Films war traurig.",
+     "exfr": "La fin du film était triste."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Wo warst du gestern?",
+     "fr": "Où étais-tu hier ?"
+    },
+    {
+     "de": "Wir hatten ein gutes Jahr.",
+     "fr": "Nous avons eu une bonne année."
+    },
+    {
+     "de": "Früher war die Miete günstiger.",
+     "fr": "Avant, le loyer était moins cher."
+    },
+    {
+     "de": "Am Anfang hatte ich wenig Erfahrung.",
+     "fr": "Au début, j'avais peu d'expérience."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Gestern ___ ich krank.",
+     "answer": "war",
+     "options": [
+      "war",
+      "bin",
+      "wart"
+     ],
+     "fr": "Hier, j'étais malade."
+    },
+    {
+     "de": "Wo ___ du?",
+     "answer": "warst",
+     "options": [
+      "warst",
+      "war",
+      "wart"
+     ],
+     "fr": "Où étais-tu ?"
+    },
+    {
+     "de": "Wir ___ keine Zeit.",
+     "answer": "hatten",
+     "options": [
+      "hatten",
+      "hatte",
+      "hattet"
+     ],
+     "fr": "Nous n'avions pas le temps."
+    },
+    {
+     "de": "Er ___ viel Glück.",
+     "answer": "hatte",
+     "options": [
+      "hatte",
+      "hattet",
+      "hat"
+     ],
+     "fr": "Il a eu beaucoup de chance."
+    }
+   ]
+  },
+  {
+   "id": "u22l2",
+   "title": "Je pouvais, je devais",
+   "tip": {
+    "title": "Les modaux au prétérit",
+    "body": "<p>Les verbes de modalité aussi se racontent au prétérit, <b>sans tréma</b> :</p><table><tr><th>infinitif</th><th>prétérit (ich / er)</th></tr><tr><td>können</td><td>konnte</td></tr><tr><td>müssen</td><td>musste</td></tr><tr><td>wollen</td><td>wollte</td></tr><tr><td>dürfen</td><td>durfte</td></tr><tr><td>sollen</td><td>sollte</td></tr></table><p>Attention : avec tréma, <span class=\"de\">könnte, müsste, dürfte</span> sont des conditionnels (unité 24).</p>"
+   },
+   "words": [
+    {
+     "de": "konnte",
+     "fr": "pouvais / ai pu",
+     "ex": "Ich konnte nicht kommen.",
+     "exfr": "Je n'ai pas pu venir."
+    },
+    {
+     "de": "musste",
+     "fr": "devais / ai dû",
+     "ex": "Ich musste lange warten.",
+     "exfr": "J'ai dû attendre longtemps."
+    },
+    {
+     "de": "wollte",
+     "fr": "voulais",
+     "ex": "Als Kind wollte ich Pilot werden.",
+     "exfr": "Enfant, je voulais devenir pilote."
+    },
+    {
+     "de": "durfte",
+     "fr": "avais le droit",
+     "ex": "Früher durfte man im Zug rauchen.",
+     "exfr": "Avant, on avait le droit de fumer dans le train."
+    },
+    {
+     "de": "sollte",
+     "fr": "devais (consigne)",
+     "ex": "Ich sollte den Bericht schreiben.",
+     "exfr": "Je devais écrire le rapport."
+    },
+    {
+     "de": "Kindheit",
+     "art": "die",
+     "fr": "l'enfance",
+     "ex": "Meine Kindheit war schön.",
+     "exfr": "Mon enfance a été belle."
+    },
+    {
+     "de": "Traum",
+     "art": "der",
+     "fr": "le rêve",
+     "pl": "die Träume",
+     "ex": "Das ist mein Traum.",
+     "exfr": "C'est mon rêve."
+    },
+    {
+     "de": "Praktikum",
+     "art": "das",
+     "fr": "le stage",
+     "pl": "die Praktika",
+     "ex": "Mein Praktikum dauert zehn Monate.",
+     "exfr": "Mon stage dure dix mois."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich konnte gestern nicht kommen, weil ich arbeiten musste.",
+     "fr": "Je n'ai pas pu venir hier parce que je devais travailler."
+    },
+    {
+     "de": "Er wollte immer in der Finanzbranche arbeiten.",
+     "fr": "Il a toujours voulu travailler dans la finance."
+    },
+    {
+     "de": "Im Praktikum musste ich viele Berichte schreiben.",
+     "fr": "Pendant le stage, j'ai dû écrire beaucoup de rapports."
+    },
+    {
+     "de": "Als Kind durfte ich nicht viel fernsehen.",
+     "fr": "Enfant, je n'avais pas le droit de regarder beaucoup la télé."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich ___ gestern nicht kommen.",
+     "answer": "konnte",
+     "options": [
+      "konnte",
+      "könnte",
+      "kannte"
+     ],
+     "fr": "Je n'ai pas pu venir hier.",
+     "why": "Passé de können : konnte (sans tréma)."
+    },
+    {
+     "de": "Wir ___ lange warten.",
+     "answer": "mussten",
+     "options": [
+      "mussten",
+      "müssten",
+      "musste"
+     ],
+     "fr": "Nous avons dû attendre longtemps."
+    },
+    {
+     "de": "Er ___ Arzt werden.",
+     "answer": "wollte",
+     "options": [
+      "wollte",
+      "willte",
+      "wolltet"
+     ],
+     "fr": "Il voulait devenir médecin."
+    },
+    {
+     "de": "Früher ___ man hier parken.",
+     "answer": "durfte",
+     "options": [
+      "durfte",
+      "dürfte",
+      "darfte"
+     ],
+     "fr": "Avant, on avait le droit de se garer ici."
+    }
+   ]
+  },
+  {
+   "id": "u22l3",
+   "title": "Mon parcours",
+   "tip": {
+    "title": "Raconter son CV",
+    "body": "<p>On mélange naturellement Perfekt et prétérit : <span class=\"de\">Ich bin in Frankreich aufgewachsen. Danach habe ich studiert. Am Anfang war es schwer.</span></p><p>Être né : <span class=\"de\">Ich bin … geboren</span> (toujours avec sein).</p><p>Être responsable de : <span class=\"de\">Ich bin für … zuständig.</span></p>"
+   },
+   "words": [
+    {
+     "de": "geboren",
+     "fr": "né",
+     "ex": "Sie ist in Bern geboren.",
+     "exfr": "Elle est née à Berne."
+    },
+    {
+     "de": "aufwachsen",
+     "fr": "grandir",
+     "ex": "Ich bin in Südfrankreich aufgewachsen.",
+     "exfr": "J'ai grandi dans le sud de la France."
+    },
+    {
+     "de": "Abschluss",
+     "art": "der",
+     "fr": "le diplôme",
+     "pl": "die Abschlüsse",
+     "ex": "Nach dem Abschluss suche ich eine Stelle.",
+     "exfr": "Après le diplôme, je cherche un poste."
+    },
+    {
+     "de": "Studium",
+     "art": "das",
+     "fr": "les études",
+     "ex": "Das Studium dauert fünf Jahre.",
+     "exfr": "Les études durent cinq ans."
+    },
+    {
+     "de": "Berufserfahrung",
+     "art": "die",
+     "fr": "l'expérience professionnelle",
+     "ex": "Ich habe drei Jahre Berufserfahrung.",
+     "exfr": "J'ai trois ans d'expérience professionnelle."
+    },
+    {
+     "de": "zuständig",
+     "fr": "responsable (de)",
+     "ex": "Ich bin für die Berichte zuständig.",
+     "exfr": "Je suis responsable des rapports."
+    },
+    {
+     "de": "umziehen",
+     "fr": "déménager",
+     "ex": "Wir ziehen nächsten Monat um.",
+     "exfr": "Nous déménageons le mois prochain."
+    },
+    {
+     "de": "Branche",
+     "art": "die",
+     "fr": "le secteur",
+     "ex": "Die Branche wächst schnell.",
+     "exfr": "Le secteur croît rapidement."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich bin in Frankreich aufgewachsen und wohne jetzt in Lausanne.",
+     "fr": "J'ai grandi en France et j'habite maintenant à Lausanne."
+    },
+    {
+     "de": "Nach dem Studium bin ich in die Schweiz umgezogen.",
+     "fr": "Après mes études, j'ai déménagé en Suisse."
+    },
+    {
+     "de": "Im Praktikum war ich für die Fondsanalyse zuständig.",
+     "fr": "Pendant mon stage, j'étais responsable de l'analyse de fonds."
+    },
+    {
+     "de": "Ich habe Berufserfahrung in der Vermögensverwaltung.",
+     "fr": "J'ai de l'expérience professionnelle dans la gestion de fortune."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich ___ in Lyon geboren.",
+     "answer": "bin",
+     "options": [
+      "bin",
+      "habe",
+      "ist"
+     ],
+     "fr": "Je suis né à Lyon."
+    },
+    {
+     "de": "Er ist in Frankreich ___.",
+     "answer": "aufgewachsen",
+     "options": [
+      "aufgewachsen",
+      "aufgewachst",
+      "geaufwachsen"
+     ],
+     "fr": "Il a grandi en France.",
+     "why": "Séparable : auf-ge-wachsen."
+    },
+    {
+     "de": "Ich bin ___ die Analyse zuständig.",
+     "answer": "für",
+     "options": [
+      "für",
+      "von",
+      "mit"
+     ],
+     "fr": "Je suis responsable de l'analyse."
+    },
+    {
+     "de": "Wir sind nach Zürich ___.",
+     "answer": "umgezogen",
+     "options": [
+      "umgezogen",
+      "geumzieht",
+      "umgeziehen"
+     ],
+     "fr": "Nous avons déménagé à Zurich.",
+     "why": "umziehen → umgezogen, avec sein."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Un apéro réseau",
+  "context": "Lors d'un apéro professionnel, une gérante interroge Thomas sur son parcours.",
+  "lines": [
+   {
+    "who": "Frau Steiner",
+    "de": "Und was haben Sie vorher gemacht?",
+    "fr": "Et qu'avez-vous fait avant ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Ich bin in Frankreich aufgewachsen und habe dort Finanzen studiert.",
+    "fr": "J'ai grandi en France et j'y ai étudié la finance."
+   },
+   {
+    "who": "Frau Steiner",
+    "de": "Und warum sind Sie in die Schweiz gekommen?",
+    "fr": "Et pourquoi êtes-vous venu en Suisse ?"
+   },
+   {
+    "who": "Thomas",
+    "de": "Ich wollte internationale Erfahrung sammeln. Am Anfang war es nicht leicht, weil ich kein Deutsch konnte.",
+    "fr": "Je voulais acquérir une expérience internationale. Au début, ce n'était pas facile, parce que je ne parlais pas allemand."
+   },
+   {
+    "who": "Frau Steiner",
+    "de": "Ihr Deutsch ist aber schon gut!",
+    "fr": "Votre allemand est pourtant déjà bon !"
+   },
+   {
+    "who": "Thomas",
+    "de": "Danke! Ich lerne jeden Tag.",
+    "fr": "Merci ! J'apprends tous les jours."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Où Thomas a-t-il grandi ?",
+    "options": [
+     "En France",
+     "En Suisse",
+     "En Allemagne"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Pourquoi est-il venu en Suisse ?",
+    "options": [
+     "Pour une expérience internationale",
+     "Pour sa famille",
+     "Pour le ski"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Qu'est-ce qui était difficile au début ?",
+    "options": [
+     "Il ne parlait pas allemand",
+     "Trouver un logement",
+     "Le travail"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}
