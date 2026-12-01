@@ -1,0 +1,76 @@
+{
+ "units": [
+  {
+   "id": "u01",
+   "file": "u01.json",
+   "level": "A1",
+   "title": "Premiers mots"
+  },
+  {
+   "id": "u02",
+   "file": "u02.json",
+   "level": "A1",
+   "title": "Se présenter"
+  },
+  {
+   "id": "u03",
+   "file": "u03.json",
+   "level": "A1",
+   "title": "Les nombres"
+  },
+  {
+   "id": "u04",
+   "file": "u04.json",
+   "level": "A1",
+   "title": "der, die, das"
+  },
+  {
+   "id": "u05",
+   "file": "u05.json",
+   "level": "A1",
+   "title": "Au café"
+  },
+  {
+   "id": "u06",
+   "file": "u06.json",
+   "level": "A1",
+   "title": "Les verbes"
+  },
+  {
+   "id": "u07",
+   "file": "u07.json",
+   "level": "A1",
+   "title": "Au travail"
+  },
+  {
+   "id": "u08",
+   "file": "u08.json",
+   "level": "A1",
+   "title": "Les gens"
+  },
+  {
+   "id": "u09",
+   "file": "u09.json",
+   "level": "A1",
+   "title": "Le temps qui passe"
+  },
+  {
+   "id": "u10",
+   "file": "u10.json",
+   "level": "A1",
+   "title": "Se déplacer"
+  },
+  {
+   "id": "u11",
+   "file": "u11.json",
+   "level": "A1",
+   "title": "Achats et accusatif"
+  },
+  {
+   "id": "u12",
+   "file": "u12.json",
+   "level": "A1",
+   "title": "Premiers mots de finance"
+  }
+ ]
+}

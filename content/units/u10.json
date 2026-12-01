@@ -1,0 +1,265 @@
+{
+ "id": "u10",
+ "level": "A1",
+ "title": "Se déplacer",
+ "desc": "Gare, directions, lieux",
+ "lessons": [
+  {
+   "id": "u10l1",
+   "title": "À la gare",
+   "tip": {
+    "title": "nach + ville",
+    "body": "<p>Pour aller dans une ville ou un pays sans article : <span class=\"de\">nach</span>. <span class=\"de\">Der Zug nach Bern.</span></p><p>En Suisse, l'<span class=\"de\">Halbtax</span> est l'abonnement demi-tarif des CFF (<span class=\"de\">SBB</span> en allemand).</p>"
+   },
+   "words": [
+    {
+     "de": "Zug",
+     "art": "der",
+     "fr": "le train",
+     "pl": "die Züge"
+    },
+    {
+     "de": "Bahnhof",
+     "art": "der",
+     "fr": "la gare",
+     "pl": "die Bahnhöfe"
+    },
+    {
+     "de": "Gleis",
+     "art": "das",
+     "fr": "la voie"
+    },
+    {
+     "de": "Fahrkarte",
+     "art": "die",
+     "fr": "le billet"
+    },
+    {
+     "de": "Halbtax",
+     "art": "das",
+     "fr": "l'abonnement demi-tarif"
+    },
+    {
+     "de": "abfahren",
+     "fr": "partir"
+    },
+    {
+     "de": "ankommen",
+     "fr": "arriver"
+    },
+    {
+     "de": "umsteigen",
+     "fr": "changer (de train)"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Der Zug nach Zürich fährt auf Gleis sieben ab.",
+     "fr": "Le train pour Zurich part de la voie sept."
+    },
+    {
+     "de": "Ich brauche eine Fahrkarte nach Bern.",
+     "fr": "J'ai besoin d'un billet pour Berne."
+    },
+    {
+     "de": "Wir müssen in Bern umsteigen.",
+     "fr": "Nous devons changer à Berne."
+    },
+    {
+     "de": "Wann kommt der Zug an?",
+     "fr": "Quand le train arrive-t-il ?"
+    }
+   ]
+  },
+  {
+   "id": "u10l2",
+   "title": "Demander son chemin",
+   "tip": {
+    "title": "L'impératif poli",
+    "body": "<p>Pour donner une indication poliment, on inverse verbe et <span class=\"de\">Sie</span> : <span class=\"de\">Gehen Sie geradeaus!</span> (Allez tout droit !)</p>"
+   },
+   "words": [
+    {
+     "de": "links",
+     "fr": "à gauche"
+    },
+    {
+     "de": "rechts",
+     "fr": "à droite"
+    },
+    {
+     "de": "geradeaus",
+     "fr": "tout droit"
+    },
+    {
+     "de": "Straße",
+     "art": "die",
+     "fr": "la rue"
+    },
+    {
+     "de": "Ecke",
+     "art": "die",
+     "fr": "le coin"
+    },
+    {
+     "de": "weit",
+     "fr": "loin"
+    },
+    {
+     "de": "in der Nähe",
+     "fr": "à proximité"
+    },
+    {
+     "de": "wo",
+     "fr": "où"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Entschuldigung, wo ist der Bahnhof?",
+     "fr": "Excusez-moi, où est la gare ?"
+    },
+    {
+     "de": "Gehen Sie geradeaus und dann links.",
+     "fr": "Allez tout droit puis à gauche."
+    },
+    {
+     "de": "Ist das weit?",
+     "fr": "Est-ce loin ?"
+    },
+    {
+     "de": "Die Bank ist an der Ecke.",
+     "fr": "La banque est au coin."
+    }
+   ]
+  },
+  {
+   "id": "u10l3",
+   "title": "En ville",
+   "tip": {
+    "title": "zum, zur et es gibt",
+    "body": "<p>Pour aller vers un lieu : <span class=\"de\">zu</span>, qui se contracte : <span class=\"de\">zu dem → zum</span> (masc./neutre), <span class=\"de\">zu der → zur</span> (fém.).</p><p><span class=\"de\">Ich gehe zur Bank. Der Bus fährt zum Flughafen.</span></p><p><span class=\"de\">Es gibt…</span> = il y a…</p>"
+   },
+   "words": [
+    {
+     "de": "Bank",
+     "art": "die",
+     "fr": "la banque",
+     "pl": "die Banken"
+    },
+    {
+     "de": "Post",
+     "art": "die",
+     "fr": "la poste"
+    },
+    {
+     "de": "Supermarkt",
+     "art": "der",
+     "fr": "le supermarché"
+    },
+    {
+     "de": "Apotheke",
+     "art": "die",
+     "fr": "la pharmacie"
+    },
+    {
+     "de": "Hotel",
+     "art": "das",
+     "fr": "l'hôtel"
+    },
+    {
+     "de": "Flughafen",
+     "art": "der",
+     "fr": "l'aéroport"
+    },
+    {
+     "de": "Haltestelle",
+     "art": "die",
+     "fr": "l'arrêt (bus, tram)"
+    },
+    {
+     "de": "es gibt",
+     "fr": "il y a"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Gibt es hier eine Apotheke?",
+     "fr": "Y a-t-il une pharmacie ici ?"
+    },
+    {
+     "de": "Ich gehe zur Bank.",
+     "fr": "Je vais à la banque."
+    },
+    {
+     "de": "Der Bus fährt zum Flughafen.",
+     "fr": "Le bus va à l'aéroport."
+    },
+    {
+     "de": "Die Haltestelle ist in der Nähe.",
+     "fr": "L'arrêt est à proximité."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Perdu à Zurich",
+  "context": "Thomas sort de la gare et cherche une banque.",
+  "lines": [
+   {
+    "de": "Entschuldigung, gibt es hier eine Bank?",
+    "fr": "Excusez-moi, y a-t-il une banque par ici ?",
+    "who": "Thomas"
+   },
+   {
+    "de": "Ja, an der Bahnhofstraße. Das ist nicht weit.",
+    "fr": "Oui, sur la Bahnhofstrasse. Ce n'est pas loin.",
+    "who": "Passantin"
+   },
+   {
+    "de": "Wie komme ich dahin?",
+    "fr": "Comment j'y vais ?",
+    "who": "Thomas"
+   },
+   {
+    "de": "Gehen Sie geradeaus und dann rechts. Die Bank ist an der Ecke.",
+    "fr": "Allez tout droit puis à droite. La banque est au coin.",
+    "who": "Passantin"
+   },
+   {
+    "de": "Vielen Dank!",
+    "fr": "Merci beaucoup !",
+    "who": "Thomas"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Que cherche Thomas ?",
+    "options": [
+     "Une banque",
+     "Une pharmacie",
+     "L'aéroport"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Est-ce loin ?",
+    "options": [
+     "Non",
+     "Oui, très loin",
+     "Il faut prendre le bus"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quel est le chemin ?",
+    "options": [
+     "Tout droit puis à droite",
+     "À gauche puis tout droit",
+     "Tout droit puis à gauche"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

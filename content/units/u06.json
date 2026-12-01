@@ -1,0 +1,269 @@
+{
+ "id": "u06",
+ "level": "A1",
+ "title": "Les verbes",
+ "desc": "Conjuguer au présent",
+ "lessons": [
+  {
+   "id": "u06l1",
+   "title": "Verbes réguliers",
+   "tip": {
+    "title": "Les terminaisons du présent",
+    "body": "<p>On enlève <b>-en</b> de l'infinitif et on ajoute :</p><table><tr><th></th><th>lernen</th><th>arbeiten</th></tr><tr><td>ich</td><td>lern<b>e</b></td><td>arbeit<b>e</b></td></tr><tr><td>du</td><td>lern<b>st</b></td><td>arbeit<b>est</b></td></tr><tr><td>er / sie</td><td>lern<b>t</b></td><td>arbeit<b>et</b></td></tr><tr><td>wir</td><td>lern<b>en</b></td><td>arbeit<b>en</b></td></tr><tr><td>ihr</td><td>lern<b>t</b></td><td>arbeit<b>et</b></td></tr><tr><td>sie / Sie</td><td>lern<b>en</b></td><td>arbeit<b>en</b></td></tr></table><p>Quand le radical finit par -t ou -d, on ajoute un <b>e</b> pour pouvoir prononcer.</p>"
+   },
+   "words": [
+    {
+     "de": "arbeiten",
+     "fr": "travailler"
+    },
+    {
+     "de": "lernen",
+     "fr": "apprendre"
+    },
+    {
+     "de": "machen",
+     "fr": "faire"
+    },
+    {
+     "de": "spielen",
+     "fr": "jouer"
+    },
+    {
+     "de": "kaufen",
+     "fr": "acheter"
+    },
+    {
+     "de": "brauchen",
+     "fr": "avoir besoin de"
+    },
+    {
+     "de": "Deutsch",
+     "fr": "l'allemand (langue)"
+    },
+    {
+     "de": "heute",
+     "fr": "aujourd'hui"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich lerne Deutsch.",
+     "fr": "J'apprends l'allemand."
+    },
+    {
+     "de": "Was machst du heute?",
+     "fr": "Que fais-tu aujourd'hui ?"
+    },
+    {
+     "de": "Sie arbeitet in Zürich.",
+     "fr": "Elle travaille à Zurich."
+    },
+    {
+     "de": "Wir brauchen einen Computer.",
+     "fr": "Nous avons besoin d'un ordinateur."
+    }
+   ]
+  },
+  {
+   "id": "u06l2",
+   "title": "haben (avoir)",
+   "tip": {
+    "title": "haben",
+    "body": "<table><tr><th></th><th>haben</th></tr><tr><td>ich</td><td>habe</td></tr><tr><td>du</td><td>hast</td></tr><tr><td>er / sie</td><td>hat</td></tr><tr><td>wir</td><td>haben</td></tr><tr><td>ihr</td><td>habt</td></tr><tr><td>sie / Sie</td><td>haben</td></tr></table><p><span class=\"de\">der Termin</span> (rendez-vous, échéance) est un des mots les plus fréquents au bureau.</p>"
+   },
+   "words": [
+    {
+     "de": "haben",
+     "fr": "avoir"
+    },
+    {
+     "de": "ich habe",
+     "fr": "j'ai"
+    },
+    {
+     "de": "du hast",
+     "fr": "tu as"
+    },
+    {
+     "de": "er hat",
+     "fr": "il a"
+    },
+    {
+     "de": "Zeit",
+     "art": "die",
+     "fr": "le temps"
+    },
+    {
+     "de": "Frage",
+     "art": "die",
+     "fr": "la question",
+     "pl": "die Fragen"
+    },
+    {
+     "de": "Termin",
+     "art": "der",
+     "fr": "le rendez-vous",
+     "pl": "die Termine"
+    },
+    {
+     "de": "Idee",
+     "art": "die",
+     "fr": "l'idée"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Hast du heute Zeit?",
+     "fr": "As-tu le temps aujourd'hui ?"
+    },
+    {
+     "de": "Ich habe eine Frage.",
+     "fr": "J'ai une question."
+    },
+    {
+     "de": "Er hat um zehn Uhr einen Termin.",
+     "fr": "Il a un rendez-vous à dix heures."
+    },
+    {
+     "de": "Das ist eine gute Idee!",
+     "fr": "C'est une bonne idée !"
+    }
+   ]
+  },
+  {
+   "id": "u06l3",
+   "title": "Verbes qui changent",
+   "tip": {
+    "title": "Changement de voyelle à du / er",
+    "body": "<p>Certains verbes changent de voyelle à <b>du</b> et <b>er/sie</b> seulement :</p><table><tr><th>infinitif</th><th>du</th><th>er</th></tr><tr><td>sprechen</td><td>sprichst</td><td>spricht</td></tr><tr><td>lesen</td><td>liest</td><td>liest</td></tr><tr><td>nehmen</td><td>nimmst</td><td>nimmt</td></tr><tr><td>fahren</td><td>fährst</td><td>fährt</td></tr><tr><td>schlafen</td><td>schläfst</td><td>schläft</td></tr></table><p><span class=\"de\">fahren</span> = aller avec un véhicule (train, voiture).</p>"
+   },
+   "words": [
+    {
+     "de": "sprechen",
+     "fr": "parler"
+    },
+    {
+     "de": "sehen",
+     "fr": "voir"
+    },
+    {
+     "de": "lesen",
+     "fr": "lire"
+    },
+    {
+     "de": "fahren",
+     "fr": "aller (en véhicule)"
+    },
+    {
+     "de": "nehmen",
+     "fr": "prendre"
+    },
+    {
+     "de": "schlafen",
+     "fr": "dormir"
+    },
+    {
+     "de": "oft",
+     "fr": "souvent"
+    },
+    {
+     "de": "Zeitung",
+     "art": "die",
+     "fr": "le journal"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Sprichst du Deutsch?",
+     "fr": "Parles-tu allemand ?"
+    },
+    {
+     "de": "Er liest die Zeitung.",
+     "fr": "Il lit le journal."
+    },
+    {
+     "de": "Ich fahre oft nach Zürich.",
+     "fr": "Je vais souvent à Zurich."
+    },
+    {
+     "de": "Sie nimmt den Zug.",
+     "fr": "Elle prend le train."
+    }
+   ],
+   "pairs": [
+    {
+     "words": [
+      "Stadt",
+      "Staat"
+     ],
+     "hint": "a court (Stadt, la ville) contre a long (Staat, l'État)."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Dans le train",
+  "context": "Thomas parle avec une voisine dans le train Lausanne–Zurich.",
+  "lines": [
+   {
+    "de": "Fahren Sie oft nach Zürich?",
+    "fr": "Allez-vous souvent à Zurich ?",
+    "who": "Frau Graf"
+   },
+   {
+    "de": "Ja, ich arbeite dort zwei Tage pro Woche.",
+    "fr": "Oui, j'y travaille deux jours par semaine.",
+    "who": "Thomas"
+   },
+   {
+    "de": "Sprechen Sie Deutsch?",
+    "fr": "Parlez-vous allemand ?",
+    "who": "Frau Graf"
+   },
+   {
+    "de": "Ein bisschen. Ich lerne jeden Tag.",
+    "fr": "Un peu. J'apprends tous les jours.",
+    "who": "Thomas"
+   },
+   {
+    "de": "Sehr gut! Lesen Sie auch die Zeitung auf Deutsch?",
+    "fr": "Très bien ! Lisez-vous aussi le journal en allemand ?",
+    "who": "Frau Graf"
+   },
+   {
+    "de": "Noch nicht, aber das ist eine gute Idee.",
+    "fr": "Pas encore, mais c'est une bonne idée.",
+    "who": "Thomas"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Combien de jours Thomas travaille-t-il à Zurich ?",
+    "options": [
+     "Deux jours par semaine",
+     "Tous les jours",
+     "Un jour par mois"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "À quelle fréquence apprend-il l'allemand ?",
+    "options": [
+     "Tous les jours",
+     "Le week-end",
+     "Jamais"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lit-il déjà le journal en allemand ?",
+    "options": [
+     "Pas encore",
+     "Oui, chaque jour",
+     "Oui, le week-end"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

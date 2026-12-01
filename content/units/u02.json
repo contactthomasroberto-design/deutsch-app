@@ -1,0 +1,278 @@
+{
+ "id": "u02",
+ "level": "A1",
+ "title": "Se présenter",
+ "desc": "Nom, origine, métier",
+ "lessons": [
+  {
+   "id": "u02l1",
+   "title": "Je m'appelle…",
+   "tip": {
+    "title": "Le verbe heißen (s'appeler)",
+    "body": "<table><tr><th></th><th>heißen</th></tr><tr><td>ich</td><td>heiße</td></tr><tr><td>du</td><td>heißt</td></tr><tr><td>er / sie</td><td>heißt</td></tr><tr><td>wir</td><td>heißen</td></tr><tr><td>ihr</td><td>heißt</td></tr><tr><td>sie / Sie</td><td>heißen</td></tr></table><p>Le <span class=\"de\">ß</span> se prononce comme « ss ».</p>"
+   },
+   "words": [
+    {
+     "de": "ich",
+     "fr": "je"
+    },
+    {
+     "de": "du",
+     "fr": "tu"
+    },
+    {
+     "de": "Sie",
+     "fr": "vous (politesse)"
+    },
+    {
+     "de": "heißen",
+     "fr": "s'appeler"
+    },
+    {
+     "de": "Ich heiße",
+     "fr": "Je m'appelle"
+    },
+    {
+     "de": "Wie heißt du?",
+     "fr": "Comment tu t'appelles ?"
+    },
+    {
+     "de": "Name",
+     "art": "der",
+     "fr": "le nom",
+     "pl": "die Namen"
+    },
+    {
+     "de": "Freut mich!",
+     "fr": "Enchanté !"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich heiße Thomas.",
+     "fr": "Je m'appelle Thomas."
+    },
+    {
+     "de": "Wie heißen Sie?",
+     "fr": "Comment vous appelez-vous ?"
+    },
+    {
+     "de": "Mein Name ist Anna Keller.",
+     "fr": "Mon nom est Anna Keller."
+    },
+    {
+     "de": "Freut mich, Herr Weber!",
+     "fr": "Enchanté, Monsieur Weber !"
+    }
+   ],
+   "pairs": [
+    {
+     "words": [
+      "Kirche",
+      "Kirsche"
+     ],
+     "hint": "ch (après i, e) : souffle léger comme un chat qui crache ; sch = « ch » français."
+    }
+   ]
+  },
+  {
+   "id": "u02l2",
+   "title": "D'où viens-tu ?",
+   "tip": {
+    "title": "Pays avec ou sans article",
+    "body": "<p>La plupart des pays n'ont pas d'article : <span class=\"de\">aus Frankreich</span>, <span class=\"de\">in Deutschland</span>.</p><p>Quelques-uns en ont un, dont la Suisse : <span class=\"de\">die Schweiz</span> → <span class=\"de\">aus der Schweiz</span>, <span class=\"de\">in der Schweiz</span>.</p><p><span class=\"de\">aus</span> = provenance, <span class=\"de\">in</span> = où l'on est.</p>"
+   },
+   "words": [
+    {
+     "de": "kommen",
+     "fr": "venir"
+    },
+    {
+     "de": "aus",
+     "fr": "de (provenance)"
+    },
+    {
+     "de": "Frankreich",
+     "fr": "la France"
+    },
+    {
+     "de": "Schweiz",
+     "art": "die",
+     "fr": "la Suisse"
+    },
+    {
+     "de": "Deutschland",
+     "fr": "l'Allemagne"
+    },
+    {
+     "de": "wohnen",
+     "fr": "habiter"
+    },
+    {
+     "de": "woher",
+     "fr": "d'où"
+    },
+    {
+     "de": "Stadt",
+     "art": "die",
+     "fr": "la ville",
+     "pl": "die Städte"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich komme aus Frankreich.",
+     "fr": "Je viens de France."
+    },
+    {
+     "de": "Ich wohne in Lausanne.",
+     "fr": "J'habite à Lausanne."
+    },
+    {
+     "de": "Woher kommen Sie?",
+     "fr": "D'où venez-vous ?"
+    },
+    {
+     "de": "Wir wohnen in der Schweiz.",
+     "fr": "Nous habitons en Suisse."
+    },
+    {
+     "de": "Zürich ist eine schöne Stadt.",
+     "fr": "Zurich est une belle ville."
+    }
+   ]
+  },
+  {
+   "id": "u02l3",
+   "title": "Le verbe sein (être)",
+   "tip": {
+    "title": "sein, le verbe le plus utile",
+    "body": "<table><tr><th></th><th>sein</th></tr><tr><td>ich</td><td>bin</td></tr><tr><td>du</td><td>bist</td></tr><tr><td>er / sie / es</td><td>ist</td></tr><tr><td>wir</td><td>sind</td></tr><tr><td>ihr</td><td>seid</td></tr><tr><td>sie / Sie</td><td>sind</td></tr></table><p>Pour un métier, pas d'article : <span class=\"de\">Ich bin Praktikant.</span> (Je suis stagiaire.)</p>"
+   },
+   "words": [
+    {
+     "de": "sein",
+     "fr": "être"
+    },
+    {
+     "de": "ich bin",
+     "fr": "je suis"
+    },
+    {
+     "de": "du bist",
+     "fr": "tu es"
+    },
+    {
+     "de": "er ist",
+     "fr": "il est"
+    },
+    {
+     "de": "wir sind",
+     "fr": "nous sommes"
+    },
+    {
+     "de": "Praktikant",
+     "art": "der",
+     "fr": "le stagiaire",
+     "pl": "die Praktikanten"
+    },
+    {
+     "de": "Student",
+     "art": "der",
+     "fr": "l'étudiant",
+     "pl": "die Studenten"
+    },
+    {
+     "de": "Kollege",
+     "art": "der",
+     "fr": "le collègue",
+     "pl": "die Kollegen"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich bin Praktikant in Genf.",
+     "fr": "Je suis stagiaire à Genève."
+    },
+    {
+     "de": "Bist du Student?",
+     "fr": "Es-tu étudiant ?"
+    },
+    {
+     "de": "Er ist aus Zürich.",
+     "fr": "Il est de Zurich."
+    },
+    {
+     "de": "Wir sind Kollegen.",
+     "fr": "Nous sommes collègues."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Faire connaissance",
+  "context": "À la machine à café, Thomas se présente à un nouveau collègue.",
+  "lines": [
+   {
+    "de": "Hallo, ich bin Marco. Und du?",
+    "fr": "Salut, je suis Marco. Et toi ?",
+    "who": "Marco"
+   },
+   {
+    "de": "Ich heiße Thomas. Freut mich!",
+    "fr": "Je m'appelle Thomas. Enchanté !",
+    "who": "Thomas"
+   },
+   {
+    "de": "Woher kommst du?",
+    "fr": "D'où viens-tu ?",
+    "who": "Marco"
+   },
+   {
+    "de": "Ich komme aus Frankreich, aber ich wohne in Lausanne.",
+    "fr": "Je viens de France, mais j'habite à Lausanne.",
+    "who": "Thomas"
+   },
+   {
+    "de": "Ah, schön! Bist du Student?",
+    "fr": "Ah, super ! Tu es étudiant ?",
+    "who": "Marco"
+   },
+   {
+    "de": "Ja, und ich bin Praktikant hier.",
+    "fr": "Oui, et je suis stagiaire ici.",
+    "who": "Thomas"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Où habite Thomas ?",
+    "options": [
+     "À Lausanne",
+     "En France",
+     "À Zurich"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quelle est la situation de Thomas ?",
+    "options": [
+     "Étudiant et stagiaire",
+     "Chef d'équipe",
+     "Client"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Marco et Thomas se disent…",
+    "options": [
+     "du",
+     "Sie",
+     "on ne sait pas"
+    ],
+    "answer": 0,
+    "explain": "Marco dit « Und du? » et « Bist du… » : ils se tutoient."
+   }
+  ]
+ }
+}

@@ -1,0 +1,731 @@
+'use strict';
+/* Deutsch — app d'apprentissage de l'allemand.
+   Principes appliqués (voir METHODE.md) :
+   - pratique de récupération (on teste plutôt qu'on relit), reconnaissance → rappel actif
+   - répétition espacée avec l'algorithme FSRS (paramètres par défaut, rétention cible 90 %)
+   - récupérations répétées et espacées dans la leçon, erreurs reposées en fin de leçon
+   - entrelacement : anciens mots mêlés aux nouvelles leçons
+   - input (dialogues), output (construire, écrire, parler), fluidité (sprint chronométré)
+   - écoute avec plusieurs voix (entraînement phonétique à haute variabilité), paires minimales
+*/
+
+const app = document.getElementById('app');
+const KEY = 'deutsch-v1';
+const APP_VERSION = '1.0.0';
+
+/* ---------- utilitaires ---------- */
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const sample = (a, n) => shuffle(a).slice(0, n);
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const chunk = (a, n) => { const r = []; for (let i = 0; i < a.length; i += n) r.push(a.slice(i, i + n)); return r; };
+function ymd(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+const today = () => ymd(new Date());
+function addDays(s, n) { const [y, m, d] = s.split('-').map(Number); return ymd(new Date(y, m - 1, d + n)); }
+function daysBetween(a, b) { const [y1, m1, d1] = a.split('-').map(Number), [y2, m2, d2] = b.split('-').map(Number); return Math.round((Date.UTC(y2, m2 - 1, d2) - Date.UTC(y1, m1 - 1, d1)) / 864e5); }
+const wkey = w => (w.art ? w.art + ' ' : '') + w.de;
+
+function norm(s) {
+  return String(s).toLowerCase().replace(/ß/g, 'ss').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue')
+    .replace(/[’']/g, '').replace(/[.,!?;:«»"„“()–—…]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function lev(a, b) {
+  const m = a.length, n = b.length; if (!m) return n; if (!n) return m;
+  let prev = Array.from({length: n + 1}, (_, i) => i);
+  for (let i = 1; i <= m; i++) { const cur = [i]; for (let j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = cur; }
+  return prev[n];
+}
+const tokensOf = s => String(s).replace(/[.,!?;:«»"„“…]/g, ' ').split(/\s+/).filter(Boolean);
+
+/* ---------- état ---------- */
+const DEFAULTS = {
+  xp: 0, xpDay: {}, streak: {n: 0, last: null}, done: {}, cards: {},
+  settings: {goal: 30, rate: 0.95, voice: '', vary: true, sounds: true, speak: true},
+  sprintBest: 0, speakPause: 0, started: null
+};
+let S = load();
+function load() {
+  try { const raw = JSON.parse(localStorage.getItem(KEY)); if (raw) return {...DEFAULTS, ...raw, settings: {...DEFAULTS.settings, ...(raw.settings || {})}, streak: {...DEFAULTS.streak, ...(raw.streak || {})}}; } catch (e) {}
+  return JSON.parse(JSON.stringify(DEFAULTS));
+}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+
+function streakNow() { const l = S.streak.last; if (!l) return 0; const d = daysBetween(l, today()); return d <= 1 ? S.streak.n : 0; }
+function addXP(n) {
+  const t = today();
+  S.xp += n; S.xpDay[t] = (S.xpDay[t] || 0) + n;
+  if (S.streak.last !== t) { S.streak.n = (S.streak.last && daysBetween(S.streak.last, t) === 1) ? S.streak.n + 1 : 1; S.streak.last = t; }
+  if (!S.started) S.started = t;
+  save();
+}
+const xpToday = () => S.xpDay[today()] || 0;
+
+/* ---------- FSRS (v4.5, paramètres par défaut) ---------- */
+const W = [0.4872, 1.4003, 3.7145, 13.8206, 5.1618, 1.2298, 0.8975, 0.031, 1.6474, 0.1367, 1.0461, 2.1072, 0.0793, 0.3246, 1.587, 0.2272, 2.8755];
+const DECAY = -0.5, FACTOR = 19 / 81, RETENTION = 0.9;
+const clampD = d => Math.min(10, Math.max(1, d));
+const initD = g => clampD(W[4] - (g - 3) * W[5]);
+const retr = (t, s) => Math.pow(1 + FACTOR * t / s, DECAY);
+const ivl = s => Math.min(365, Math.max(1, Math.round(s / FACTOR * (Math.pow(RETENTION, 1 / DECAY) - 1))));
+function nextD(d, g) { const d1 = d - W[6] * (g - 3); return clampD(W[7] * initD(4) + (1 - W[7]) * d1); }
+function sRecall(d, s, r, g) { return s * (Math.exp(W[8]) * (11 - d) * Math.pow(s, -W[9]) * (Math.exp(W[10] * (1 - r)) - 1) * (g === 2 ? W[15] : 1) * (g === 4 ? W[16] : 1) + 1); }
+function sForget(d, s, r) { return Math.min(s, W[11] * Math.pow(d, -W[12]) * (Math.pow(s + 1, W[13]) - 1) * Math.exp(W[14] * (1 - r))); }
+// g : 1 = raté, 2 = difficile, 3 = bien
+function grade(key, g) {
+  const t = today(); let c = S.cards[key];
+  if (!c) c = S.cards[key] = {s: W[g - 1], d: initD(g), reps: 1, lapses: g === 1 ? 1 : 0, last: t};
+  else {
+    if (c.last === t) { if (g === 1) { c.lapses++; c.due = addDays(t, 1); } save(); return; }
+    const r = retr(daysBetween(c.last, t), c.s);
+    const s2 = g === 1 ? sForget(c.d, c.s, r) : sRecall(c.d, c.s, r, g);
+    c.d = nextD(c.d, g); c.s = s2; c.reps++; if (g === 1) c.lapses++; c.last = t;
+  }
+  c.due = addDays(t, g === 1 ? 1 : ivl(c.s));
+  save();
+}
+function cardR(c) { return retr(Math.max(0, daysBetween(c.last, today())), c.s); }
+const dueKeys = () => Object.keys(S.cards).filter(k => WORDS[k] && S.cards[k].due <= today()).sort((a, b) => cardR(S.cards[a]) - cardR(S.cards[b]));
+
+/* ---------- contenu ---------- */
+let COURSE = {units: []}, LESSONS = [], WORDS = {}, SENTS = [];
+async function loadCourse() {
+  const getJSON = u => fetch(u, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
+  const idx = await getJSON('content/index.json');
+  const units = await Promise.all(idx.units.map(u => getJSON('content/units/' + u.file).catch(() => null)));
+  COURSE.units = units.filter(Boolean);
+  LESSONS = []; WORDS = {}; SENTS = [];
+  COURSE.units.forEach((u, ui) => {
+    u.lessons.forEach(l => {
+      l.unit = ui; l.kind = 'lesson'; LESSONS.push(l);
+      (l.words || []).forEach(w => { const k = wkey(w); if (!WORDS[k]) WORDS[k] = {...w, key: k, lid: l.id}; });
+      (l.sentences || []).forEach(s => SENTS.push({...s, lid: l.id}));
+    });
+    if (u.story) { const st = {...u.story, id: u.id + '-story', unit: ui, kind: 'story', title: u.story.title || 'Dialogue'}; u.lessons.push(st); LESSONS.push(st); }
+  });
+}
+const isDone = l => !!S.done[l.id];
+function lessonUnlocked(l) { const i = LESSONS.indexOf(l); return i === 0 || LESSONS.slice(0, i).every(isDone); }
+const nextLesson = () => LESSONS.find(l => !isDone(l));
+const learnedWords = () => Object.keys(S.cards).filter(k => WORDS[k]);
+
+/* ---------- audio ---------- */
+let deVoices = [];
+function loadVoices() {
+  if (!('speechSynthesis' in window)) return;
+  const all = speechSynthesis.getVoices();
+  deVoices = all.filter(v => /^de([-_]|$)/i.test(v.lang));
+  // on écarte les voix "fun" de macOS/iOS
+  const bad = /(Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Wobble|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Zarvox|Albert|Fred|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Flo|Eddy|Reed|Sandy)/i;
+  const clean = deVoices.filter(v => !bad.test(v.name));
+  if (clean.length) deVoices = clean;
+}
+if ('speechSynthesis' in window) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
+function mainVoice() { return deVoices.find(v => v.name === S.settings.voice) || deVoices.find(v => /de[-_]DE/i.test(v.lang) && /(Anna|Helena|Petra|Google)/i.test(v.name)) || deVoices.find(v => /de[-_]DE/i.test(v.lang)) || deVoices[0] || null; }
+function say(text, opts = {}) {
+  if (!('speechSynthesis' in window) || !text) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'de-DE';
+  const v = (opts.vary && S.settings.vary && deVoices.length > 1) ? pick(deVoices) : mainVoice();
+  if (v) { u.voice = v; u.lang = v.lang; }
+  u.rate = opts.slow ? 0.62 : S.settings.rate;
+  speechSynthesis.speak(u);
+}
+let actx = null;
+function beep(ok) {
+  if (!S.settings.sounds) return;
+  try {
+    actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+    const notes = ok ? [660, 880] : [220, 180];
+    notes.forEach((f, i) => {
+      const o = actx.createOscillator(), g = actx.createGain();
+      o.type = 'sine'; o.frequency.value = f; o.connect(g); g.connect(actx.destination);
+      const t0 = actx.currentTime + i * 0.09;
+      g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(0.12, t0 + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.16);
+      o.start(t0); o.stop(t0 + 0.18);
+    });
+  } catch (e) {}
+}
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+const canSpeak = () => !!SR && S.settings.speak && Date.now() > (S.speakPause || 0);
+
+/* ---------- icônes (SVG minimal) ---------- */
+const I = {
+  sound: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/></svg>',
+  slow: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2"/></svg>',
+  mic: '<svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>',
+  close: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+  check: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  lock: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',
+  path: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="12" r="2.2"/><circle cx="6" cy="18" r="2.2"/><path d="M8 7l8 4M16 13l-8 4"/></svg>',
+  cards: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="4" y="6" width="13" height="14" rx="2"/><path d="M8 3h10a2 2 0 0 1 2 2v12"/></svg>',
+  user: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>',
+  flame: '<svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor"><path d="M12 2c1 3.5-1.5 5-1.5 7.5 0 1.4 1 2.5 2.3 2.5 1.6 0 2.4-1.3 2.2-3.2C17.6 10.6 19 13 19 15.5 19 19.1 15.9 22 12 22s-7-2.9-7-6.5C5 10.5 10 7.5 12 2z"/></svg>'
+};
+
+/* ---------- navigation ---------- */
+let view = 'home', sess = null, cur = null, sheet = null, toastT = null;
+function go(v) { view = v; sheet = null; render(); window.scrollTo(0, 0); }
+function toast(msg) { clearTimeout(toastT); let t = document.querySelector('.toast'); if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); } t.textContent = msg; toastT = setTimeout(() => t.remove(), 2200); }
+
+function render() {
+  if (view === 'session') return renderSession();
+  if (view === 'end') return; // écran de fin déjà rendu
+  const due = dueKeys().length;
+  app.innerHTML = `
+    <header class="topbar">
+      <div class="brand">Deutsch</div>
+      <div class="stat ${streakNow() ? 'on' : ''}" title="Série">${I.flame}<span>${streakNow()}</span></div>
+      <div class="stat" title="XP du jour"><span>${xpToday()}</span><small>/${S.settings.goal} xp</small></div>
+    </header>
+    <main class="main">${view === 'home' ? homeHTML() : view === 'review' ? reviewHTML(due) : profileHTML()}</main>
+    <nav class="tabbar"><div class="in">
+      <button data-go="home" class="${view === 'home' ? 'on' : ''}">${I.path}<span>Parcours</span></button>
+      <button data-go="review" class="${view === 'review' ? 'on' : ''}">${I.cards}<span>Révision${due ? ` <em class="dot">${due}</em>` : ''}</span></button>
+      <button data-go="profile" class="${view === 'profile' ? 'on' : ''}">${I.user}<span>Progrès</span></button>
+    </div></nav>
+    ${sheet ? `<div class="overlay"><div class="sheet">${sheet}</div></div>` : ''}`;
+}
+
+function goalHTML() {
+  const x = xpToday(), g = S.settings.goal, p = Math.min(100, Math.round(x / g * 100));
+  return `<section class="goal">
+    <div class="goal-top"><span>Objectif du jour</span><span class="muted">${x} / ${g} xp</span></div>
+    <div class="bar"><i style="width:${p}%"></i></div>
+    ${p >= 100 ? '<div class="goal-ok">Objectif atteint. Bis morgen !</div>' : ''}
+  </section>`;
+}
+
+function homeHTML() {
+  if (!LESSONS.length) return '<p class="muted center">Chargement du cours impossible. Vérifie ta connexion puis recharge.</p>';
+  const due = dueKeys().length, nl = nextLesson();
+  let h = goalHTML();
+  if (due) h += `<button class="cta-review" data-act="startReview"><div><b>Révision du jour</b><span>${due} mot${due > 1 ? 's' : ''} à revoir avant de les oublier</span></div><span class="arrow">→</span></button>`;
+  if (nl) h += `<button class="btn primary next" data-act="open" data-id="${nl.id}">${isDone(LESSONS[0]) ? 'Continuer' : 'Commencer'} · ${esc(nl.title)}</button>`;
+  COURSE.units.forEach((u, ui) => {
+    const done = u.lessons.filter(isDone).length;
+    h += `<section class="unit">
+      <div class="unit-head">
+        <div><small>${esc(u.level || 'A1')} · Unité ${ui + 1}</small><h2>${esc(u.title)}</h2>${u.desc ? `<p>${esc(u.desc)}</p>` : ''}</div>
+        <button class="ghost-sm" data-act="guide" data-u="${ui}">Guide</button>
+      </div>
+      <div class="ubar"><i style="width:${Math.round(done / u.lessons.length * 100)}%"></i></div>
+      <ol class="lessons">`;
+    u.lessons.forEach(l => {
+      const d = isDone(l), un = lessonUnlocked(l), isCur = nl && nl.id === l.id;
+      const sub = l.kind === 'story' ? 'Dialogue · compréhension' : `${(l.words || []).length} mots${l.pairs ? ' · sons' : ''}`;
+      h += `<li><button class="lesson ${d ? 'done' : ''} ${isCur ? 'cur' : ''} ${un ? '' : 'locked'}" data-act="open" data-id="${l.id}">
+        <span class="mark">${d ? I.check : un ? '' : I.lock}</span>
+        <span class="lt"><b>${esc(l.title)}</b><small>${sub}${d && S.done[l.id].n > 1 ? ` · fait ${S.done[l.id].n}×` : ''}</small></span>
+      </button></li>`;
+    });
+    h += '</ol></section>';
+  });
+  if (!nl) h += '<p class="muted center pad">Tu as terminé toutes les leçons disponibles. De nouvelles leçons arrivent chaque jour ; en attendant, fais tes révisions.</p>';
+  else h += '<p class="muted center pad small">Une nouvelle leçon est ajoutée chaque jour.</p>';
+  return h;
+}
+
+function reviewHTML(due) {
+  const learned = learnedWords();
+  let h = `<section class="block">
+    <h2 class="h">Révision espacée</h2>
+    <p class="muted">Chaque mot revient juste avant que tu l'oublies (algorithme FSRS). Plus tu le retrouves facilement, plus il revient tard.</p>
+    ${due ? `<button class="btn primary" data-act="startReview">Réviser ${due} mot${due > 1 ? 's' : ''}</button>` : `<div class="empty">Rien à revoir aujourd'hui.</div>${learned.length ? '<button class="btn" data-act="startExtra">Entraînement libre sur les mots fragiles</button>' : ''}`}
+  </section>
+  <section class="block">
+    <h2 class="h">Sprint 60 secondes</h2>
+    <p class="muted">Un maximum de mots connus en une minute, pour gagner en rapidité. Record : <b>${S.sprintBest}</b></p>
+    <button class="btn" data-act="startSprint" ${learned.length < 4 ? 'disabled' : ''}>Lancer le sprint</button>
+    ${learned.length < 4 ? '<p class="muted small">Disponible après ta première leçon.</p>' : ''}
+  </section>`;
+  if (learned.length) {
+    const rows = learned.map(k => ({k, r: cardR(S.cards[k])})).sort((a, b) => a.r - b.r);
+    h += `<section class="block"><h2 class="h">Mes mots · ${learned.length}</h2><p class="muted small">Point plein = bien ancré · point vide = fragile</p><ul class="wl">` +
+      rows.map(({k, r}) => `<li data-say="${esc(WORDS[k].de)}"><span class="str s${r > 0.9 ? 3 : r > 0.75 ? 2 : 1}"></span><b>${artHTML(WORDS[k])}</b><span class="muted">${esc(WORDS[k].fr)}</span></li>`).join('') + '</ul></section>';
+  }
+  return h;
+}
+
+function artHTML(w) { return w.art ? `<span class="a-${w.art}">${w.art}</span> ${esc(w.de)}` : esc(w.de); }
+
+function profileHTML() {
+  const learned = learnedWords().length, done = LESSONS.filter(isDone).length;
+  const days = [...Array(7)].map((_, i) => addDays(today(), i - 6));
+  const max = Math.max(S.settings.goal, ...days.map(d => S.xpDay[d] || 0));
+  const dn = ['di', 'lu', 'ma', 'me', 'je', 've', 'sa'];
+  const voices = deVoices.map(v => `<option ${v.name === (mainVoice() || {}).name ? 'selected' : ''}>${esc(v.name)}</option>`).join('');
+  const levels = {};
+  LESSONS.forEach(l => { const lv = COURSE.units[l.unit].level || 'A1'; levels[lv] = levels[lv] || {t: 0, d: 0}; levels[lv].t++; if (isDone(l)) levels[lv].d++; });
+  return `
+  <div class="kpis">
+    <div><b>${streakNow()}</b><span>jours de série</span></div>
+    <div><b>${S.xp}</b><span>xp au total</span></div>
+    <div><b>${learned}</b><span>mots appris</span></div>
+    <div><b>${done}/${LESSONS.length}</b><span>leçons</span></div>
+  </div>
+  <section class="block"><h2 class="h">7 derniers jours</h2>
+    <div class="week">${days.map(d => `<div class="${d === today() ? 'today' : ''}"><i style="height:${Math.round((S.xpDay[d] || 0) / max * 100)}%"></i><span>${dn[new Date(d + 'T12:00').getDay()]}</span></div>`).join('')}</div>
+  </section>
+  <section class="block"><h2 class="h">Niveau</h2>
+    ${Object.entries(levels).map(([lv, o]) => `<div class="lvl"><span>${lv}</span><div class="bar"><i style="width:${Math.round(o.d / o.t * 100)}%"></i></div><span class="muted small">${o.d}/${o.t}</span></div>`).join('')}
+    <p class="muted small">Objectif : B1/B2, le niveau demandé pour travailler à Zurich.</p>
+  </section>
+  <section class="block"><h2 class="h">Réglages</h2>
+    <div class="set"><label>Objectif quotidien</label><div class="seg">${[20, 30, 50, 80].map(g => `<button data-act="goal" data-v="${g}" class="${S.settings.goal === g ? 'on' : ''}">${g}</button>`).join('')}</div></div>
+    <div class="set"><label>Vitesse de la voix</label><div class="seg">${[[0.8, 'Lente'], [0.95, 'Normale'], [1.05, 'Rapide']].map(([v, l]) => `<button data-act="rate" data-v="${v}" class="${S.settings.rate === v ? 'on' : ''}">${l}</button>`).join('')}</div></div>
+    <div class="set"><label>Voix principale</label>${voices ? `<select data-act="voice">${voices}</select>` : '<span class="muted small">Aucune voix allemande</span>'}</div>
+    <div class="set"><label>Varier les voix à l'écoute<small>Entraîne l'oreille à plusieurs locuteurs</small></label><input type="checkbox" data-act="vary" ${S.settings.vary ? 'checked' : ''}></div>
+    <div class="set"><label>Exercices de prononciation${SR ? '' : '<small>Non pris en charge par ce navigateur</small>'}</label><input type="checkbox" data-act="speakset" ${S.settings.speak ? 'checked' : ''} ${SR ? '' : 'disabled'}></div>
+    <div class="set"><label>Sons</label><input type="checkbox" data-act="sounds" ${S.settings.sounds ? 'checked' : ''}></div>
+    <p class="muted small">Pour une voix plus naturelle sur iPhone : Réglages → Accessibilité → Contenu énoncé → Voix → Allemand, puis télécharge une voix « améliorée » (Anna ou Helena).</p>
+  </section>
+  <section class="block"><h2 class="h">Sauvegarde</h2>
+    <p class="muted small">Ta progression est stockée sur cet appareil. Exporte-la de temps en temps (ou pour changer de téléphone).</p>
+    <div class="row"><button class="btn" data-act="export">Exporter</button><button class="btn" data-act="import">Importer</button></div>
+  </section>
+  <section class="block"><h2 class="h">La méthode</h2>
+    <ul class="method">
+      <li><b>Se tester plutôt que relire.</b> Chaque mot est retrouvé de mémoire plusieurs fois, d'abord en le reconnaissant puis en l'écrivant.</li>
+      <li><b>Espacer.</b> Les révisions suivent l'algorithme FSRS pour revenir juste avant l'oubli.</li>
+      <li><b>Mélanger.</b> Les anciens mots reviennent dans les nouvelles leçons.</li>
+      <li><b>Comprendre, produire, aller vite.</b> Dialogues à écouter, phrases à construire et à dire, sprint chronométré.</li>
+      <li><b>Plusieurs voix.</b> L'écoute alterne les voix allemandes disponibles pour habituer l'oreille.</li>
+    </ul>
+  </section>
+  <p class="muted small center">Version ${APP_VERSION}</p>`;
+}
+
+/* ---------- feuilles ---------- */
+function openLesson(id) {
+  const l = LESSONS.find(x => x.id === id); if (!l) return;
+  if (!lessonUnlocked(l)) { toast('Termine d\'abord les leçons précédentes'); return; }
+  const u = COURSE.units[l.unit];
+  const words = (l.words || []).slice(0, 10).map(w => `<span class="chip">${artHTML(w)}</span>`).join('');
+  sheet = `<small class="muted">${esc(u.level || 'A1')} · ${esc(u.title)}</small>
+    <h2>${esc(l.title)}</h2>
+    ${l.kind === 'story' ? '<p class="muted">Écoute un dialogue de la vie réelle, puis réponds aux questions de compréhension.</p>' : `<div class="chips">${words}</div>`}
+    <button class="btn primary" data-act="start" data-id="${l.id}">${isDone(l) ? 'Refaire' : 'Commencer'}</button>
+    ${l.tip ? `<button class="btn" data-act="tip" data-id="${l.id}">Lire le point de grammaire</button>` : ''}`;
+  render();
+}
+function openGuide(ui) {
+  const u = COURSE.units[ui];
+  sheet = `<small class="muted">Guide · Unité ${ui + 1}</small><h2>${esc(u.title)}</h2>` +
+    u.lessons.filter(l => l.tip).map(l => `<div class="tip"><h3>${esc(l.tip.title)}</h3>${l.tip.body}</div>`).join('') +
+    `<button class="btn" data-act="closeSheet">Fermer</button>`;
+  render();
+}
+
+/* ---------- construction des sessions ---------- */
+function wordPool(exclude) { const ks = Object.keys(WORDS).filter(k => !exclude || !exclude.includes(k)); return ks.map(k => WORDS[k]); }
+function distractors(w, field, n, pool) {
+  const ans = field === 'fr' ? w.fr : wkey(w);
+  // priorité : mots de la leçon, puis mots déjà appris, puis le reste du cours (distracteurs plausibles)
+  const learned = learnedWords().map(k => WORDS[k]);
+  const src = shuffle(pool || []).concat(shuffle(learned), shuffle(wordPool()));
+  const out = [];
+  for (const x of src) { const v = field === 'fr' ? x.fr : wkey(x); if (v !== ans && !out.includes(v) && norm(v) !== norm(ans)) out.push(v); if (out.length >= n) break; }
+  return out;
+}
+
+function buildLesson(l) {
+  if (l.kind === 'story') return [{t: 'story', st: l}].concat((l.questions || []).map(q => ({t: 'mcq', q})));
+  const words = l.words || [], sents = l.sentences || [];
+  const fresh = words.filter(w => !S.cards[wkey(w)]);
+  const q = [];
+  if (l.tip && !isDone(l)) q.push({t: 'tip', tip: l.tip});
+  const batches = chunk(shuffle(words), 3);
+  batches.forEach((b, i) => {
+    b.filter(w => fresh.includes(w)).forEach(w => q.push({t: 'intro', w, key: wkey(w)}));
+    shuffle(b).forEach(w => q.push({t: 'mc_de_fr', w, key: wkey(w), pool: words}));
+    if (i > 0) shuffle(batches[i - 1]).forEach((w, j) => q.push({t: j % 2 ? 'mc_fr_de' : 'listen', w, key: wkey(w), pool: words}));
+  });
+  if (batches.length) shuffle(batches[batches.length - 1]).forEach((w, j) => q.push({t: j % 2 ? 'mc_fr_de' : 'listen', w, key: wkey(w), pool: words}));
+  (l.pairs || []).forEach(p => q.push({t: 'pair', p}));
+  if (words.length >= 4) q.push({t: 'match', ws: sample(words, Math.min(5, words.length))});
+  sample(words.filter(w => w.art && !w.plonly), 3).forEach(w => q.push({t: 'article', w, key: wkey(w)}));
+  // rappel actif : écrire chaque mot (le format le plus exigeant, donc le plus efficace)
+  shuffle(words).forEach(w => q.push({t: 'type', w, key: wkey(w)}));
+  // entrelacement : 3 anciens mots
+  const lessonKeys = words.map(wkey);
+  const old = dueKeys().filter(k => !lessonKeys.includes(k)).slice(0, 3);
+  if (old.length < 3) old.push(...sample(learnedWords().filter(k => !lessonKeys.includes(k) && !old.includes(k)), 3 - old.length));
+  old.forEach(k => q.push({t: 'type', w: WORDS[k], key: k, old: true}));
+  // phrases : comprendre, construire, écrire sous la dictée
+  sents.forEach((s, i) => q.push({t: ['build_de', 'build_fr', 'build_listen'][i % 3], s}));
+  if (canSpeak()) sample(sents, Math.min(2, sents.length)).forEach(s => q.push({t: 'speak', s}));
+  return q;
+}
+
+function reviewExercise(k) {
+  const w = WORDS[k], c = S.cards[k];
+  if (c && c.s < 2.5) return {t: pick(['mc_de_fr', 'listen']), w, key: k};
+  if (w.art && !w.plonly && Math.random() < 0.25) return {t: 'article', w, key: k};
+  return {t: Math.random() < 0.8 ? 'type' : 'mc_fr_de', w, key: k};
+}
+
+function startSession(kind, lesson) {
+  let queue;
+  if (kind === 'lesson') queue = buildLesson(lesson);
+  else if (kind === 'review') { queue = dueKeys().slice(0, 20).map(reviewExercise); const ss = SENTS.filter(s => isDone(LESSONS.find(l => l.id === s.lid) || {})); sample(ss, Math.min(2, Math.floor(queue.length / 6))).forEach(s => queue.push({t: 'build_de', s})); }
+  else if (kind === 'extra') queue = learnedWords().sort((a, b) => cardR(S.cards[a]) - cardR(S.cards[b])).slice(0, 12).map(k => ({...reviewExercise(k), practice: true}));
+  else if (kind === 'sprint') queue = [];
+  sess = {kind, lesson, queue, i: 0, mistakes: 0, err: {}, graded: {}, correct: 0, total: 0, start: Date.now()};
+  if (kind === 'sprint') { sess.deadline = Date.now() + 60000; sess.queue = [sprintEx()]; }
+  view = 'session'; sheet = null; render();
+}
+function sprintEx() { const k = pick(learnedWords()); const w = WORDS[k]; return {t: Math.random() < 0.5 ? 'mc_de_fr' : 'mc_fr_de', w, key: k, sprint: true}; }
+
+/* ---------- rendu des exercices ---------- */
+function renderSession() {
+  const ex = sess.queue[sess.i];
+  const prog = sess.kind === 'sprint' ? 100 : Math.round(sess.i / sess.queue.length * 100);
+  app.innerHTML = `<div class="sess">
+    <div class="sess-top"><button class="x" data-act="quit" aria-label="Quitter">${I.close}</button>
+      <div class="bar"><i style="width:${prog}%"></i></div>
+      ${sess.kind === 'sprint' ? `<span class="timer" id="timer">60</span><span class="score">${sess.correct}</span>` : ''}
+    </div>
+    <div class="sess-body" id="body"></div>
+    <div class="foot" id="foot"></div></div>`;
+  cur = {ex, ready: () => false};
+  const body = document.getElementById('body');
+  (EX[ex.t] || EX.tip)(ex, body);
+  renderFoot();
+  if (sess.kind === 'sprint') tickSprint();
+}
+function renderFoot(state, r) {
+  const f = document.getElementById('foot'); if (!f) return;
+  if (cur.noFoot && !state) { f.innerHTML = cur.footHTML || ''; f.className = 'foot plain'; return; }
+  if (!state) {
+    f.className = 'foot';
+    f.innerHTML = `<div class="row">${cur.skip ? `<button class="btn" data-act="${cur.skip}">${cur.skipLabel || 'Passer'}</button>` : ''}${cur.hideCheck ? '' : `<button class="btn primary" data-act="check" ${cur.ready() ? '' : 'disabled'}>${cur.cta || 'Valider'}</button>`}</div>`;
+    return;
+  }
+  f.className = 'foot ' + (r.ok ? 'ok' : 'bad');
+  f.innerHTML = `<div class="fb"><b>${r.ok ? (r.near ? 'Presque parfait' : pick(['Richtig !', 'Genau !', 'Sehr gut !', 'Super !'])) : 'Pas tout à fait'}</b>
+    ${r.sol && (!r.ok || r.near) ? `<div class="sol">${r.ok ? 'Orthographe exacte' : 'Bonne réponse'} : <span class="de">${esc(r.sol)}</span></div>` : ''}
+    ${r.ok && r.trans ? `<div class="note">${esc(r.trans)}</div>` : ''}
+    ${!r.ok && r.trans ? `<div class="note">${esc(r.trans)}</div>` : ''}
+    ${r.note ? `<div class="note">${esc(r.note)}</div>` : ''}</div>
+    <div class="row">${r.say ? `<button class="icon-btn" data-act="sayit" data-t="${esc(r.say)}" aria-label="Écouter">${I.sound}</button>` : ''}<button class="btn primary" data-act="next" id="nextBtn">Continuer</button></div>`;
+}
+const refresh = () => { const b = document.querySelector('[data-act="check"]'); if (b) b.disabled = !cur.ready(); };
+
+function head(kind, title) { return `<div class="q-kind">${kind}</div><h1 class="q-title">${title}</h1>`; }
+function spk(text, cls = '') { return `<button class="spk ${cls}" data-act="sayit" data-t="${esc(text)}" aria-label="Écouter">${I.sound}</button>`; }
+function slowBtn(text) { return `<button class="spk slow" data-act="sayslow" data-t="${esc(text)}" aria-label="Lentement">lent</button>`; }
+
+function mcOptions(body, opts, answer, onPick, cls = '') {
+  const box = document.createElement('div'); box.className = 'opts ' + cls;
+  box.innerHTML = opts.map((o, i) => `<button class="opt" data-i="${i}"><span class="k">${i + 1}</span>${esc(o)}</button>`).join('');
+  body.appendChild(box);
+  cur.sel = null;
+  box.addEventListener('click', e => { const b = e.target.closest('.opt'); if (!b || cur.locked) return; box.querySelectorAll('.opt').forEach(x => x.classList.remove('sel')); b.classList.add('sel'); cur.sel = opts[+b.dataset.i]; if (onPick) onPick(cur.sel); refresh(); });
+  cur.ready = () => cur.sel != null;
+  cur.mark = ok => box.querySelectorAll('.opt').forEach(b => { const v = opts[+b.dataset.i]; if (v === answer) b.classList.add('ok'); else if (v === cur.sel && !ok) b.classList.add('bad'); b.disabled = true; });
+}
+
+const EX = {
+  tip(ex, body) {
+    body.innerHTML = head('Grammaire', esc(ex.tip.title)) + `<div class="tip">${ex.tip.body}</div>`;
+    cur.ready = () => true; cur.cta = 'Compris'; cur.info = true;
+  },
+  intro(ex, body) {
+    const w = ex.w;
+    body.innerHTML = `<div class="intro"><span class="new">Nouveau mot</span>
+      <div class="w">${artHTML(w)}</div><div class="fr">${esc(w.fr)}</div>${w.pl ? `<div class="pl">pluriel : ${esc(w.pl)}</div>` : ''}${w.note ? `<div class="pl">${esc(w.note)}</div>` : ''}
+      <div class="listen-row">${spk(wkey(w), 'big')}${slowBtn(wkey(w))}</div>
+      ${w.ex ? `<div class="exs"><span>${esc(w.ex)}</span>${w.exfr ? `<small>${esc(w.exfr)}</small>` : ''}</div>` : ''}</div>`;
+    say(wkey(w)); cur.ready = () => true; cur.cta = 'Continuer'; cur.info = true;
+  },
+  mc_de_fr(ex, body) {
+    const w = ex.w, opts = shuffle([w.fr, ...distractors(w, 'fr', 3, ex.pool)]);
+    body.innerHTML = head('Que signifie', '') + `<div class="prompt-row">${spk(wkey(w))}<div class="prompt">${artHTML(w)}</div></div>`;
+    body.querySelector('.q-title').remove();
+    mcOptions(body, opts, w.fr);
+    if (!ex.sprint) say(wkey(w));
+    cur.check = () => ({ok: cur.sel === w.fr, sol: w.fr, say: wkey(w)});
+  },
+  mc_fr_de(ex, body) {
+    const w = ex.w, ans = wkey(ex.w), opts = shuffle([ans, ...distractors(w, 'de', 3, ex.pool)]);
+    body.innerHTML = head('Comment dit-on', '« ' + esc(w.fr) + ' »');
+    mcOptions(body, opts, ans, v => say(v));
+    cur.check = () => ({ok: cur.sel === ans, sol: ans, say: ans});
+  },
+  listen(ex, body) {
+    const w = ex.w, ans = wkey(w), opts = shuffle([ans, ...distractors(w, 'de', 3, ex.pool)]);
+    body.innerHTML = head('Écoute', 'Qu\'entends-tu ?') + `<div class="listen-row">${spk(ans, 'big vary')}${slowBtn(ans)}</div>`;
+    mcOptions(body, opts, ans);
+    setTimeout(() => say(ans, {vary: true}), 150);
+    cur.check = () => ({ok: cur.sel === ans, sol: ans, trans: w.fr, say: ans});
+  },
+  pair(ex, body) {
+    const [a, b] = ex.p.words, target = pick([a, b]);
+    body.innerHTML = head('Sons proches', 'Lequel entends-tu ?') + `<div class="listen-row">${spk(target, 'big vary')}${slowBtn(target)}</div>${ex.p.hint ? `<p class="muted center small">${esc(ex.p.hint)}</p>` : ''}`;
+    mcOptions(body, [a, b], target, null, 'two');
+    setTimeout(() => say(target, {vary: true}), 150);
+    cur.check = () => ({ok: cur.sel === target, sol: target, note: ex.p.hint, say: target});
+  },
+  article(ex, body) {
+    const w = ex.w;
+    body.innerHTML = head('Genre', 'der, die ou das ?') + `<div class="noun-big">… ${esc(w.de)}</div><div class="noun-sub">${esc(w.fr)}</div>`;
+    mcOptions(body, ['der', 'die', 'das'], w.art, null, 'art');
+    cur.check = () => ({ok: cur.sel === w.art, sol: wkey(w), say: wkey(w), note: w.art === 'der' ? 'Masculin' : w.art === 'die' ? 'Féminin' : 'Neutre'});
+  },
+  type(ex, body) {
+    const w = ex.w, ans = wkey(w);
+    body.innerHTML = head(ex.old ? 'Rappel · mot déjà vu' : 'Écris en allemand', '« ' + esc(w.fr) + ' »') +
+      `${w.art ? '<p class="muted small">Avec l\'article (der, die, das)</p>' : ''}
+      <input class="type-in" id="tin" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Ta réponse">
+      <div class="umlauts">${['ä', 'ö', 'ü', 'ß'].map(c => `<button data-act="ins" data-c="${c}">${c}</button>`).join('')}</div>`;
+    const inp = body.querySelector('#tin');
+    inp.addEventListener('input', refresh);
+    inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); const b = document.querySelector('[data-act="check"]'); if (b && !b.disabled) b.click(); else { const n = document.getElementById('nextBtn'); if (n) n.click(); } } });
+    setTimeout(() => inp.focus(), 50);
+    cur.ready = () => inp.value.trim().length > 0;
+    cur.check = () => {
+      inp.disabled = true;
+      const v = inp.value.trim();
+      const alts = [ans].concat(w.alt || []);
+      if (alts.some(a => a.replace(/[.!?]/g, '').trim() === v.replace(/[.!?]/g, '').trim())) return {ok: true, sol: ans, say: ans};
+      const nv = norm(v);
+      for (const a of alts) {
+        const na = norm(a);
+        if (na === nv) return {ok: true, near: true, sol: a, say: ans, note: /[A-ZÄÖÜ]/.test(w.de[0]) && v.replace(/^(der|die|das)\s+/i, '')[0] !== w.de[0] ? 'En allemand, tous les noms prennent une majuscule.' : 'Attention aux accents (ä, ö, ü, ß).'};
+        if (na.length >= 5 && lev(na, nv) === 1) return {ok: true, near: true, sol: a, say: ans, note: 'Petite faute de frappe.'};
+      }
+      if (w.art) { const bare = norm(w.de); if (nv === bare || lev(nv, bare) <= 1) return {ok: false, sol: ans, say: ans, note: 'N\'oublie pas l\'article : il fait partie du mot.'};
+        const m = nv.match(/^(der|die|das) (.+)$/); if (m && (m[2] === bare || lev(m[2], bare) <= 1) && m[1] !== w.art) return {ok: false, sol: ans, say: ans, note: 'Le mot est juste, mais pas l\'article.'}; }
+      return {ok: false, sol: ans, say: ans};
+    };
+  },
+  match(ex, body) {
+    const ws = ex.ws, left = shuffle(ws), right = shuffle(ws);
+    body.innerHTML = head('Associe', 'Relie les paires') + `<div class="match"><div class="col" id="mL">${left.map((w, i) => `<button class="opt" data-side="L" data-k="${esc(wkey(w))}">${esc(wkey(w))}</button>`).join('')}</div><div class="col" id="mR">${right.map(w => `<button class="opt" data-side="R" data-k="${esc(wkey(w))}">${esc(w.fr)}</button>`).join('')}</div></div>`;
+    let selL = null, selR = null, left_n = ws.length, errs = 0;
+    cur.noFoot = true; cur.footHTML = '<p class="muted center small">Touche un mot allemand puis sa traduction</p>';
+    body.querySelector('.match').addEventListener('click', e => {
+      const b = e.target.closest('.opt'); if (!b || b.disabled) return;
+      if (b.dataset.side === 'L') { body.querySelectorAll('[data-side=L]').forEach(x => x.classList.remove('sel')); selL = b; say(b.dataset.k); } else { body.querySelectorAll('[data-side=R]').forEach(x => x.classList.remove('sel')); selR = b; }
+      b.classList.add('sel');
+      if (selL && selR) {
+        const ok = selL.dataset.k === selR.dataset.k;
+        const a = selL, c = selR; selL = selR = null;
+        if (ok) { [a, c].forEach(x => { x.classList.remove('sel'); x.classList.add('ok'); x.disabled = true; }); beep(true); left_n--; if (!left_n) { cur.check = () => ({ok: true}); setTimeout(() => answer(errs === 0 ? {ok: true} : {ok: true, note: errs + ' erreur(s) en route'}), 250); } }
+        else { errs++; [a, c].forEach(x => { x.classList.remove('sel'); x.classList.add('bad'); }); beep(false); setTimeout(() => [a, c].forEach(x => x.classList.remove('bad')), 400); }
+      }
+    });
+  },
+  build_de(ex, body) { buildTiles(ex, body, 'de', 'Traduis', '« ' + esc(ex.s.fr) + ' »'); },
+  build_fr(ex, body) { buildTiles(ex, body, 'fr', 'Traduis en français', ''); },
+  build_listen(ex, body) { buildTiles(ex, body, 'de', 'Dictée', 'Écris ce que tu entends'); },
+  speak(ex, body) {
+    const s = ex.s;
+    body.innerHTML = head('Prononce', 'Lis cette phrase à voix haute') + `<div class="prompt-row">${spk(s.de)}<div class="prompt">${esc(s.de)}</div></div><p class="muted small">${esc(s.fr)}</p>
+      <button class="mic" id="mic">${I.mic}</button><div class="heard" id="heard">Touche le micro puis parle</div>`;
+    cur.skip = 'skipSpeak'; cur.skipLabel = 'Pas maintenant'; cur.hideCheck = true;
+    cur.ready = () => false;
+    const mic = body.querySelector('#mic'), heard = body.querySelector('#heard');
+    mic.addEventListener('click', () => {
+      try {
+        speechSynthesis.cancel();
+        const r = new SR(); r.lang = 'de-DE'; r.interimResults = false; r.maxAlternatives = 3;
+        mic.classList.add('rec'); heard.textContent = 'J\'écoute…';
+        r.onresult = e => {
+          const alts = [...e.results[0]].map(a => a.transcript);
+          const target = norm(s.de).split(' ');
+          let best = 0, bestT = alts[0];
+          alts.forEach(t => { const got = norm(t).split(' '); const hit = target.filter(x => got.some(g => g === x || (x.length > 4 && lev(g, x) <= 1))).length / target.length; if (hit > best) { best = hit; bestT = t; } });
+          heard.textContent = '« ' + bestT + ' »';
+          cur.check = () => ({ok: best >= 0.7, sol: s.de, say: s.de, note: best >= 0.7 ? (best < 1 ? 'Compris à ' + Math.round(best * 100) + ' %' : '') : 'Compris à ' + Math.round(best * 100) + ' %. Écoute le modèle et réessaie plus tard.'});
+          answer(cur.check());
+        };
+        r.onerror = e => { mic.classList.remove('rec'); heard.textContent = e.error === 'not-allowed' ? 'Micro refusé. Autorise-le dans les réglages ou passe.' : 'Je n\'ai rien entendu. Réessaie.'; };
+        r.onend = () => mic.classList.remove('rec');
+        r.start();
+      } catch (e) { heard.textContent = 'Reconnaissance vocale indisponible.'; }
+    });
+  },
+  story(ex, body) {
+    const st = ex.st;
+    body.innerHTML = head('Dialogue', esc(st.title)) + (st.context ? `<p class="muted">${esc(st.context)}</p>` : '') +
+      `<div class="story">${st.lines.map((ln, i) => `<button class="line ${i % 2 ? 'r' : ''}" data-act="sayit" data-t="${esc(ln.de)}"><small>${esc(ln.who || '')}</small><span>${esc(ln.de)}</span><em class="tr">${esc(ln.fr)}</em></button>`).join('')}</div>
+      <div class="row center"><button class="btn small" data-act="playAll">Tout écouter</button><button class="btn small" data-act="toggleTr">Traduction</button></div>`;
+    cur.ready = () => true; cur.cta = 'Aux questions'; cur.info = true;
+  },
+  mcq(ex, body) {
+    const q = ex.q, ans = q.options[q.answer];
+    body.innerHTML = head('Compréhension', esc(q.q));
+    mcOptions(body, shuffle(q.options), ans);
+    cur.check = () => ({ok: cur.sel === ans, sol: ans, note: q.explain});
+  }
+};
+
+function buildTiles(ex, body, lang, kind, title) {
+  const s = ex.s, target = lang === 'de' ? s.de : s.fr;
+  const toks = tokensOf(target);
+  const otherSrc = SENTS.filter(x => x !== s).map(x => tokensOf(lang === 'de' ? x.de : x.fr)).flat();
+  const extra = [...new Set(shuffle(otherSrc))].filter(t => !toks.some(x => norm(x) === norm(t))).slice(0, Math.min(4, Math.ceil(toks.length / 2)));
+  const tiles = shuffle(toks.concat(extra)).map((t, i) => ({t, i}));
+  const isListen = ex.t === 'build_listen';
+  body.innerHTML = head(kind, title) +
+    (ex.t === 'build_fr' ? `<div class="prompt-row">${spk(s.de)}<div class="prompt">${esc(s.de)}</div></div>` : '') +
+    (isListen ? `<div class="listen-row">${spk(s.de, 'big vary')}${slowBtn(s.de)}</div>` : '') +
+    `<div class="answer-line" id="aline"></div><div class="bank" id="bank"></div>`;
+  cur.picked = [];
+  const draw = () => {
+    body.querySelector('#aline').innerHTML = cur.picked.map(i => `<button class="tile" data-ti="${i}" data-from="a">${esc(tiles[i].t)}</button>`).join('');
+    body.querySelector('#bank').innerHTML = tiles.map((x, i) => `<button class="tile ${cur.picked.includes(i) ? 'used' : ''}" data-ti="${i}" ${cur.picked.includes(i) ? 'disabled' : ''}>${esc(x.t)}</button>`).join('');
+    refresh();
+  };
+  body.addEventListener('click', e => {
+    const b = e.target.closest('.tile'); if (!b || cur.locked) return;
+    const i = +b.dataset.ti;
+    if (b.dataset.from === 'a') cur.picked = cur.picked.filter(x => x !== i);
+    else if (!cur.picked.includes(i)) { cur.picked.push(i); if (lang === 'de') say(tiles[i].t); }
+    draw();
+  });
+  draw();
+  if (isListen) setTimeout(() => say(s.de, {vary: true}), 150);
+  else if (ex.t === 'build_fr') say(s.de);
+  cur.ready = () => cur.picked.length > 0;
+  cur.check = () => {
+    cur.locked = true;
+    const got = norm(cur.picked.map(i => tiles[i].t).join(' '));
+    const ok = [target].concat((lang === 'de' ? s.alt : s.altfr) || []).some(a => norm(a) === got);
+    return {ok, sol: target, say: s.de, trans: lang === 'de' ? s.fr : null};
+  };
+}
+
+/* ---------- logique de réponse ---------- */
+function answer(r) {
+  if (cur.answered) return; cur.answered = true; cur.locked = true;
+  const ex = cur.ex;
+  if (cur.mark) cur.mark(r.ok);
+  beep(r.ok);
+  if (!cur.info) {
+    sess.total++;
+    if (r.ok) sess.correct++;
+    else {
+      sess.mistakes++;
+      if (ex.key) sess.err[ex.key] = (sess.err[ex.key] || 0) + 1;
+      if (!ex.requeued && sess.kind !== 'sprint') sess.queue.push({...ex, requeued: true});
+    }
+    // notation FSRS à la première tentative (révisions, anciens mots, sprint exclu)
+    if (ex.key && !sess.graded[ex.key] && (sess.kind === 'review' || ex.old)) { sess.graded[ex.key] = 1; grade(ex.key, r.ok ? 3 : 1); }
+  }
+  if (sess.kind === 'sprint') { renderFoot(); next(); return; }
+  if (cur.info) { next(); return; }
+  renderFoot('fb', r);
+}
+function next() {
+  sess.i++;
+  if (sess.kind === 'sprint') { if (Date.now() < sess.deadline) { sess.queue.push(sprintEx()); return renderSession(); } return finish(); }
+  if (sess.i >= sess.queue.length) return finish();
+  renderSession();
+}
+let sprintTimer = null;
+function tickSprint() {
+  clearInterval(sprintTimer);
+  sprintTimer = setInterval(() => {
+    if (!sess || !sess.deadline) return clearInterval(sprintTimer);
+    const t = document.getElementById('timer'); const left = Math.max(0, Math.ceil((sess.deadline - Date.now()) / 1000));
+    if (t) t.textContent = left;
+    if (left <= 0) { clearInterval(sprintTimer); if (view === 'session') finish(); }
+  }, 250);
+}
+
+function finish() {
+  clearInterval(sprintTimer);
+  const k = sess.kind, mins = Math.max(1, Math.round((Date.now() - sess.start) / 60000));
+  let xp = 0, title = '', sub = '';
+  const acc = sess.total ? Math.round(sess.correct / sess.total * 100) : 100;
+  const before = xpToday();
+  if (k === 'lesson') {
+    const l = sess.lesson;
+    if (l.kind !== 'story') (l.words || []).forEach(w => { const key = wkey(w); if (!S.cards[key]) { const e = sess.err[key] || 0; grade(key, e === 0 ? 3 : e === 1 ? 2 : 1); } });
+    const first = !isDone(l);
+    S.done[l.id] = {n: (S.done[l.id]?.n || 0) + 1, last: today()};
+    xp = (first ? 15 : 8) + (sess.mistakes === 0 ? 5 : 0);
+    title = sess.mistakes === 0 ? 'Leçon parfaite' : 'Leçon terminée';
+    sub = esc(l.title);
+  } else if (k === 'review' || k === 'extra') { xp = Math.min(20, 5 + sess.total); title = 'Révision terminée'; sub = `${Object.keys(sess.graded).length || sess.total} mots revus`; }
+  else if (k === 'sprint') { xp = Math.round(sess.correct / 2); title = sess.correct > S.sprintBest ? 'Nouveau record !' : 'Sprint terminé'; sub = `${sess.correct} bonnes réponses en 60 s`; if (sess.correct > S.sprintBest) S.sprintBest = sess.correct; }
+  addXP(xp);
+  const reached = before < S.settings.goal && xpToday() >= S.settings.goal;
+  view = 'end';
+  app.innerHTML = `<div class="end">
+    <h1>${title}</h1><p class="muted">${sub}</p>
+    <div class="end-stats"><div><b>+${xp}</b><small>xp</small></div><div><b>${acc}%</b><small>précision</small></div><div><b>${k === 'sprint' ? sess.correct : mins + ' min'}</b><small>${k === 'sprint' ? 'score' : 'durée'}</small></div></div>
+    ${reached ? '<p class="goal-done">Objectif du jour atteint · série de ' + streakNow() + ' jour' + (streakNow() > 1 ? 's' : '') + '</p>' : `<p class="muted small">Série : ${streakNow()} jour${streakNow() > 1 ? 's' : ''}</p>`}
+    <button class="btn primary" data-act="home">Continuer</button></div>`;
+  if (reached || (k === 'lesson' && sess.mistakes === 0)) confetti();
+  sess = null;
+}
+function confetti() {
+  const cols = ['#141414', '#c8102e', '#bdbdb8'];
+  for (let i = 0; i < 40; i++) {
+    const c = document.createElement('i'); c.className = 'confetti';
+    c.style.left = Math.random() * 100 + 'vw'; c.style.background = pick(cols); c.style.animationDuration = 1.6 + Math.random() * 1.6 + 's'; c.style.animationDelay = Math.random() * .4 + 's';
+    document.body.appendChild(c); setTimeout(() => c.remove(), 3800);
+  }
+}
+
+/* ---------- événements ---------- */
+document.addEventListener('click', e => {
+  const el = e.target.closest('[data-act],[data-go],[data-say]');
+  if (!el) return;
+  if (el.dataset.go) return go(el.dataset.go);
+  if (el.dataset.say && !el.dataset.act) return say(el.dataset.say);
+  const a = el.dataset.act;
+  if (a === 'closeSheet') { sheet = null; return render(); }
+  switch (a) {
+    case 'open': return openLesson(el.dataset.id);
+    case 'guide': return openGuide(+el.dataset.u);
+    case 'tip': { const l = LESSONS.find(x => x.id === el.dataset.id); sheet = `<h2>${esc(l.tip.title)}</h2><div class="tip">${l.tip.body}</div><button class="btn" data-act="closeSheet">Fermer</button>`; return render(); }
+    case 'start': return startSession('lesson', LESSONS.find(x => x.id === el.dataset.id));
+    case 'startReview': return dueKeys().length ? startSession('review') : toast('Rien à revoir');
+    case 'startExtra': return startSession('extra');
+    case 'startSprint': return startSession('sprint');
+    case 'sayit': return say(el.dataset.t, {vary: el.classList.contains('vary')});
+    case 'sayslow': return say(el.dataset.t, {slow: true});
+    case 'check': if (cur && !cur.answered) { if (cur.info) answer({ok: true}); else if (cur.check) answer(cur.check()); } return;
+    case 'next': return next();
+    case 'skipSpeak': S.speakPause = Date.now() + 3600e3; save(); sess.queue = sess.queue.filter((x, i) => i <= sess.i || x.t !== 'speak'); return next();
+    case 'quit': if (confirm('Quitter ? La progression de cette leçon sera perdue.')) { clearInterval(sprintTimer); sess = null; speechSynthesis && speechSynthesis.cancel(); go('home'); } return;
+    case 'home': return go('home');
+    case 'ins': { const inp = document.getElementById('tin'); if (inp && !inp.disabled) { const p = inp.selectionStart ?? inp.value.length; inp.value = inp.value.slice(0, p) + el.dataset.c + inp.value.slice(p); inp.focus(); inp.setSelectionRange(p + 1, p + 1); refresh(); } return; }
+    case 'playAll': { const st = cur.ex.st; let i = 0; speechSynthesis.cancel(); const vs = deVoices.length > 1 ? sample(deVoices, 2) : [mainVoice()]; const sp = () => { if (i >= st.lines.length) return; const u = new SpeechSynthesisUtterance(st.lines[i].de); u.lang = 'de-DE'; const v = vs[i % vs.length]; if (v) { u.voice = v; u.lang = v.lang; } u.rate = S.settings.rate; u.onend = () => { i++; setTimeout(sp, 350); }; speechSynthesis.speak(u); }; sp(); return; }
+    case 'toggleTr': document.querySelector('.story').classList.toggle('show'); return;
+    case 'goal': S.settings.goal = +el.dataset.v; save(); return render();
+    case 'rate': S.settings.rate = +el.dataset.v; save(); say('Guten Morgen, wie geht es Ihnen?'); return render();
+    case 'export': { const code = btoa(unescape(encodeURIComponent(JSON.stringify(S)))); sheet = `<h2>Exporter</h2><p class="muted">Copie ce code et garde-le (Notes, mail…).</p><textarea class="code" readonly>${code}</textarea><button class="btn primary" data-act="copy">Copier</button><button class="btn" data-act="closeSheet">Fermer</button>`; return render(); }
+    case 'copy': { const t = document.querySelector('textarea.code'); t.select(); (navigator.clipboard ? navigator.clipboard.writeText(t.value) : Promise.reject()).then(() => toast('Copié'), () => { document.execCommand('copy'); toast('Copié'); }); return; }
+    case 'import': sheet = `<h2>Importer</h2><p class="muted">Colle ton code de sauvegarde. Cela remplace la progression actuelle.</p><textarea class="code" id="imp"></textarea><button class="btn primary" data-act="doImport">Importer</button><button class="btn" data-act="closeSheet">Annuler</button>`; return render();
+    case 'doImport': try { const d = JSON.parse(decodeURIComponent(escape(atob(document.getElementById('imp').value.trim())))); if (!d.cards) throw 0; S = {...DEFAULTS, ...d, settings: {...DEFAULTS.settings, ...d.settings}}; save(); sheet = null; toast('Progression importée'); render(); } catch (err) { toast('Code invalide'); } return;
+  }
+});
+document.addEventListener('change', e => {
+  const a = e.target.dataset.act;
+  if (a === 'voice') { S.settings.voice = e.target.value; save(); say('Hallo, ich bin deine Stimme.'); }
+  if (a === 'vary') { S.settings.vary = e.target.checked; save(); }
+  if (a === 'sounds') { S.settings.sounds = e.target.checked; save(); }
+  if (a === 'speakset') { S.settings.speak = e.target.checked; S.speakPause = 0; save(); }
+});
+// clic hors de la feuille
+document.addEventListener('click', e => { if (sheet && e.target.classList && e.target.classList.contains('overlay')) { sheet = null; render(); } }, true);
+// raccourcis clavier (ordinateur)
+document.addEventListener('keydown', e => {
+  if (view !== 'session' || !cur || e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+  if (e.key === 'Enter') { const n = document.getElementById('nextBtn'); if (n) return n.click(); const b = document.querySelector('[data-act="check"]'); if (b && !b.disabled) b.click(); }
+  if (/^[1-4]$/.test(e.key)) { const o = document.querySelectorAll('.opts .opt')[+e.key - 1]; if (o && !o.disabled) o.click(); }
+});
+
+/* ---------- démarrage ---------- */
+(async function init() {
+  try { await loadCourse(); } catch (e) { console.error(e); }
+  render();
+  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+})();

@@ -1,0 +1,276 @@
+{
+ "id": "u08",
+ "level": "A1",
+ "title": "Les gens",
+ "desc": "Famille, caractère, loisirs",
+ "lessons": [
+  {
+   "id": "u08l1",
+   "title": "La famille",
+   "tip": {
+    "title": "mein, meine",
+    "body": "<p>Le possessif suit le genre du nom, comme <span class=\"de\">ein / eine</span> :</p><table><tr><th></th><th>masc. / neutre</th><th>fém. / pluriel</th></tr><tr><td>mon / ma</td><td>mein Bruder</td><td>meine Schwester</td></tr><tr><td>ton / ta</td><td>dein Vater</td><td>deine Eltern</td></tr></table>"
+   },
+   "words": [
+    {
+     "de": "Familie",
+     "art": "die",
+     "fr": "la famille"
+    },
+    {
+     "de": "Mutter",
+     "art": "die",
+     "fr": "la mère",
+     "pl": "die Mütter"
+    },
+    {
+     "de": "Vater",
+     "art": "der",
+     "fr": "le père",
+     "pl": "die Väter"
+    },
+    {
+     "de": "Bruder",
+     "art": "der",
+     "fr": "le frère",
+     "pl": "die Brüder"
+    },
+    {
+     "de": "Schwester",
+     "art": "die",
+     "fr": "la sœur"
+    },
+    {
+     "de": "Eltern",
+     "art": "die",
+     "fr": "les parents",
+     "plonly": true,
+     "note": "toujours au pluriel"
+    },
+    {
+     "de": "Freundin",
+     "art": "die",
+     "fr": "la copine / l'amie"
+    },
+    {
+     "de": "Freund",
+     "art": "der",
+     "fr": "le copain / l'ami"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Das ist meine Familie.",
+     "fr": "C'est ma famille."
+    },
+    {
+     "de": "Mein Bruder wohnt in Frankreich.",
+     "fr": "Mon frère habite en France."
+    },
+    {
+     "de": "Meine Freundin heißt Lea.",
+     "fr": "Ma copine s'appelle Lea."
+    },
+    {
+     "de": "Meine Eltern sind sehr nett.",
+     "fr": "Mes parents sont très gentils."
+    }
+   ],
+   "pairs": [
+    {
+     "words": [
+      "Mutter",
+      "Mütter"
+     ],
+     "hint": "u (« ou ») contre ü (« u ») : singulier et pluriel."
+    }
+   ]
+  },
+  {
+   "id": "u08l2",
+   "title": "Décrire quelqu'un",
+   "tip": {
+    "title": "L'adjectif après sein",
+    "body": "<p>Après <span class=\"de\">sein</span>, l'adjectif ne s'accorde <b>jamais</b> :</p><p><span class=\"de\">Er ist nett. Sie ist nett. Sie sind nett.</span></p><p>C'est plus simple qu'en français. (L'accord devant le nom viendra plus tard.)</p>"
+   },
+   "words": [
+    {
+     "de": "alt",
+     "fr": "vieux / âgé"
+    },
+    {
+     "de": "jung",
+     "fr": "jeune"
+    },
+    {
+     "de": "nett",
+     "fr": "gentil / sympa"
+    },
+    {
+     "de": "lustig",
+     "fr": "drôle"
+    },
+    {
+     "de": "ruhig",
+     "fr": "calme"
+    },
+    {
+     "de": "fleißig",
+     "fr": "travailleur"
+    },
+    {
+     "de": "müde",
+     "fr": "fatigué"
+    },
+    {
+     "de": "glücklich",
+     "fr": "heureux"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Mein Vater ist sehr ruhig.",
+     "fr": "Mon père est très calme."
+    },
+    {
+     "de": "Bist du müde?",
+     "fr": "Es-tu fatigué ?"
+    },
+    {
+     "de": "Die Kollegen sind nett und lustig.",
+     "fr": "Les collègues sont sympas et drôles."
+    },
+    {
+     "de": "Wie alt bist du?",
+     "fr": "Quel âge as-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "u08l3",
+   "title": "Les loisirs",
+   "tip": {
+    "title": "Commencer par autre chose que le sujet",
+    "body": "<p>Le verbe reste en <b>2e position</b>, même si la phrase commence par un complément. Le sujet passe alors après le verbe :</p><p><span class=\"de\">Ich spiele am Wochenende Fußball.</span><br><span class=\"de\">Am Wochenende spiele ich Fußball.</span></p>"
+   },
+   "words": [
+    {
+     "de": "Hobby",
+     "art": "das",
+     "fr": "le loisir"
+    },
+    {
+     "de": "Sport",
+     "art": "der",
+     "fr": "le sport"
+    },
+    {
+     "de": "Fußball",
+     "art": "der",
+     "fr": "le football"
+    },
+    {
+     "de": "schwimmen",
+     "fr": "nager"
+    },
+    {
+     "de": "kochen",
+     "fr": "cuisiner"
+    },
+    {
+     "de": "reisen",
+     "fr": "voyager"
+    },
+    {
+     "de": "Wochenende",
+     "art": "das",
+     "fr": "le week-end"
+    },
+    {
+     "de": "Musik",
+     "art": "die",
+     "fr": "la musique"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Am Wochenende spiele ich Fußball.",
+     "fr": "Le week-end, je joue au football."
+    },
+    {
+     "de": "Ich koche gern.",
+     "fr": "J'aime cuisiner."
+    },
+    {
+     "de": "Reist du gern?",
+     "fr": "Aimes-tu voyager ?"
+    },
+    {
+     "de": "Was machst du am Wochenende?",
+     "fr": "Que fais-tu le week-end ?"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Lundi matin",
+  "context": "Deux collègues parlent de leur week-end.",
+  "lines": [
+   {
+    "de": "Was hast du am Wochenende gemacht?",
+    "fr": "Qu'as-tu fait ce week-end ?",
+    "who": "Lea"
+   },
+   {
+    "de": "Ich war bei meiner Familie in Frankreich.",
+    "fr": "J'étais chez ma famille en France.",
+    "who": "Thomas"
+   },
+   {
+    "de": "Schön! Hast du Geschwister?",
+    "fr": "Super ! Tu as des frères et sœurs ?",
+    "who": "Lea"
+   },
+   {
+    "de": "Ja, einen Bruder. Er ist sehr lustig.",
+    "fr": "Oui, un frère. Il est très drôle.",
+    "who": "Thomas"
+   },
+   {
+    "de": "Und ich habe gekocht und bin geschwommen. Jetzt bin ich müde!",
+    "fr": "Et moi, j'ai cuisiné et nagé. Maintenant je suis fatiguée !",
+    "who": "Lea"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Où était Thomas ce week-end ?",
+    "options": [
+     "Dans sa famille en France",
+     "À Zurich",
+     "Au bureau"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Comment est son frère ?",
+    "options": [
+     "Drôle",
+     "Calme",
+     "Fatigué"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Comment se sent Lea ?",
+    "options": [
+     "Fatiguée",
+     "Heureuse",
+     "Malade"
+    ],
+    "answer": 0,
+    "explain": "« Jetzt bin ich müde » : maintenant je suis fatiguée. Le passé (gemacht, gekocht) arrive au niveau A2."
+   }
+  ]
+ }
+}

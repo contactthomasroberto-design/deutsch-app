@@ -1,0 +1,265 @@
+{
+ "id": "u01",
+ "level": "A1",
+ "title": "Premiers mots",
+ "desc": "Saluer, remercier, s'excuser",
+ "lessons": [
+  {
+   "id": "u01l1",
+   "title": "Bonjour !",
+   "tip": {
+    "title": "Dire bonjour selon le moment",
+    "body": "<p>On choisit la salutation selon l'heure : <span class=\"de\">Guten Morgen</span> le matin, <span class=\"de\">Guten Tag</span> dans la journée, <span class=\"de\">Guten Abend</span> le soir. <span class=\"de\">Hallo</span> et <span class=\"de\">Tschüss</span> sont familiers.</p><p>En Suisse alémanique, tu entendras surtout <span class=\"de\">Grüezi</span> (bonjour poli) et souvent <span class=\"de\">Merci</span>. Au bureau et à l'écrit, on utilise l'allemand standard.</p><p><b>Prononciation :</b> le <span class=\"de\">ü</span> de Tschüss se dit comme le « u » français ; le <span class=\"de\">u</span> allemand se dit « ou ».</p>"
+   },
+   "words": [
+    {
+     "de": "Hallo",
+     "fr": "Salut / Bonjour"
+    },
+    {
+     "de": "Guten Morgen",
+     "fr": "Bonjour (le matin)"
+    },
+    {
+     "de": "Guten Tag",
+     "fr": "Bonjour (la journée)"
+    },
+    {
+     "de": "Guten Abend",
+     "fr": "Bonsoir"
+    },
+    {
+     "de": "Tschüss",
+     "fr": "Salut / Au revoir (familier)"
+    },
+    {
+     "de": "Auf Wiedersehen",
+     "fr": "Au revoir"
+    },
+    {
+     "de": "Danke",
+     "fr": "Merci"
+    },
+    {
+     "de": "Bitte",
+     "fr": "S'il te plaît / De rien"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Guten Morgen, Herr Müller!",
+     "fr": "Bonjour, Monsieur Müller !"
+    },
+    {
+     "de": "Hallo Anna!",
+     "fr": "Salut Anna !"
+    },
+    {
+     "de": "Danke schön!",
+     "fr": "Merci beaucoup !"
+    },
+    {
+     "de": "Auf Wiedersehen, Frau Keller!",
+     "fr": "Au revoir, Madame Keller !"
+    }
+   ],
+   "pairs": [
+    {
+     "words": [
+      "schon",
+      "schön"
+     ],
+     "hint": "ö : dis « é » en arrondissant les lèvres comme pour « o »."
+    }
+   ]
+  },
+  {
+   "id": "u01l2",
+   "title": "Comment ça va ?",
+   "tip": {
+    "title": "du ou Sie ?",
+    "body": "<p><span class=\"de\">du</span> = tutoiement (amis, famille, collègues proches). <span class=\"de\">Sie</span> = vouvoiement, toujours avec une majuscule.</p><p>Au travail en Suisse alémanique, on commence souvent par <span class=\"de\">Sie</span>, mais beaucoup d'équipes passent vite au <span class=\"de\">du</span>. Laisse l'autre le proposer.</p><table><tr><th>familier</th><th>poli</th></tr><tr><td>Wie geht's?</td><td>Wie geht es Ihnen?</td></tr><tr><td>Und dir?</td><td>Und Ihnen?</td></tr></table>"
+   },
+   "words": [
+    {
+     "de": "Wie geht's?",
+     "fr": "Comment ça va ?",
+     "alt": [
+      "Wie gehts?",
+      "Wie geht es?"
+     ]
+    },
+    {
+     "de": "gut",
+     "fr": "bien"
+    },
+    {
+     "de": "sehr gut",
+     "fr": "très bien"
+    },
+    {
+     "de": "nicht so gut",
+     "fr": "pas très bien"
+    },
+    {
+     "de": "Und dir?",
+     "fr": "Et toi ?"
+    },
+    {
+     "de": "Und Ihnen?",
+     "fr": "Et vous ?"
+    },
+    {
+     "de": "ja",
+     "fr": "oui"
+    },
+    {
+     "de": "nein",
+     "fr": "non"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Wie geht es Ihnen?",
+     "fr": "Comment allez-vous ?"
+    },
+    {
+     "de": "Mir geht es gut, danke.",
+     "fr": "Je vais bien, merci."
+    },
+    {
+     "de": "Sehr gut, und dir?",
+     "fr": "Très bien, et toi ?"
+    },
+    {
+     "de": "Nein, nicht so gut.",
+     "fr": "Non, pas très bien."
+    }
+   ]
+  },
+  {
+   "id": "u01l3",
+   "title": "Politesse et dépannage",
+   "tip": {
+    "title": "La place du verbe",
+    "body": "<p>Dans une phrase normale, le verbe conjugué est <b>toujours en 2e position</b> : <span class=\"de\">Ich verstehe nicht.</span></p><p>Dans une question oui/non, il passe en <b>1re position</b> : <span class=\"de\">Sprechen Sie Englisch?</span> (Parlez-vous anglais ?)</p>"
+   },
+   "words": [
+    {
+     "de": "Entschuldigung",
+     "fr": "Excusez-moi / Pardon"
+    },
+    {
+     "de": "kein Problem",
+     "fr": "pas de problème"
+    },
+    {
+     "de": "gern geschehen",
+     "fr": "avec plaisir / de rien"
+    },
+    {
+     "de": "Ich verstehe nicht.",
+     "fr": "Je ne comprends pas."
+    },
+    {
+     "de": "noch einmal",
+     "fr": "encore une fois"
+    },
+    {
+     "de": "langsam",
+     "fr": "lentement"
+    },
+    {
+     "de": "Sprechen Sie Englisch?",
+     "fr": "Parlez-vous anglais ?"
+    },
+    {
+     "de": "ein bisschen",
+     "fr": "un peu"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Entschuldigung, ich verstehe nicht.",
+     "fr": "Excusez-moi, je ne comprends pas."
+    },
+    {
+     "de": "Noch einmal, bitte!",
+     "fr": "Encore une fois, s'il vous plaît !"
+    },
+    {
+     "de": "Ja, ein bisschen.",
+     "fr": "Oui, un peu."
+    },
+    {
+     "de": "Kein Problem, gern geschehen!",
+     "fr": "Pas de problème, avec plaisir !"
+    },
+    {
+     "de": "Bitte langsam!",
+     "fr": "Lentement, s'il vous plaît !"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Premier matin au bureau",
+  "context": "Thomas arrive dans un bureau à Zurich et croise une collègue.",
+  "lines": [
+   {
+    "de": "Guten Morgen!",
+    "fr": "Bonjour !",
+    "who": "Lea"
+   },
+   {
+    "de": "Guten Morgen! Wie geht es Ihnen?",
+    "fr": "Bonjour ! Comment allez-vous ?",
+    "who": "Thomas"
+   },
+   {
+    "de": "Sehr gut, danke. Und Ihnen?",
+    "fr": "Très bien, merci. Et vous ?",
+    "who": "Lea"
+   },
+   {
+    "de": "Gut, danke. Entschuldigung, sprechen Sie Englisch?",
+    "fr": "Bien, merci. Excusez-moi, parlez-vous anglais ?",
+    "who": "Thomas"
+   },
+   {
+    "de": "Ja, ein bisschen. Kein Problem!",
+    "fr": "Oui, un peu. Pas de problème !",
+    "who": "Lea"
+   }
+  ],
+  "questions": [
+   {
+    "q": "À quel moment de la journée se passe la scène ?",
+    "options": [
+     "Le matin",
+     "Le soir",
+     "La nuit"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Comment va Lea ?",
+    "options": [
+     "Très bien",
+     "Pas très bien",
+     "Elle ne le dit pas"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lea parle-t-elle anglais ?",
+    "options": [
+     "Un peu",
+     "Pas du tout",
+     "Parfaitement"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

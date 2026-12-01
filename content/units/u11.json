@@ -1,0 +1,264 @@
+{
+ "id": "u11",
+ "level": "A1",
+ "title": "Achats et accusatif",
+ "desc": "Vêtements, couleurs, pronoms",
+ "lessons": [
+  {
+   "id": "u11l1",
+   "title": "Les vêtements",
+   "tip": {
+    "title": "L'accusatif : den / einen",
+    "body": "<p>Le complément d'objet direct est à l'accusatif. Seul le <b>masculin</b> change :</p><table><tr><th></th><th>nominatif</th><th>accusatif</th></tr><tr><td>masc.</td><td>der / ein Anzug</td><td><b>den / einen</b> Anzug</td></tr><tr><td>fém.</td><td>die / eine Hose</td><td>die / eine Hose</td></tr><tr><td>neutre</td><td>das / ein Hemd</td><td>das / ein Hemd</td></tr><tr><td>pluriel</td><td>die Schuhe</td><td>die Schuhe</td></tr></table>"
+   },
+   "words": [
+    {
+     "de": "Hemd",
+     "art": "das",
+     "fr": "la chemise",
+     "pl": "die Hemden"
+    },
+    {
+     "de": "Hose",
+     "art": "die",
+     "fr": "le pantalon"
+    },
+    {
+     "de": "Anzug",
+     "art": "der",
+     "fr": "le costume",
+     "pl": "die Anzüge"
+    },
+    {
+     "de": "Schuhe",
+     "art": "die",
+     "fr": "les chaussures",
+     "plonly": true,
+     "note": "toujours au pluriel"
+    },
+    {
+     "de": "Größe",
+     "art": "die",
+     "fr": "la taille"
+    },
+    {
+     "de": "anprobieren",
+     "fr": "essayer (un vêtement)"
+    },
+    {
+     "de": "zu",
+     "fr": "trop"
+    },
+    {
+     "de": "suchen",
+     "fr": "chercher"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich suche einen Anzug.",
+     "fr": "Je cherche un costume."
+    },
+    {
+     "de": "Kann ich das Hemd anprobieren?",
+     "fr": "Puis-je essayer la chemise ?"
+    },
+    {
+     "de": "Die Hose ist zu klein.",
+     "fr": "Le pantalon est trop petit."
+    },
+    {
+     "de": "Welche Größe haben Sie?",
+     "fr": "Quelle taille faites-vous ?"
+    }
+   ]
+  },
+  {
+   "id": "u11l2",
+   "title": "Les couleurs",
+   "tip": {
+    "title": "Couleurs et sons",
+    "body": "<p>Après <span class=\"de\">sein</span>, la couleur reste invariable : <span class=\"de\">Das Hemd ist weiß.</span></p><p><span class=\"de\">w</span> se prononce « v » : <span class=\"de\">weiß</span> = « vaïss ». <span class=\"de\">ei</span> = « aï », <span class=\"de\">au</span> = « ao ».</p>"
+   },
+   "words": [
+    {
+     "de": "schwarz",
+     "fr": "noir"
+    },
+    {
+     "de": "weiß",
+     "fr": "blanc"
+    },
+    {
+     "de": "blau",
+     "fr": "bleu"
+    },
+    {
+     "de": "rot",
+     "fr": "rouge"
+    },
+    {
+     "de": "grün",
+     "fr": "vert"
+    },
+    {
+     "de": "gelb",
+     "fr": "jaune"
+    },
+    {
+     "de": "grau",
+     "fr": "gris"
+    },
+    {
+     "de": "Farbe",
+     "art": "die",
+     "fr": "la couleur",
+     "pl": "die Farben"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Das Hemd ist weiß.",
+     "fr": "La chemise est blanche."
+    },
+    {
+     "de": "Mein Auto ist grau.",
+     "fr": "Ma voiture est grise."
+    },
+    {
+     "de": "Die Schweizer Fahne ist rot und weiß.",
+     "fr": "Le drapeau suisse est rouge et blanc."
+    },
+    {
+     "de": "Welche Farbe magst du?",
+     "fr": "Quelle couleur aimes-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "u11l3",
+   "title": "Me, te, le…",
+   "tip": {
+    "title": "Les pronoms à l'accusatif",
+    "body": "<table><tr><th>nominatif</th><th>accusatif</th><th>français</th></tr><tr><td>ich</td><td>mich</td><td>me</td></tr><tr><td>du</td><td>dich</td><td>te</td></tr><tr><td>er</td><td>ihn</td><td>le</td></tr><tr><td>sie</td><td>sie</td><td>la</td></tr><tr><td>wir</td><td>uns</td><td>nous</td></tr><tr><td>ihr</td><td>euch</td><td>vous</td></tr><tr><td>Sie</td><td>Sie</td><td>vous (poli)</td></tr></table>"
+   },
+   "words": [
+    {
+     "de": "mich",
+     "fr": "me / moi"
+    },
+    {
+     "de": "dich",
+     "fr": "te / toi"
+    },
+    {
+     "de": "ihn",
+     "fr": "le (masc.)"
+    },
+    {
+     "de": "uns",
+     "fr": "nous"
+    },
+    {
+     "de": "euch",
+     "fr": "vous (pluriel familier)"
+    },
+    {
+     "de": "kennen",
+     "fr": "connaître"
+    },
+    {
+     "de": "finden",
+     "fr": "trouver"
+    },
+    {
+     "de": "fragen",
+     "fr": "demander"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich finde ihn sehr nett.",
+     "fr": "Je le trouve très sympa."
+    },
+    {
+     "de": "Rufst du mich morgen an?",
+     "fr": "Tu m'appelles demain ?"
+    },
+    {
+     "de": "Wir sehen euch am Freitag.",
+     "fr": "On vous voit vendredi."
+    },
+    {
+     "de": "Kennst du sie?",
+     "fr": "Tu la connais ?"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Un costume pour un entretien",
+  "context": "Thomas cherche un costume dans un magasin.",
+  "lines": [
+   {
+    "de": "Guten Tag! Kann ich Ihnen helfen?",
+    "fr": "Bonjour ! Puis-je vous aider ?",
+    "who": "Verkäufer"
+   },
+   {
+    "de": "Ja, ich suche einen Anzug für ein Vorstellungsgespräch.",
+    "fr": "Oui, je cherche un costume pour un entretien d'embauche.",
+    "who": "Thomas"
+   },
+   {
+    "de": "Welche Farbe möchten Sie?",
+    "fr": "Quelle couleur souhaitez-vous ?",
+    "who": "Verkäufer"
+   },
+   {
+    "de": "Blau oder grau. Und ein weißes Hemd.",
+    "fr": "Bleu ou gris. Et une chemise blanche.",
+    "who": "Thomas"
+   },
+   {
+    "de": "Hier, probieren Sie diesen Anzug an.",
+    "fr": "Tenez, essayez ce costume.",
+    "who": "Verkäufer"
+   },
+   {
+    "de": "Er ist ein bisschen zu groß.",
+    "fr": "Il est un peu trop grand.",
+    "who": "Thomas"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Pourquoi Thomas a-t-il besoin d'un costume ?",
+    "options": [
+     "Pour un entretien d'embauche",
+     "Pour un mariage",
+     "Pour voyager"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quelles couleurs veut-il ?",
+    "options": [
+     "Bleu ou gris",
+     "Noir ou blanc",
+     "Vert ou jaune"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quel est le problème du costume ?",
+    "options": [
+     "Il est un peu trop grand",
+     "Il est trop cher",
+     "Il est trop petit"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

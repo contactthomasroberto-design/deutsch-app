@@ -1,0 +1,266 @@
+{
+ "id": "u07",
+ "level": "A1",
+ "title": "Au travail",
+ "desc": "Réunions, téléphone, rendez-vous",
+ "lessons": [
+  {
+   "id": "u07l1",
+   "title": "L'entreprise",
+   "tip": {
+    "title": "Les mots composés",
+    "body": "<p>L'allemand colle les mots ensemble. C'est le <b>dernier</b> mot qui donne le genre :</p><p><span class=\"de\">die Besprechung</span> + <span class=\"de\">der Raum</span> → <span class=\"a-der\">der</span> Besprechungsraum (la salle de réunion)</p><p>Lis un mot long en partant de la fin : c'est le mot principal.</p>"
+   },
+   "words": [
+    {
+     "de": "Chef",
+     "art": "der",
+     "fr": "le chef"
+    },
+    {
+     "de": "Chefin",
+     "art": "die",
+     "fr": "la cheffe"
+    },
+    {
+     "de": "Firma",
+     "art": "die",
+     "fr": "l'entreprise",
+     "pl": "die Firmen"
+    },
+    {
+     "de": "Team",
+     "art": "das",
+     "fr": "l'équipe"
+    },
+    {
+     "de": "Besprechung",
+     "art": "die",
+     "fr": "la réunion"
+    },
+    {
+     "de": "E-Mail",
+     "art": "die",
+     "fr": "l'e-mail"
+    },
+    {
+     "de": "Bericht",
+     "art": "der",
+     "fr": "le rapport"
+    },
+    {
+     "de": "Projekt",
+     "art": "das",
+     "fr": "le projet"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Die Besprechung beginnt um neun Uhr.",
+     "fr": "La réunion commence à neuf heures."
+    },
+    {
+     "de": "Ich schreibe eine E-Mail.",
+     "fr": "J'écris un e-mail."
+    },
+    {
+     "de": "Der Bericht ist fertig.",
+     "fr": "Le rapport est prêt."
+    },
+    {
+     "de": "Unser Team ist klein.",
+     "fr": "Notre équipe est petite."
+    }
+   ]
+  },
+  {
+   "id": "u07l2",
+   "title": "Au téléphone",
+   "tip": {
+    "title": "Les verbes à particule séparable",
+    "body": "<p>Certains verbes ont une particule qui part <b>à la fin</b> de la phrase :</p><p><span class=\"de\">anrufen</span> → Ich <b>rufe</b> Sie morgen <b>an</b>.</p><p><span class=\"de\">zurückrufen</span> → Ich <b>rufe</b> Sie <b>zurück</b>.</p><p>C'est très fréquent : guette toujours la fin de la phrase.</p>"
+   },
+   "words": [
+    {
+     "de": "anrufen",
+     "fr": "appeler (au téléphone)"
+    },
+    {
+     "de": "zurückrufen",
+     "fr": "rappeler"
+    },
+    {
+     "de": "Nachricht",
+     "art": "die",
+     "fr": "le message",
+     "pl": "die Nachrichten"
+    },
+    {
+     "de": "Moment, bitte",
+     "fr": "Un instant, s'il vous plaît"
+    },
+    {
+     "de": "verbinden",
+     "fr": "mettre en relation"
+    },
+    {
+     "de": "leider",
+     "fr": "malheureusement"
+    },
+    {
+     "de": "erreichen",
+     "fr": "joindre"
+    },
+    {
+     "de": "morgen",
+     "fr": "demain"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Kann ich bitte mit Frau Huber sprechen?",
+     "fr": "Puis-je parler à Madame Huber, s'il vous plaît ?"
+    },
+    {
+     "de": "Moment, ich verbinde Sie.",
+     "fr": "Un instant, je vous mets en relation."
+    },
+    {
+     "de": "Sie ist leider nicht da.",
+     "fr": "Elle n'est malheureusement pas là."
+    },
+    {
+     "de": "Ich rufe Sie morgen zurück.",
+     "fr": "Je vous rappelle demain."
+    }
+   ]
+  },
+  {
+   "id": "u07l3",
+   "title": "Fixer un rendez-vous",
+   "tip": {
+    "title": "Proposer, annuler, reporter",
+    "body": "<p><span class=\"de\">Passt Ihnen…?</span> = Est-ce que… vous convient ?</p><p><span class=\"de\">absagen</span> (annuler) et <span class=\"de\">verschieben</span> (reporter) s'utilisent souvent avec <span class=\"de\">müssen</span> ou <span class=\"de\">können</span> : le verbe principal va à la fin.</p><p><span class=\"de\">Ich muss den Termin leider absagen.</span></p>"
+   },
+   "words": [
+    {
+     "de": "Woche",
+     "art": "die",
+     "fr": "la semaine",
+     "pl": "die Wochen"
+    },
+    {
+     "de": "nächste Woche",
+     "fr": "la semaine prochaine"
+    },
+    {
+     "de": "passen",
+     "fr": "convenir"
+    },
+    {
+     "de": "vereinbaren",
+     "fr": "fixer (un rendez-vous)"
+    },
+    {
+     "de": "absagen",
+     "fr": "annuler"
+    },
+    {
+     "de": "verschieben",
+     "fr": "reporter"
+    },
+    {
+     "de": "können",
+     "fr": "pouvoir"
+    },
+    {
+     "de": "müssen",
+     "fr": "devoir"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Passt Ihnen morgen um zehn Uhr?",
+     "fr": "Demain à dix heures, ça vous convient ?"
+    },
+    {
+     "de": "Ich muss den Termin leider absagen.",
+     "fr": "Je dois malheureusement annuler le rendez-vous."
+    },
+    {
+     "de": "Können wir die Besprechung verschieben?",
+     "fr": "Pouvons-nous reporter la réunion ?"
+    },
+    {
+     "de": "Wir vereinbaren einen Termin für nächste Woche.",
+     "fr": "Nous fixons un rendez-vous pour la semaine prochaine."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Un appel client",
+  "context": "Thomas répond au téléphone au bureau.",
+  "lines": [
+   {
+    "de": "Guten Tag, hier ist Peter Brunner. Kann ich mit Frau Huber sprechen?",
+    "fr": "Bonjour, ici Peter Brunner. Puis-je parler à Madame Huber ?",
+    "who": "Herr Brunner"
+   },
+   {
+    "de": "Guten Tag, Herr Brunner. Frau Huber ist leider nicht da.",
+    "fr": "Bonjour, Monsieur Brunner. Madame Huber n'est malheureusement pas là.",
+    "who": "Thomas"
+   },
+   {
+    "de": "Schade. Wir haben morgen einen Termin. Können wir ihn verschieben?",
+    "fr": "Dommage. Nous avons rendez-vous demain. Pouvons-nous le reporter ?",
+    "who": "Herr Brunner"
+   },
+   {
+    "de": "Natürlich. Passt Ihnen nächste Woche?",
+    "fr": "Bien sûr. La semaine prochaine vous convient ?",
+    "who": "Thomas"
+   },
+   {
+    "de": "Ja, gern. Sie kann mich zurückrufen.",
+    "fr": "Oui, volontiers. Elle peut me rappeler.",
+    "who": "Herr Brunner"
+   },
+   {
+    "de": "Gut, ich gebe ihr die Nachricht.",
+    "fr": "Bien, je lui transmets le message.",
+    "who": "Thomas"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Que veut Herr Brunner ?",
+    "options": [
+     "Reporter un rendez-vous",
+     "Annuler un contrat",
+     "Envoyer un rapport"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quand avait lieu le rendez-vous ?",
+    "options": [
+     "Demain",
+     "Aujourd'hui",
+     "La semaine prochaine"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Que fera Frau Huber ?",
+    "options": [
+     "Rappeler Herr Brunner",
+     "Écrire un e-mail",
+     "Venir demain"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

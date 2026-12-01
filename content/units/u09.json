@@ -1,0 +1,274 @@
+{
+ "id": "u09",
+ "level": "A1",
+ "title": "Le temps qui passe",
+ "desc": "Jours, heures, routine",
+ "lessons": [
+  {
+   "id": "u09l1",
+   "title": "Les jours",
+   "tip": {
+    "title": "am + jour",
+    "body": "<p>Tous les jours sont masculins : <span class=\"de\">der Montag</span>.</p><p>Pour dire « lundi » ou « le lundi » : <span class=\"de\">am Montag</span>. Pour une habitude : <span class=\"de\">montags</span> (tous les lundis).</p>"
+   },
+   "words": [
+    {
+     "de": "Montag",
+     "art": "der",
+     "fr": "lundi"
+    },
+    {
+     "de": "Dienstag",
+     "art": "der",
+     "fr": "mardi"
+    },
+    {
+     "de": "Mittwoch",
+     "art": "der",
+     "fr": "mercredi"
+    },
+    {
+     "de": "Donnerstag",
+     "art": "der",
+     "fr": "jeudi"
+    },
+    {
+     "de": "Freitag",
+     "art": "der",
+     "fr": "vendredi"
+    },
+    {
+     "de": "Samstag",
+     "art": "der",
+     "fr": "samedi"
+    },
+    {
+     "de": "Sonntag",
+     "art": "der",
+     "fr": "dimanche"
+    },
+    {
+     "de": "Tag",
+     "art": "der",
+     "fr": "le jour",
+     "pl": "die Tage"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Am Montag arbeite ich im Büro.",
+     "fr": "Le lundi, je travaille au bureau."
+    },
+    {
+     "de": "Heute ist Freitag!",
+     "fr": "Aujourd'hui, c'est vendredi !"
+    },
+    {
+     "de": "Am Sonntag schlafe ich lange.",
+     "fr": "Le dimanche, je dors longtemps."
+    },
+    {
+     "de": "Der Termin ist am Mittwoch.",
+     "fr": "Le rendez-vous est mercredi."
+    }
+   ]
+  },
+  {
+   "id": "u09l2",
+   "title": "L'heure",
+   "tip": {
+    "title": "Attention au piège de halb",
+    "body": "<p><span class=\"de\">halb neun</span> = <b>8 h 30</b> (la moitié <i>vers</i> neuf heures), pas 9 h 30 !</p><table><tr><th>heure</th><th>allemand</th></tr><tr><td>8 h 15</td><td>Viertel nach acht</td></tr><tr><td>8 h 30</td><td>halb neun</td></tr><tr><td>8 h 45</td><td>Viertel vor neun</td></tr><tr><td>17 h 00</td><td>siebzehn Uhr</td></tr></table><p>Au travail et pour les trains, on utilise surtout l'heure sur 24 h.</p>"
+   },
+   "words": [
+    {
+     "de": "Wie spät ist es?",
+     "fr": "Quelle heure est-il ?"
+    },
+    {
+     "de": "Stunde",
+     "art": "die",
+     "fr": "l'heure (durée)",
+     "pl": "die Stunden"
+    },
+    {
+     "de": "Minute",
+     "art": "die",
+     "fr": "la minute",
+     "pl": "die Minuten"
+    },
+    {
+     "de": "halb",
+     "fr": "demi"
+    },
+    {
+     "de": "Viertel nach",
+     "fr": "et quart"
+    },
+    {
+     "de": "Viertel vor",
+     "fr": "moins le quart"
+    },
+    {
+     "de": "früh",
+     "fr": "tôt"
+    },
+    {
+     "de": "spät",
+     "fr": "tard"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Es ist halb neun.",
+     "fr": "Il est huit heures et demie."
+    },
+    {
+     "de": "Es ist Viertel nach drei.",
+     "fr": "Il est trois heures et quart."
+    },
+    {
+     "de": "Der Zug fährt um sieben Uhr.",
+     "fr": "Le train part à sept heures."
+    },
+    {
+     "de": "Ich komme heute spät.",
+     "fr": "J'arrive tard aujourd'hui."
+    }
+   ],
+   "pairs": [
+    {
+     "words": [
+      "Ofen",
+      "offen"
+     ],
+     "hint": "o long (Ofen, le four) contre o court (offen, ouvert)."
+    }
+   ]
+  },
+  {
+   "id": "u09l3",
+   "title": "La routine",
+   "tip": {
+    "title": "Feierabend",
+    "body": "<p><span class=\"de\">der Feierabend</span>, c'est la fin de la journée de travail. <span class=\"de\">Schönen Feierabend!</span> se dit en quittant le bureau.</p><p>Beaucoup de verbes de la routine sont séparables : <span class=\"de\">aufstehen</span> → Ich <b>stehe</b> um sechs Uhr <b>auf</b>.</p>"
+   },
+   "words": [
+    {
+     "de": "aufstehen",
+     "fr": "se lever"
+    },
+    {
+     "de": "frühstücken",
+     "fr": "prendre le petit-déjeuner"
+    },
+    {
+     "de": "anfangen",
+     "fr": "commencer"
+    },
+    {
+     "de": "Feierabend",
+     "art": "der",
+     "fr": "la fin de la journée de travail"
+    },
+    {
+     "de": "nach Hause gehen",
+     "fr": "rentrer à la maison"
+    },
+    {
+     "de": "duschen",
+     "fr": "se doucher"
+    },
+    {
+     "de": "Morgen",
+     "art": "der",
+     "fr": "le matin"
+    },
+    {
+     "de": "Abend",
+     "art": "der",
+     "fr": "le soir"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich stehe um sechs Uhr auf.",
+     "fr": "Je me lève à six heures."
+    },
+    {
+     "de": "Die Arbeit fängt um acht Uhr an.",
+     "fr": "Le travail commence à huit heures."
+    },
+    {
+     "de": "Um achtzehn Uhr mache ich Feierabend.",
+     "fr": "À dix-huit heures, je finis ma journée."
+    },
+    {
+     "de": "Am Abend koche ich.",
+     "fr": "Le soir, je cuisine."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Organiser la semaine",
+  "context": "Thomas cale une réunion avec sa responsable.",
+  "lines": [
+   {
+    "de": "Haben Sie am Dienstag Zeit?",
+    "fr": "Avez-vous le temps mardi ?",
+    "who": "Frau Huber"
+   },
+   {
+    "de": "Am Dienstag fahre ich nach Genf. Passt Ihnen Mittwoch?",
+    "fr": "Mardi, je vais à Genève. Mercredi vous convient ?",
+    "who": "Thomas"
+   },
+   {
+    "de": "Ja. Um wie viel Uhr?",
+    "fr": "Oui. À quelle heure ?",
+    "who": "Frau Huber"
+   },
+   {
+    "de": "Um halb zehn?",
+    "fr": "À neuf heures et demie ?",
+    "who": "Thomas"
+   },
+   {
+    "de": "Perfekt. Und danach machen wir früh Feierabend!",
+    "fr": "Parfait. Et ensuite, on finit tôt !",
+    "who": "Frau Huber"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Pourquoi Thomas n'est-il pas libre mardi ?",
+    "options": [
+     "Il va à Genève",
+     "Il est malade",
+     "Il a un cours"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "À quelle heure est la réunion ?",
+    "options": [
+     "9 h 30",
+     "10 h 30",
+     "10 h 00"
+    ],
+    "answer": 0,
+    "explain": "halb zehn = la moitié vers dix heures = 9 h 30."
+   },
+   {
+    "q": "Quel jour ?",
+    "options": [
+     "Mercredi",
+     "Mardi",
+     "Jeudi"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

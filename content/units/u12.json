@@ -1,0 +1,276 @@
+{
+ "id": "u12",
+ "level": "A1",
+ "title": "Premiers mots de finance",
+ "desc": "Banque, marchés, gestion de fortune",
+ "lessons": [
+  {
+   "id": "u12l1",
+   "title": "À la banque",
+   "tip": {
+    "title": "Le vocabulaire de la banque",
+    "body": "<p>Beaucoup de mots financiers sont des composés : <span class=\"de\">das Konto</span> + <span class=\"de\">die Eröffnung</span> → <span class=\"a-die\">die</span> Kontoeröffnung (l'ouverture de compte).</p><p><span class=\"de\">die Zinsen</span> (les intérêts) s'emploie presque toujours au pluriel.</p>"
+   },
+   "words": [
+    {
+     "de": "Konto",
+     "art": "das",
+     "fr": "le compte",
+     "pl": "die Konten"
+    },
+    {
+     "de": "Karte",
+     "art": "die",
+     "fr": "la carte",
+     "pl": "die Karten"
+    },
+    {
+     "de": "Kunde",
+     "art": "der",
+     "fr": "le client",
+     "pl": "die Kunden"
+    },
+    {
+     "de": "Kundin",
+     "art": "die",
+     "fr": "la cliente"
+    },
+    {
+     "de": "überweisen",
+     "fr": "virer (de l'argent)"
+    },
+    {
+     "de": "sparen",
+     "fr": "épargner"
+    },
+    {
+     "de": "Zinsen",
+     "art": "die",
+     "fr": "les intérêts",
+     "plonly": true,
+     "note": "toujours au pluriel"
+    },
+    {
+     "de": "eröffnen",
+     "fr": "ouvrir (un compte)"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich möchte ein Konto eröffnen.",
+     "fr": "Je voudrais ouvrir un compte."
+    },
+    {
+     "de": "Der Kunde möchte Geld überweisen.",
+     "fr": "Le client veut virer de l'argent."
+    },
+    {
+     "de": "Die Zinsen sind niedrig.",
+     "fr": "Les taux d'intérêt sont bas."
+    },
+    {
+     "de": "Ich spare jeden Monat.",
+     "fr": "J'épargne chaque mois."
+    }
+   ]
+  },
+  {
+   "id": "u12l2",
+   "title": "Les marchés",
+   "tip": {
+    "title": "Monter et baisser",
+    "body": "<p><span class=\"de\">steigen</span> (monter) et <span class=\"de\">fallen</span> (baisser) sont les verbes de base des marchés. <span class=\"de\">fallen</span> change de voyelle : <span class=\"de\">der Kurs fällt</span>.</p><p>La Bourse suisse, <span class=\"de\">SIX Swiss Exchange</span>, est à Zurich.</p>"
+   },
+   "words": [
+    {
+     "de": "Aktie",
+     "art": "die",
+     "fr": "l'action",
+     "pl": "die Aktien"
+    },
+    {
+     "de": "Börse",
+     "art": "die",
+     "fr": "la Bourse"
+    },
+    {
+     "de": "Kurs",
+     "art": "der",
+     "fr": "le cours",
+     "pl": "die Kurse"
+    },
+    {
+     "de": "steigen",
+     "fr": "monter"
+    },
+    {
+     "de": "fallen",
+     "fr": "baisser"
+    },
+    {
+     "de": "Rendite",
+     "art": "die",
+     "fr": "le rendement"
+    },
+    {
+     "de": "Risiko",
+     "art": "das",
+     "fr": "le risque",
+     "pl": "die Risiken"
+    },
+    {
+     "de": "Markt",
+     "art": "der",
+     "fr": "le marché",
+     "pl": "die Märkte"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Der Kurs der Aktie steigt.",
+     "fr": "Le cours de l'action monte."
+    },
+    {
+     "de": "Die Börse fällt heute.",
+     "fr": "La Bourse baisse aujourd'hui."
+    },
+    {
+     "de": "Das Risiko ist hoch.",
+     "fr": "Le risque est élevé."
+    },
+    {
+     "de": "Die Rendite ist gut.",
+     "fr": "Le rendement est bon."
+    }
+   ]
+  },
+  {
+   "id": "u12l3",
+   "title": "Gestion de fortune",
+   "tip": {
+    "title": "Le monde des GFI en allemand",
+    "body": "<p>Un gérant de fortune indépendant (GFI) se dit <span class=\"de\">unabhängiger Vermögensverwalter</span>.</p><p><span class=\"de\">das Vermögen</span> (la fortune) + <span class=\"de\">die Verwaltung</span> (la gestion) → <span class=\"a-die\">die</span> Vermögensverwaltung.</p><p><span class=\"de\">anlegen</span> (investir) est séparable : <span class=\"de\">Der Kunde legt sein Geld an.</span></p>"
+   },
+   "words": [
+    {
+     "de": "Vermögensverwaltung",
+     "art": "die",
+     "fr": "la gestion de fortune"
+    },
+    {
+     "de": "Vermögensverwalter",
+     "art": "der",
+     "fr": "le gérant de fortune"
+    },
+    {
+     "de": "Portfolio",
+     "art": "das",
+     "fr": "le portefeuille"
+    },
+    {
+     "de": "anlegen",
+     "fr": "investir / placer"
+    },
+    {
+     "de": "Anlage",
+     "art": "die",
+     "fr": "le placement",
+     "pl": "die Anlagen"
+    },
+    {
+     "de": "Fonds",
+     "art": "der",
+     "fr": "le fonds"
+    },
+    {
+     "de": "Beratung",
+     "art": "die",
+     "fr": "le conseil"
+    },
+    {
+     "de": "unabhängig",
+     "fr": "indépendant"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Wir sind ein unabhängiger Vermögensverwalter.",
+     "fr": "Nous sommes un gérant de fortune indépendant."
+    },
+    {
+     "de": "Der Kunde möchte langfristig anlegen.",
+     "fr": "Le client veut investir à long terme."
+    },
+    {
+     "de": "Das Portfolio ist gut diversifiziert.",
+     "fr": "Le portefeuille est bien diversifié."
+    },
+    {
+     "de": "Die Beratung ist persönlich.",
+     "fr": "Le conseil est personnalisé."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Rendez-vous client",
+  "context": "Un gérant reçoit une cliente dans son bureau à Zurich.",
+  "lines": [
+   {
+    "de": "Guten Tag, Frau Meier. Wie kann ich Ihnen helfen?",
+    "fr": "Bonjour, Madame Meier. Comment puis-je vous aider ?",
+    "who": "Vermögensverwalter"
+   },
+   {
+    "de": "Ich möchte mein Geld langfristig anlegen.",
+    "fr": "Je voudrais investir mon argent à long terme.",
+    "who": "Frau Meier"
+   },
+   {
+    "de": "Gut. Wie viel Risiko möchten Sie?",
+    "fr": "Bien. Combien de risque souhaitez-vous ?",
+    "who": "Vermögensverwalter"
+   },
+   {
+    "de": "Nicht zu viel. Aktien sind mir zu riskant.",
+    "fr": "Pas trop. Les actions sont trop risquées pour moi.",
+    "who": "Frau Meier"
+   },
+   {
+    "de": "Dann empfehle ich ein Portfolio mit Fonds und Anleihen.",
+    "fr": "Alors je recommande un portefeuille avec des fonds et des obligations.",
+    "who": "Vermögensverwalter"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Que veut Frau Meier ?",
+    "options": [
+     "Investir à long terme",
+     "Ouvrir un compte courant",
+     "Acheter des actions"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quel est son rapport au risque ?",
+    "options": [
+     "Elle veut peu de risque",
+     "Elle aime le risque",
+     "Elle ne sait pas"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Que propose le gérant ?",
+    "options": [
+     "Des fonds et des obligations",
+     "Uniquement des actions",
+     "Un crédit"
+    ],
+    "answer": 0,
+    "explain": "die Anleihe = l'obligation. Tu reverras ce mot au niveau A2."
+   }
+  ]
+ }
+}

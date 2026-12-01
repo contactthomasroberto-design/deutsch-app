@@ -1,0 +1,275 @@
+{
+ "id": "u04",
+ "level": "A1",
+ "title": "der, die, das",
+ "desc": "Les objets et les trois genres",
+ "lessons": [
+  {
+   "id": "u04l1",
+   "title": "Au bureau",
+   "tip": {
+    "title": "Trois genres à apprendre avec le nom",
+    "body": "<p>L'allemand a trois genres : <span class=\"a-der\">der</span> (masculin), <span class=\"a-die\">die</span> (féminin), <span class=\"a-das\">das</span> (neutre). Le genre ne correspond souvent <b>pas</b> au français : <span class=\"de\">der Tisch</span> (la table).</p><p>La règle d'or : <b>apprends toujours le nom avec son article</b>, comme un seul bloc. Les couleurs de l'app t'y aident.</p><p>Tous les noms prennent une <b>majuscule</b>.</p>"
+   },
+   "words": [
+    {
+     "de": "Tisch",
+     "art": "der",
+     "fr": "la table",
+     "pl": "die Tische"
+    },
+    {
+     "de": "Stuhl",
+     "art": "der",
+     "fr": "la chaise",
+     "pl": "die Stühle"
+    },
+    {
+     "de": "Computer",
+     "art": "der",
+     "fr": "l'ordinateur"
+    },
+    {
+     "de": "Lampe",
+     "art": "die",
+     "fr": "la lampe"
+    },
+    {
+     "de": "Tasse",
+     "art": "die",
+     "fr": "la tasse"
+    },
+    {
+     "de": "Buch",
+     "art": "das",
+     "fr": "le livre",
+     "pl": "die Bücher"
+    },
+    {
+     "de": "Handy",
+     "art": "das",
+     "fr": "le portable"
+    },
+    {
+     "de": "Büro",
+     "art": "das",
+     "fr": "le bureau (pièce)"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Das ist der Computer.",
+     "fr": "C'est l'ordinateur."
+    },
+    {
+     "de": "Wo ist das Handy?",
+     "fr": "Où est le portable ?"
+    },
+    {
+     "de": "Die Tasse ist hier.",
+     "fr": "La tasse est ici."
+    },
+    {
+     "de": "Der Stuhl ist neu.",
+     "fr": "La chaise est neuve."
+    }
+   ]
+  },
+  {
+   "id": "u04l2",
+   "title": "Un, une : ein, eine",
+   "tip": {
+    "title": "L'article indéfini",
+    "body": "<table><tr><th>défini</th><th>indéfini</th></tr><tr><td><span class=\"a-der\">der</span> Drucker</td><td><span class=\"a-der\">ein</span> Drucker</td></tr><tr><td><span class=\"a-die\">die</span> Tür</td><td><span class=\"a-die\">eine</span> Tür</td></tr><tr><td><span class=\"a-das\">das</span> Fenster</td><td><span class=\"a-das\">ein</span> Fenster</td></tr></table><p>Masculin et neutre : <span class=\"de\">ein</span>. Féminin : <span class=\"de\">eine</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "ein",
+     "fr": "un (masc./neutre)"
+    },
+    {
+     "de": "eine",
+     "fr": "une (fém.)"
+    },
+    {
+     "de": "Schlüssel",
+     "art": "der",
+     "fr": "la clé"
+    },
+    {
+     "de": "Tür",
+     "art": "die",
+     "fr": "la porte",
+     "pl": "die Türen"
+    },
+    {
+     "de": "Fenster",
+     "art": "das",
+     "fr": "la fenêtre"
+    },
+    {
+     "de": "Drucker",
+     "art": "der",
+     "fr": "l'imprimante"
+    },
+    {
+     "de": "Kollegin",
+     "art": "die",
+     "fr": "la collègue",
+     "pl": "die Kolleginnen"
+    },
+    {
+     "de": "offen",
+     "fr": "ouvert"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Das ist ein Drucker.",
+     "fr": "C'est une imprimante."
+    },
+    {
+     "de": "Ich habe eine Kollegin aus Basel.",
+     "fr": "J'ai une collègue de Bâle."
+    },
+    {
+     "de": "Das Fenster ist offen.",
+     "fr": "La fenêtre est ouverte."
+    },
+    {
+     "de": "Wo ist der Schlüssel?",
+     "fr": "Où est la clé ?"
+    }
+   ],
+   "pairs": [
+    {
+     "words": [
+      "Tür",
+      "Tier"
+     ],
+     "hint": "ü (lèvres arrondies) contre ie (lèvres étirées)."
+    }
+   ]
+  },
+  {
+   "id": "u04l3",
+   "title": "La négation",
+   "tip": {
+    "title": "kein ou nicht ?",
+    "body": "<p><span class=\"de\">kein / keine</span> nie un nom qui aurait « un » ou pas d'article : <span class=\"de\">Ich habe keine Zeit.</span> (Je n'ai pas le temps.)</p><p><span class=\"de\">nicht</span> nie tout le reste (verbe, adjectif, nom avec der/die/das) : <span class=\"de\">Das Büro ist nicht groß.</span></p>"
+   },
+   "words": [
+    {
+     "de": "kein",
+     "fr": "pas de (masc./neutre)"
+    },
+    {
+     "de": "keine",
+     "fr": "pas de (fém./pluriel)"
+    },
+    {
+     "de": "nicht",
+     "fr": "ne… pas"
+    },
+    {
+     "de": "hier",
+     "fr": "ici"
+    },
+    {
+     "de": "da",
+     "fr": "là"
+    },
+    {
+     "de": "groß",
+     "fr": "grand"
+    },
+    {
+     "de": "klein",
+     "fr": "petit"
+    },
+    {
+     "de": "neu",
+     "fr": "neuf / nouveau"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Das ist kein Problem.",
+     "fr": "Ce n'est pas un problème."
+    },
+    {
+     "de": "Ich habe keine Zeit.",
+     "fr": "Je n'ai pas le temps."
+    },
+    {
+     "de": "Das Büro ist nicht groß.",
+     "fr": "Le bureau n'est pas grand."
+    },
+    {
+     "de": "Der Computer ist da.",
+     "fr": "L'ordinateur est là."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Le nouveau poste de travail",
+  "context": "La responsable montre son bureau à Thomas.",
+  "lines": [
+   {
+    "de": "Das ist Ihr Büro. Es ist nicht groß.",
+    "fr": "Voici votre bureau. Il n'est pas grand.",
+    "who": "Frau Huber"
+   },
+   {
+    "de": "Kein Problem. Der Tisch ist schön!",
+    "fr": "Pas de problème. La table est belle !",
+    "who": "Thomas"
+   },
+   {
+    "de": "Hier ist der Computer und da ist der Drucker.",
+    "fr": "Ici, c'est l'ordinateur, et là, l'imprimante.",
+    "who": "Frau Huber"
+   },
+   {
+    "de": "Und wo ist der Schlüssel?",
+    "fr": "Et où est la clé ?",
+    "who": "Thomas"
+   },
+   {
+    "de": "Der Schlüssel ist hier. Die Tür ist immer offen.",
+    "fr": "La clé est ici. La porte est toujours ouverte.",
+    "who": "Frau Huber"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Comment est le bureau ?",
+    "options": [
+     "Pas très grand",
+     "Très grand",
+     "Neuf"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Où est l'imprimante ?",
+    "options": [
+     "Là-bas",
+     "Ici",
+     "Il n'y en a pas"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Que dit Frau Huber de la porte ?",
+    "options": [
+     "Elle est toujours ouverte",
+     "Elle est fermée",
+     "Elle est cassée"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

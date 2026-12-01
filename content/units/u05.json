@@ -1,0 +1,277 @@
+{
+ "id": "u05",
+ "level": "A1",
+ "title": "Au café",
+ "desc": "Commander, manger, payer",
+ "lessons": [
+  {
+   "id": "u05l1",
+   "title": "Je voudrais…",
+   "tip": {
+    "title": "einen Kaffee : le premier accusatif",
+    "body": "<p>Après <span class=\"de\">ich möchte</span> (je voudrais), le nom est complément d'objet : c'est l'<b>accusatif</b>. Seul le masculin change :</p><table><tr><th></th><th>nominatif</th><th>accusatif</th></tr><tr><td>masc.</td><td>ein Kaffee</td><td><b>einen</b> Kaffee</td></tr><tr><td>fém.</td><td>eine Suppe</td><td>eine Suppe</td></tr><tr><td>neutre</td><td>ein Wasser</td><td>ein Wasser</td></tr></table><p>En Suisse, le croissant s'appelle <span class=\"de\">das Gipfeli</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "Kaffee",
+     "art": "der",
+     "fr": "le café"
+    },
+    {
+     "de": "Tee",
+     "art": "der",
+     "fr": "le thé"
+    },
+    {
+     "de": "Wasser",
+     "art": "das",
+     "fr": "l'eau"
+    },
+    {
+     "de": "Milch",
+     "art": "die",
+     "fr": "le lait"
+    },
+    {
+     "de": "Brot",
+     "art": "das",
+     "fr": "le pain"
+    },
+    {
+     "de": "Gipfeli",
+     "art": "das",
+     "fr": "le croissant (suisse)"
+    },
+    {
+     "de": "ich möchte",
+     "fr": "je voudrais"
+    },
+    {
+     "de": "mit",
+     "fr": "avec"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich möchte einen Kaffee, bitte.",
+     "fr": "Je voudrais un café, s'il vous plaît."
+    },
+    {
+     "de": "Einen Tee mit Milch, bitte.",
+     "fr": "Un thé avec du lait, s'il vous plaît."
+    },
+    {
+     "de": "Ein Wasser und ein Gipfeli.",
+     "fr": "Une eau et un croissant."
+    },
+    {
+     "de": "Möchten Sie Milch?",
+     "fr": "Voulez-vous du lait ?"
+    }
+   ],
+   "pairs": [
+    {
+     "words": [
+      "Bett",
+      "Beet"
+     ],
+     "hint": "Voyelle courte (Bett) contre voyelle longue (Beet)."
+    }
+   ]
+  },
+  {
+   "id": "u05l2",
+   "title": "Manger et boire",
+   "tip": {
+    "title": "essen et gern",
+    "body": "<p><span class=\"de\">essen</span> change de voyelle : ich esse, <b>du isst</b>, <b>er isst</b>.</p><p>Pour dire qu'on aime faire quelque chose, on ajoute <span class=\"de\">gern</span> après le verbe : <span class=\"de\">Ich esse gern Käse.</span> (J'aime manger du fromage.)</p>"
+   },
+   "words": [
+    {
+     "de": "essen",
+     "fr": "manger"
+    },
+    {
+     "de": "trinken",
+     "fr": "boire"
+    },
+    {
+     "de": "Apfel",
+     "art": "der",
+     "fr": "la pomme",
+     "pl": "die Äpfel"
+    },
+    {
+     "de": "Käse",
+     "art": "der",
+     "fr": "le fromage"
+    },
+    {
+     "de": "Suppe",
+     "art": "die",
+     "fr": "la soupe"
+    },
+    {
+     "de": "Salat",
+     "art": "der",
+     "fr": "la salade"
+    },
+    {
+     "de": "lecker",
+     "fr": "délicieux"
+    },
+    {
+     "de": "gern",
+     "fr": "volontiers (aimer faire)"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Ich esse einen Apfel.",
+     "fr": "Je mange une pomme."
+    },
+    {
+     "de": "Wir trinken Wasser.",
+     "fr": "Nous buvons de l'eau."
+    },
+    {
+     "de": "Der Käse ist sehr lecker!",
+     "fr": "Le fromage est délicieux !"
+    },
+    {
+     "de": "Isst du gern Salat?",
+     "fr": "Aimes-tu la salade ?"
+    }
+   ]
+  },
+  {
+   "id": "u05l3",
+   "title": "Au restaurant",
+   "tip": {
+    "title": "Le verbe à la fin",
+    "body": "<p>Avec un verbe de modalité (<span class=\"de\">möchten, können, müssen</span>), le 2e verbe va à l'infinitif <b>à la fin</b> : <span class=\"de\">Ich möchte bestellen.</span></p><p>Au moment de payer, on te demandera souvent : <span class=\"de\">Zusammen oder getrennt?</span> (ensemble ou séparément ?)</p>"
+   },
+   "words": [
+    {
+     "de": "Speisekarte",
+     "art": "die",
+     "fr": "la carte / le menu"
+    },
+    {
+     "de": "bestellen",
+     "fr": "commander"
+    },
+    {
+     "de": "zusammen",
+     "fr": "ensemble"
+    },
+    {
+     "de": "getrennt",
+     "fr": "séparément"
+    },
+    {
+     "de": "Kellner",
+     "art": "der",
+     "fr": "le serveur"
+    },
+    {
+     "de": "Mittagessen",
+     "art": "das",
+     "fr": "le déjeuner"
+    },
+    {
+     "de": "Guten Appetit!",
+     "fr": "Bon appétit !"
+    },
+    {
+     "de": "Uhr",
+     "art": "die",
+     "fr": "l'heure / la montre"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Die Speisekarte, bitte.",
+     "fr": "La carte, s'il vous plaît."
+    },
+    {
+     "de": "Zusammen oder getrennt?",
+     "fr": "Ensemble ou séparément ?"
+    },
+    {
+     "de": "Ich möchte bestellen.",
+     "fr": "Je voudrais commander."
+    },
+    {
+     "de": "Das Mittagessen ist um zwölf Uhr.",
+     "fr": "Le déjeuner est à midi."
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Déjeuner entre collègues",
+  "context": "Thomas et Lea déjeunent près du bureau.",
+  "lines": [
+   {
+    "de": "Möchten Sie bestellen?",
+    "fr": "Voulez-vous commander ?",
+    "who": "Kellner"
+   },
+   {
+    "de": "Ja, ich möchte die Suppe und einen Salat.",
+    "fr": "Oui, je voudrais la soupe et une salade.",
+    "who": "Lea"
+   },
+   {
+    "de": "Und für mich den Käse und ein Brot, bitte.",
+    "fr": "Et pour moi le fromage et du pain, s'il vous plaît.",
+    "who": "Thomas"
+   },
+   {
+    "de": "Und zu trinken?",
+    "fr": "Et à boire ?",
+    "who": "Kellner"
+   },
+   {
+    "de": "Zwei Wasser, bitte.",
+    "fr": "Deux eaux, s'il vous plaît.",
+    "who": "Lea"
+   },
+   {
+    "de": "Die Rechnung, bitte. Getrennt.",
+    "fr": "L'addition, s'il vous plaît. Séparément.",
+    "who": "Thomas"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Que commande Lea ?",
+    "options": [
+     "La soupe et une salade",
+     "Le fromage et du pain",
+     "Un café"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Que boivent-ils ?",
+    "options": [
+     "De l'eau",
+     "Du vin",
+     "Du thé"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Comment paient-ils ?",
+    "options": [
+     "Séparément",
+     "Ensemble",
+     "Lea invite"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "id": "u03",
+ "level": "A1",
+ "title": "Les nombres",
+ "desc": "Compter, l'âge, les prix",
+ "lessons": [
+  {
+   "id": "u03l1",
+   "title": "De 0 à 7",
+   "tip": {
+    "title": "Prononcer les premiers nombres",
+    "body": "<p><span class=\"de\">zwei</span> : « tsvaï » — le <span class=\"de\">z</span> allemand se dit « ts ».</p><p><span class=\"de\">drei</span> : « draï » — <span class=\"de\">ei</span> se dit toujours « aï ».</p><p><span class=\"de\">vier</span> : « fir » — le <span class=\"de\">v</span> se dit souvent « f ».</p><p>Au téléphone, on dit parfois <span class=\"de\">zwo</span> pour éviter la confusion avec <span class=\"de\">drei</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "null",
+     "fr": "zéro"
+    },
+    {
+     "de": "eins",
+     "fr": "un"
+    },
+    {
+     "de": "zwei",
+     "fr": "deux"
+    },
+    {
+     "de": "drei",
+     "fr": "trois"
+    },
+    {
+     "de": "vier",
+     "fr": "quatre"
+    },
+    {
+     "de": "fünf",
+     "fr": "cinq"
+    },
+    {
+     "de": "sechs",
+     "fr": "six"
+    },
+    {
+     "de": "sieben",
+     "fr": "sept"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Eins, zwei, drei!",
+     "fr": "Un, deux, trois !"
+    },
+    {
+     "de": "Das ist Gleis vier.",
+     "fr": "C'est la voie quatre."
+    },
+    {
+     "de": "Wir sind fünf.",
+     "fr": "Nous sommes cinq."
+    },
+    {
+     "de": "Die Nummer ist null drei sechs.",
+     "fr": "Le numéro est zéro trois six."
+    }
+   ]
+  },
+  {
+   "id": "u03l2",
+   "title": "De 8 à 100",
+   "tip": {
+    "title": "Les unités avant les dizaines",
+    "body": "<p>Comme dans « quatre-et-vingt » : on dit l'unité, puis <span class=\"de\">und</span>, puis la dizaine, en un seul mot.</p><table><tr><th>nombre</th><th>allemand</th></tr><tr><td>21</td><td>einundzwanzig</td></tr><tr><td>23</td><td>dreiundzwanzig</td></tr><tr><td>35</td><td>fünfunddreißig</td></tr><tr><td>13 à 19</td><td>dreizehn, vierzehn…</td></tr></table><p>L'âge se dit avec <b>sein</b> : <span class=\"de\">Ich bin 23 Jahre alt.</span></p>"
+   },
+   "words": [
+    {
+     "de": "acht",
+     "fr": "huit"
+    },
+    {
+     "de": "neun",
+     "fr": "neuf"
+    },
+    {
+     "de": "zehn",
+     "fr": "dix"
+    },
+    {
+     "de": "elf",
+     "fr": "onze"
+    },
+    {
+     "de": "zwölf",
+     "fr": "douze"
+    },
+    {
+     "de": "zwanzig",
+     "fr": "vingt"
+    },
+    {
+     "de": "dreißig",
+     "fr": "trente"
+    },
+    {
+     "de": "hundert",
+     "fr": "cent"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Das kostet zwölf Franken.",
+     "fr": "Ça coûte douze francs."
+    },
+    {
+     "de": "Ich bin dreiundzwanzig Jahre alt.",
+     "fr": "J'ai vingt-trois ans."
+    },
+    {
+     "de": "Hundert Franken, bitte.",
+     "fr": "Cent francs, s'il vous plaît."
+    },
+    {
+     "de": "Zwanzig plus zehn ist dreißig.",
+     "fr": "Vingt plus dix font trente."
+    }
+   ],
+   "pairs": [
+    {
+     "words": [
+      "vier",
+      "für"
+     ],
+     "hint": "ie = « i » long ; ü = « u » français."
+    }
+   ]
+  },
+  {
+   "id": "u03l3",
+   "title": "Payer",
+   "tip": {
+    "title": "Les prix en Suisse",
+    "body": "<p><span class=\"de\">CHF 4.50</span> se lit <span class=\"de\">vier Franken fünfzig</span>. 1 franc = 100 <span class=\"de\">Rappen</span> (centimes).</p><p>Pour demander poliment, on utilise <span class=\"de\">können</span> (pouvoir) : <span class=\"de\">Kann ich mit Karte bezahlen?</span> Le 2e verbe va <b>à la fin</b>.</p>"
+   },
+   "words": [
+    {
+     "de": "Wie viel kostet das?",
+     "fr": "Combien ça coûte ?"
+    },
+    {
+     "de": "Franken",
+     "art": "der",
+     "fr": "le franc",
+     "pl": "die Franken"
+    },
+    {
+     "de": "Rappen",
+     "art": "der",
+     "fr": "le centime (suisse)"
+    },
+    {
+     "de": "Geld",
+     "art": "das",
+     "fr": "l'argent"
+    },
+    {
+     "de": "teuer",
+     "fr": "cher"
+    },
+    {
+     "de": "günstig",
+     "fr": "bon marché"
+    },
+    {
+     "de": "Rechnung",
+     "art": "die",
+     "fr": "l'addition / la facture",
+     "pl": "die Rechnungen"
+    },
+    {
+     "de": "bezahlen",
+     "fr": "payer"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Wie viel kostet der Kaffee?",
+     "fr": "Combien coûte le café ?"
+    },
+    {
+     "de": "Das ist zu teuer!",
+     "fr": "C'est trop cher !"
+    },
+    {
+     "de": "Die Rechnung, bitte.",
+     "fr": "L'addition, s'il vous plaît."
+    },
+    {
+     "de": "Kann ich mit Karte bezahlen?",
+     "fr": "Puis-je payer par carte ?"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "title": "Au kiosque de la gare",
+  "context": "Thomas achète un café et un journal avant son train.",
+  "lines": [
+   {
+    "de": "Grüezi! Einen Kaffee, bitte.",
+    "fr": "Bonjour ! Un café, s'il vous plaît.",
+    "who": "Thomas"
+   },
+   {
+    "de": "Gern. Sonst noch etwas?",
+    "fr": "Volontiers. Autre chose ?",
+    "who": "Verkäuferin"
+   },
+   {
+    "de": "Ja, die Zeitung. Wie viel kostet das?",
+    "fr": "Oui, le journal. Combien ça coûte ?",
+    "who": "Thomas"
+   },
+   {
+    "de": "Zusammen sieben Franken fünfzig.",
+    "fr": "Ensemble, sept francs cinquante.",
+    "who": "Verkäuferin"
+   },
+   {
+    "de": "Kann ich mit Karte bezahlen?",
+    "fr": "Puis-je payer par carte ?",
+    "who": "Thomas"
+   },
+   {
+    "de": "Natürlich. Danke und einen schönen Tag!",
+    "fr": "Bien sûr. Merci et bonne journée !",
+    "who": "Verkäuferin"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Combien Thomas paie-t-il ?",
+    "options": [
+     "7,50 CHF",
+     "17,50 CHF",
+     "5,70 CHF"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Qu'achète-t-il ?",
+    "options": [
+     "Un café et un journal",
+     "Un billet de train",
+     "Un croissant"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Comment paie-t-il ?",
+    "options": [
+     "Par carte",
+     "En espèces",
+     "Il ne paie pas"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}
