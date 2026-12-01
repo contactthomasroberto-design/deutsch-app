@@ -233,3 +233,17 @@ textarea.code{width:100%;height:96px;font-family:ui-monospace,Menlo,monospace;fo
 .opts.sentences .opt{font-size:16px}
 .ctx{font-size:16px;color:var(--ink2);border-left:2px solid var(--line);padding:2px 0 2px 12px;margin:-8px 0 16px}
 button.exs{display:block;width:100%;background:none;border:0;border-left:2px solid var(--line);border-radius:0;margin-top:18px}
+
+/* lisibilité sur petits écrans : mots longs (Vermögensverwaltung…) jamais coupés */
+[lang="de"]{-webkit-hyphens:auto;hyphens:auto}
+.prompt,.intro .w,.noun-big,.gap-sent,.opt,.tile,.q-title,.line span,.lesson .lt b,.chip{overflow-wrap:anywhere;word-break:normal}
+.prompt{min-width:0}
+.intro .w{font-size:clamp(26px,8.6vw,38px);max-width:100%}
+.noun-big{font-size:clamp(26px,8.6vw,36px)}
+.prompt{font-size:clamp(19px,6vw,24px)}
+.match{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.match .opt{font-size:clamp(13.5px,4vw,15.5px)}
+.opt{min-width:0}
+button,.opt,.tile{touch-action:manipulation}
+/* le pied de page (Valider / Continuer) reste visible, même avec le clavier */
+.foot{position:sticky;bottom:0;z-index:4}

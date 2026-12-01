@@ -3,7 +3,7 @@
 Objectif : atteindre le niveau B1/B2 attendu pour travailler en allemand à Zurich, dans la finance.
 Chaque unité = 3 leçons (8 mots, 4-5 phrases, un point de grammaire) + 1 dialogue de compréhension.
 
-Statut : `[x]` publié dans l'app, `[ ]` à écrire. La tâche quotidienne publie **une leçon par jour**, dans l'ordre (les 3 leçons d'une unité, puis son dialogue le 4e jour).
+Statut : `[x]` publié dans l'app, `[ ]` à écrire. Tout le contenu est écrit à l'avance, unité par unité.
 
 ## A1 — Bases (publié)
 

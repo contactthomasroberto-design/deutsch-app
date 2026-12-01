@@ -11,7 +11,7 @@
 
 const app = document.getElementById('app');
 const KEY = 'deutsch-v1';
-const APP_VERSION = '1.1.0';
+const APP_VERSION = '1.1.1';
 
 /* ---------- utilitaires ---------- */
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -124,13 +124,15 @@ if ('speechSynthesis' in window) { loadVoices(); speechSynthesis.onvoiceschanged
 function mainVoice() { return deVoices.find(v => v.name === S.settings.voice) || deVoices.find(v => /de[-_]DE/i.test(v.lang) && /(Anna|Helena|Petra|Google)/i.test(v.name)) || deVoices.find(v => /de[-_]DE/i.test(v.lang)) || deVoices[0] || null; }
 function say(text, opts = {}) {
   if (!('speechSynthesis' in window) || !text) return;
-  speechSynthesis.cancel();
+  const busy = speechSynthesis.speaking || speechSynthesis.pending;
+  if (busy) speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
   u.lang = 'de-DE';
   const v = (opts.vary && S.settings.vary && deVoices.length > 1) ? pick(deVoices) : mainVoice();
   if (v) { u.voice = v; u.lang = v.lang; }
   u.rate = opts.slow ? 0.62 : S.settings.rate;
-  speechSynthesis.speak(u);
+  // Safari perd parfois une phrase lancée juste après cancel() : on laisse un court délai seulement dans ce cas
+  if (busy) setTimeout(() => speechSynthesis.speak(u), 60); else speechSynthesis.speak(u);
 }
 let actx = null;
 function beep(ok) {
@@ -222,8 +224,8 @@ function homeHTML() {
     });
     h += '</ol></section>';
   });
-  if (!nl) h += '<p class="muted center pad">Tu as terminé toutes les leçons disponibles. De nouvelles leçons arrivent chaque jour ; en attendant, fais tes révisions.</p>';
-  else h += '<p class="muted center pad small">Une nouvelle leçon est ajoutée chaque jour.</p>';
+  if (!nl) h += '<p class="muted center pad">Tu as terminé toutes les leçons disponibles. Continue tes révisions pour ancrer ce que tu as appris.</p>';
+  else h += '<p class="muted center pad small">Nouvelles unités en préparation.</p>';
   return h;
 }
 
@@ -256,6 +258,11 @@ function gapOut(d) {
   const frAns = /[«»]/.test(d.answer);
   const say = isQ || frAns ? '' : /[«»]/.test(d.de) ? d.answer : filled;
   return {sol: filled, say};
+}
+// touches spéciales : ä ö ü ß, plus les majuscules si la réponse en contient (Übung, Öl, Äpfel…)
+function umlautKeys(answer) {
+  const keys = ['ä', 'ö', 'ü', 'ß'].concat(['Ä', 'Ö', 'Ü'].filter(c => (answer || '').includes(c)));
+  return `<div class="umlauts">${keys.map(c => `<button data-act="ins" data-c="${c}">${c}</button>`).join('')}</div>`;
 }
 function ctxHTML(w) {
   // phrase d'exemple avec le mot caché : rappel en contexte
@@ -420,6 +427,7 @@ function renderSession() {
 function renderFoot(state, r) {
   const f = document.getElementById('foot'); if (!f) return;
   if (cur.noFoot && !state) { f.innerHTML = cur.footHTML || ''; f.className = 'foot plain'; return; }
+  if (!state && sess && sess.kind === 'sprint') { f.className = 'foot plain'; f.innerHTML = '<p class="muted center small">Touche la bonne réponse, vite !</p>'; return; }
   if (!state) {
     f.className = 'foot';
     f.innerHTML = `<div class="row">${cur.skip ? `<button class="btn" data-act="${cur.skip}">${cur.skipLabel || 'Passer'}</button>` : ''}${cur.hideCheck ? '' : `<button class="btn primary" data-act="check" ${cur.ready() ? '' : 'disabled'}>${cur.cta || 'Valider'}</button>`}</div>`;
@@ -457,42 +465,42 @@ const EX = {
   intro(ex, body) {
     const w = ex.w;
     body.innerHTML = `<div class="intro"><span class="new">Nouveau mot</span>
-      <div class="w">${artHTML(w)}</div><div class="fr">${esc(w.fr)}</div>${w.pl ? `<div class="pl">pluriel : ${esc(w.pl)}</div>` : ''}${w.note ? `<div class="pl">${esc(w.note)}</div>` : ''}
+      <div class="w" lang="de">${artHTML(w)}</div><div class="fr">${esc(w.fr)}</div>${w.pl ? `<div class="pl">pluriel : ${esc(w.pl)}</div>` : ''}${w.note ? `<div class="pl">${esc(w.note)}</div>` : ''}
       <div class="listen-row">${spk(wkey(w), 'big')}${slowBtn(wkey(w))}</div>
       ${w.ex ? `<button class="exs" data-act="sayit" data-t="${esc(w.ex)}"><span>${esc(w.ex)}</span>${w.exfr ? `<small>${esc(w.exfr)}</small>` : ''}</button>` : ''}</div>`;
     say(wkey(w)); cur.ready = () => true; cur.cta = 'Continuer'; cur.info = true;
   },
   mc_de_fr(ex, body) {
     const w = ex.w, opts = shuffle([w.fr, ...distractors(w, 'fr', 3, ex.pool)]);
-    body.innerHTML = head('Que signifie', '') + `<div class="prompt-row">${spk(wkey(w))}<div class="prompt">${artHTML(w)}</div></div>`;
+    body.innerHTML = head('Que signifie', '') + `<div class="prompt-row">${spk(wkey(w))}<div class="prompt" lang="de">${artHTML(w)}</div></div>`;
     body.querySelector('.q-title').remove();
-    mcOptions(body, opts, w.fr);
+    mcOptions(body, opts, w.fr, ex.sprint ? () => answer(cur.check()) : null);
     if (!ex.sprint) say(wkey(w));
     cur.check = () => ({ok: cur.sel === w.fr, sol: w.fr, say: wkey(w)});
   },
   mc_fr_de(ex, body) {
     const w = ex.w, ans = wkey(ex.w), opts = shuffle([ans, ...distractors(w, 'de', 3, ex.pool)]);
     body.innerHTML = head('Comment dit-on', '« ' + esc(w.fr) + ' »');
-    mcOptions(body, opts, ans, v => say(v));
+    mcOptions(body, opts, ans, ex.sprint ? () => answer(cur.check()) : v => say(v));
     cur.check = () => ({ok: cur.sel === ans, sol: ans, say: ans});
   },
   listen(ex, body) {
     const w = ex.w, ans = wkey(w), opts = shuffle([ans, ...distractors(w, 'de', 3, ex.pool)]);
     body.innerHTML = head('Écoute', 'Qu\'entends-tu ?') + `<div class="listen-row">${spk(ans, 'big vary')}${slowBtn(ans)}</div>`;
     mcOptions(body, opts, ans);
-    setTimeout(() => say(ans, {vary: true}), 150);
+    say(ans, {vary: true});
     cur.check = () => ({ok: cur.sel === ans, sol: ans, trans: w.fr, say: ans});
   },
   pair(ex, body) {
     const [a, b] = ex.p.words, target = pick([a, b]);
     body.innerHTML = head('Sons proches', 'Lequel entends-tu ?') + `<div class="listen-row">${spk(target, 'big vary')}${slowBtn(target)}</div>${ex.p.hint ? `<p class="muted center small">${esc(ex.p.hint)}</p>` : ''}`;
     mcOptions(body, [a, b], target, null, 'two');
-    setTimeout(() => say(target, {vary: true}), 150);
+    say(target, {vary: true});
     cur.check = () => ({ok: cur.sel === target, sol: target, note: ex.p.hint, say: target});
   },
   article(ex, body) {
     const w = ex.w;
-    body.innerHTML = head('Genre', 'der, die ou das ?') + `<div class="noun-big">… ${esc(w.de)}</div><div class="noun-sub">${esc(w.fr)}</div>`;
+    body.innerHTML = head('Genre', 'der, die ou das ?') + `<div class="noun-big" lang="de">… ${esc(w.de)}</div><div class="noun-sub">${esc(w.fr)}</div>`;
     mcOptions(body, ['der', 'die', 'das'], w.art, null, 'art');
     cur.check = () => ({ok: cur.sel === w.art, sol: wkey(w), say: wkey(w), note: w.art === 'der' ? 'Masculin' : w.art === 'die' ? 'Féminin' : 'Neutre'});
   },
@@ -501,17 +509,18 @@ const EX = {
     body.innerHTML = head(ex.old ? 'Rappel · mot déjà vu' : 'Écris en allemand', '« ' + esc(w.fr) + ' »') +
       `${ctxHTML(w)}${w.art ? '<p class="muted small">Avec l\'article (der, die, das)</p>' : ''}
       <input class="type-in" id="tin" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Ta réponse">
-      <div class="umlauts">${['ä', 'ö', 'ü', 'ß'].map(c => `<button data-act="ins" data-c="${c}">${c}</button>`).join('')}</div>`;
+      ${umlautKeys(ans)}`;
     const inp = body.querySelector('#tin');
     inp.addEventListener('input', refresh);
     inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); const b = document.querySelector('[data-act="check"]'); if (b && !b.disabled) b.click(); else { const n = document.getElementById('nextBtn'); if (n) n.click(); } } });
-    setTimeout(() => inp.focus(), 50);
+    inp.focus();
     cur.ready = () => inp.value.trim().length > 0;
     cur.check = () => {
-      inp.disabled = true;
-      const v = inp.value.trim();
+      inp.blur(); inp.disabled = true;
+      const v = inp.value.trim().replace(/[’‘`´]/g, "'").replace(/\s+/g, ' ');
       const alts = [ans].concat(w.alt || []);
-      if (alts.some(a => a.replace(/[.!?]/g, '').trim() === v.replace(/[.!?]/g, '').trim())) return {ok: true, sol: ans, say: ans};
+      const bare = x => x.replace(/[.!?]/g, '').trim();
+      if (alts.some(a => bare(a) === bare(v))) return {ok: true, sol: ans, say: ans};
       const nv = norm(v);
       for (const a of alts) {
         const na = norm(a);
@@ -525,7 +534,7 @@ const EX = {
   },
   match(ex, body) {
     const ws = ex.ws, left = shuffle(ws), right = shuffle(ws);
-    body.innerHTML = head('Associe', 'Relie les paires') + `<div class="match"><div class="col" id="mL">${left.map((w, i) => `<button class="opt" data-side="L" data-k="${esc(wkey(w))}">${esc(wkey(w))}</button>`).join('')}</div><div class="col" id="mR">${right.map(w => `<button class="opt" data-side="R" data-k="${esc(wkey(w))}">${esc(w.fr)}</button>`).join('')}</div></div>`;
+    body.innerHTML = head('Associe', 'Relie les paires') + `<div class="match"><div class="col" id="mL" lang="de">${left.map((w, i) => `<button class="opt" data-side="L" data-k="${esc(wkey(w))}">${esc(wkey(w))}</button>`).join('')}</div><div class="col" id="mR">${right.map(w => `<button class="opt" data-side="R" data-k="${esc(wkey(w))}">${esc(w.fr)}</button>`).join('')}</div></div>`;
     let selL = null, selR = null, left_n = ws.length, errs = 0;
     cur.noFoot = true; cur.footHTML = '<p class="muted center small">Touche un mot allemand puis sa traduction</p>';
     body.querySelector('.match').addEventListener('click', e => {
@@ -545,7 +554,7 @@ const EX = {
   build_listen(ex, body) { buildTiles(ex, body, 'de', 'Dictée', 'Écris ce que tu entends'); },
   speak(ex, body) {
     const s = ex.s;
-    body.innerHTML = head('Prononce', 'Lis cette phrase à voix haute') + `<div class="prompt-row">${spk(s.de)}<div class="prompt">${esc(s.de)}</div></div><p class="muted small">${esc(s.fr)}</p>
+    body.innerHTML = head('Prononce', 'Lis cette phrase à voix haute') + `<div class="prompt-row">${spk(s.de)}<div class="prompt" lang="de">${esc(s.de)}</div></div><p class="muted small">${esc(s.fr)}</p>
       <button class="mic" id="mic">${I.mic}</button><div class="heard" id="heard">Touche le micro puis parle</div>`;
     cur.skip = 'skipSpeak'; cur.skipLabel = 'Pas maintenant'; cur.hideCheck = true;
     cur.ready = () => false;
@@ -573,7 +582,7 @@ const EX = {
   story(ex, body) {
     const st = ex.st;
     body.innerHTML = head('Dialogue', esc(st.title)) + (st.context ? `<p class="muted">${esc(st.context)}</p>` : '') +
-      `<div class="story">${st.lines.map((ln, i) => `<button class="line ${i % 2 ? 'r' : ''}" data-act="sayit" data-t="${esc(ln.de)}"><small>${esc(ln.who || '')}</small><span>${esc(ln.de)}</span><em class="tr">${esc(ln.fr)}</em></button>`).join('')}</div>
+      `<div class="story" lang="de">${st.lines.map((ln, i) => `<button class="line ${i % 2 ? 'r' : ''}" data-act="sayit" data-t="${esc(ln.de)}"><small>${esc(ln.who || '')}</small><span>${esc(ln.de)}</span><em class="tr">${esc(ln.fr)}</em></button>`).join('')}</div>
       <div class="row center"><button class="btn small" data-act="playAll">Tout écouter</button><button class="btn small" data-act="toggleTr">Traduction</button></div>`;
     cur.ready = () => true; cur.cta = 'Aux questions'; cur.info = true;
   },
@@ -581,17 +590,17 @@ const EX = {
     const d = ex.d, full = d.de === '___';
     const sent = full ? '' : esc(d.de).replace('___', '<span class="gap" id="gapv">&nbsp;</span>');
     body.innerHTML = head(full ? 'Grammaire · choisis la phrase correcte' : d.de.includes('___') ? 'Grammaire · complète' : 'Prononciation', '') +
-      (full ? '' : `<div class="gap-sent">${sent}</div>`) + `<p class="muted gap-fr">${esc(d.fr || '')}</p>`;
+      (full ? '' : `<div class="gap-sent" lang="de">${sent}</div>`) + `<p class="muted gap-fr">${esc(d.fr || '')}</p>`;
     body.querySelector('.q-title').remove();
     const fill = v => { const g = body.querySelector('#gapv'); if (g) { g.textContent = v || '\u00a0'; g.classList.toggle('on', !!v); } };
     if (ex.typed) {
-      body.insertAdjacentHTML('beforeend', `<input class="type-in" id="tin" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Le mot manquant"><div class="umlauts">${['ä', 'ö', 'ü', 'ß'].map(c => `<button data-act="ins" data-c="${c}">${c}</button>`).join('')}</div>`);
+      body.insertAdjacentHTML('beforeend', `<input class="type-in" id="tin" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Le mot manquant">${umlautKeys(d.answer)}`);
       const inp = body.querySelector('#tin');
       inp.addEventListener('input', () => { fill(inp.value); refresh(); });
       inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); const b = document.querySelector('[data-act="check"]'); if (b && !b.disabled) b.click(); else { const n = document.getElementById('nextBtn'); if (n) n.click(); } } });
-      setTimeout(() => inp.focus(), 50);
+      inp.focus();
       cur.ready = () => inp.value.trim().length > 0;
-      cur.check = () => { inp.disabled = true; const v = inp.value.trim(); const ok = v === d.answer || norm(v) === norm(d.answer); const near = ok && v !== d.answer; return {ok, near, ...gapOut(d), note: d.why}; };
+      cur.check = () => { inp.blur(); inp.disabled = true; const v = inp.value.trim().replace(/[’‘`´]/g, "'"); const ok = v === d.answer || norm(v) === norm(d.answer); const near = ok && v !== d.answer; return {ok, near, ...gapOut(d), note: d.why}; };
     } else {
       mcOptions(body, shuffle(d.options), d.answer, v => fill(v), full ? 'sentences' : '');
       cur.check = () => ({ok: cur.sel === d.answer, ...gapOut(d), note: d.why});
@@ -613,7 +622,7 @@ function buildTiles(ex, body, lang, kind, title) {
   const tiles = shuffle(toks.concat(extra)).map((t, i) => ({t, i}));
   const isListen = ex.t === 'build_listen';
   body.innerHTML = head(kind, title) +
-    (ex.t === 'build_fr' ? `<div class="prompt-row">${spk(s.de)}<div class="prompt">${esc(s.de)}</div></div>` : '') +
+    (ex.t === 'build_fr' ? `<div class="prompt-row">${spk(s.de)}<div class="prompt" lang="de">${esc(s.de)}</div></div>` : '') +
     (isListen ? `<div class="listen-row">${spk(s.de, 'big vary')}${slowBtn(s.de)}</div>` : '') +
     `<div class="answer-line" id="aline"></div><div class="bank" id="bank"></div>`;
   cur.picked = [];
@@ -630,7 +639,7 @@ function buildTiles(ex, body, lang, kind, title) {
     draw();
   });
   draw();
-  if (isListen) setTimeout(() => say(s.de, {vary: true}), 150);
+  if (isListen) say(s.de, {vary: true});
   else if (ex.t === 'build_fr') say(s.de);
   cur.ready = () => cur.picked.length > 0;
   cur.check = () => {
