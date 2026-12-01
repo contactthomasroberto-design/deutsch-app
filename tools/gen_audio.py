@@ -68,8 +68,14 @@ def main():
     texts = collect()
     todo = {g: [t for t in texts if not os.path.exists(os.path.join(AUDIO, fname(g, t)))] for g in VOICES}
     print(len(texts), 'textes ;', {g: len(v) for g, v in todo.items()}, 'à générer', flush=True)
-    with ProcessPoolExecutor(max_workers=2) as ex:
-        for g, n in ex.map(work, [(g, model_dir, todo[g]) for g in VOICES]):
+    # découpage en lots pour occuper les deux cœurs jusqu'au bout (la voix d'homme est la plus lente)
+    jobs = []
+    for g in VOICES:
+        items = todo[g]; size = max(50, len(items) // 6 + 1)
+        jobs += [(g, model_dir, items[i:i + size]) for i in range(0, len(items), size)]
+    jobs.sort(key=lambda j: (j[0] != 'm', -len(j[2])))
+    with ProcessPoolExecutor(max_workers=os.cpu_count() or 2) as ex:
+        for g, n in ex.map(work, jobs):
             print(g, n, 'générés', flush=True)
     index = {t: [fname(g, t) for g in VOICES if os.path.exists(os.path.join(AUDIO, fname(g, t)))] for t in texts}
     index = {t: v for t, v in index.items() if v}

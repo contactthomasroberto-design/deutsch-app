@@ -8,7 +8,8 @@ Le contenu est en JSON, sans étape de build. L'app lit `content/index.json`, pu
 2. Si son fichier n'existe pas, crée `content/units/uNN.json` et ajoute-le à la fin de `content/index.json`.
 3. Ajoute la leçon à la fin de `lessons`. Une unité = 3 leçons, puis le champ `story` (dialogue).
 4. Lance `python3 tools/validate.py` : il doit afficher `OK`.
-5. Quand l'unité est complète (3 leçons + story), coche-la dans `CURRICULUM.md`.
+5. Génère l'audio des nouveaux textes : `python3 tools/gen_audio.py DOSSIER_MODELES` (voix Piper `de_DE-thorsten-high` et `de_DE-kerstin-medium`, téléchargeables sur huggingface.co/rhasspy/piper-voices). Le script est incrémental.
+6. Quand l'unité est complète (3 leçons + story), coche-la dans `CURRICULUM.md`.
 
 ## Format
 
