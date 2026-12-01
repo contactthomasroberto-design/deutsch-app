@@ -11,7 +11,7 @@
 
 const app = document.getElementById('app');
 const KEY = 'deutsch-v1';
-const APP_VERSION = '1.0.0';
+const APP_VERSION = '1.1.0';
 
 /* ---------- utilitaires ---------- */
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -105,7 +105,7 @@ async function loadCourse() {
   });
 }
 const isDone = l => !!S.done[l.id];
-function lessonUnlocked(l) { const i = LESSONS.indexOf(l); return i === 0 || LESSONS.slice(0, i).every(isDone); }
+function lessonUnlocked(l) { const i = LESSONS.indexOf(l); return i === 0 || isDone(l) || isDone(LESSONS[i - 1]) || LESSONS.slice(0, i).every(isDone) || LESSONS.slice(i + 1).some(isDone); }
 const nextLesson = () => LESSONS.find(l => !isDone(l));
 const learnedWords = () => Object.keys(S.cards).filter(k => WORDS[k]);
 
@@ -248,6 +248,24 @@ function reviewHTML(due) {
   return h;
 }
 
+const canType = d => d.de.includes('___') && d.de !== '___' && !/[«»“„]/.test(d.answer) && d.answer.split(' ').length <= 2;
+function gapOut(d) {
+  const blank = d.de.includes('___') && d.de !== '___';
+  const filled = blank ? d.de.replace('___', d.answer) : d.answer;
+  const isQ = !d.de.includes('___');               // question en français (prononciation…)
+  const frAns = /[«»]/.test(d.answer);
+  const say = isQ || frAns ? '' : /[«»]/.test(d.de) ? d.answer : filled;
+  return {sol: filled, say};
+}
+function ctxHTML(w) {
+  // phrase d'exemple avec le mot caché : rappel en contexte
+  if (!w.ex) return '';
+  const f = w.de.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const m = new RegExp('(^|[^\\p{L}])(' + f + ')(?=[^\\p{L}]|$)', 'iu').exec(w.ex);
+  if (!m) return '';
+  const i = m.index + m[1].length;
+  return `<p class="ctx">${esc(w.ex.slice(0, i))}<span class="gap">…</span>${esc(w.ex.slice(i + m[2].length))}</p>`;
+}
 function artHTML(w) { return w.art ? `<span class="a-${w.art}">${w.art}</span> ${esc(w.de)}` : esc(w.de); }
 
 function profileHTML() {
@@ -348,6 +366,8 @@ function buildLesson(l) {
   sample(words.filter(w => w.art && !w.plonly), 3).forEach(w => q.push({t: 'article', w, key: wkey(w)}));
   // rappel actif : écrire chaque mot (le format le plus exigeant, donc le plus efficace)
   shuffle(words).forEach(w => q.push({t: 'type', w, key: wkey(w)}));
+  // grammaire : exercices à trous (QCM la 1re fois, à écrire ensuite)
+  shuffle(l.drills || []).forEach(d => q.push({t: 'gap', d, typed: isDone(l) && canType(d)}));
   // entrelacement : 3 anciens mots
   const lessonKeys = words.map(wkey);
   const old = dueKeys().filter(k => !lessonKeys.includes(k)).slice(0, 3);
@@ -369,7 +389,9 @@ function reviewExercise(k) {
 function startSession(kind, lesson) {
   let queue;
   if (kind === 'lesson') queue = buildLesson(lesson);
-  else if (kind === 'review') { queue = dueKeys().slice(0, 20).map(reviewExercise); const ss = SENTS.filter(s => isDone(LESSONS.find(l => l.id === s.lid) || {})); sample(ss, Math.min(2, Math.floor(queue.length / 6))).forEach(s => queue.push({t: 'build_de', s})); }
+  else if (kind === 'review') { queue = dueKeys().slice(0, 20).map(reviewExercise); const ss = SENTS.filter(s => isDone(LESSONS.find(l => l.id === s.lid) || {})); sample(ss, Math.min(2, Math.floor(queue.length / 6))).forEach(s => queue.push({t: 'build_de', s}));
+    const dr = LESSONS.filter(l => isDone(l) && l.drills).flatMap(l => l.drills);
+    sample(dr, Math.min(3, dr.length)).forEach(d => queue.splice(Math.floor(Math.random() * (queue.length + 1)), 0, {t: 'gap', d, typed: canType(d) && Math.random() < 0.5})); }
   else if (kind === 'extra') queue = learnedWords().sort((a, b) => cardR(S.cards[a]) - cardR(S.cards[b])).slice(0, 12).map(k => ({...reviewExercise(k), practice: true}));
   else if (kind === 'sprint') queue = [];
   sess = {kind, lesson, queue, i: 0, mistakes: 0, err: {}, graded: {}, correct: 0, total: 0, start: Date.now()};
@@ -437,7 +459,7 @@ const EX = {
     body.innerHTML = `<div class="intro"><span class="new">Nouveau mot</span>
       <div class="w">${artHTML(w)}</div><div class="fr">${esc(w.fr)}</div>${w.pl ? `<div class="pl">pluriel : ${esc(w.pl)}</div>` : ''}${w.note ? `<div class="pl">${esc(w.note)}</div>` : ''}
       <div class="listen-row">${spk(wkey(w), 'big')}${slowBtn(wkey(w))}</div>
-      ${w.ex ? `<div class="exs"><span>${esc(w.ex)}</span>${w.exfr ? `<small>${esc(w.exfr)}</small>` : ''}</div>` : ''}</div>`;
+      ${w.ex ? `<button class="exs" data-act="sayit" data-t="${esc(w.ex)}"><span>${esc(w.ex)}</span>${w.exfr ? `<small>${esc(w.exfr)}</small>` : ''}</button>` : ''}</div>`;
     say(wkey(w)); cur.ready = () => true; cur.cta = 'Continuer'; cur.info = true;
   },
   mc_de_fr(ex, body) {
@@ -477,7 +499,7 @@ const EX = {
   type(ex, body) {
     const w = ex.w, ans = wkey(w);
     body.innerHTML = head(ex.old ? 'Rappel · mot déjà vu' : 'Écris en allemand', '« ' + esc(w.fr) + ' »') +
-      `${w.art ? '<p class="muted small">Avec l\'article (der, die, das)</p>' : ''}
+      `${ctxHTML(w)}${w.art ? '<p class="muted small">Avec l\'article (der, die, das)</p>' : ''}
       <input class="type-in" id="tin" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Ta réponse">
       <div class="umlauts">${['ä', 'ö', 'ü', 'ß'].map(c => `<button data-act="ins" data-c="${c}">${c}</button>`).join('')}</div>`;
     const inp = body.querySelector('#tin');
@@ -554,6 +576,26 @@ const EX = {
       `<div class="story">${st.lines.map((ln, i) => `<button class="line ${i % 2 ? 'r' : ''}" data-act="sayit" data-t="${esc(ln.de)}"><small>${esc(ln.who || '')}</small><span>${esc(ln.de)}</span><em class="tr">${esc(ln.fr)}</em></button>`).join('')}</div>
       <div class="row center"><button class="btn small" data-act="playAll">Tout écouter</button><button class="btn small" data-act="toggleTr">Traduction</button></div>`;
     cur.ready = () => true; cur.cta = 'Aux questions'; cur.info = true;
+  },
+  gap(ex, body) {
+    const d = ex.d, full = d.de === '___';
+    const sent = full ? '' : esc(d.de).replace('___', '<span class="gap" id="gapv">&nbsp;</span>');
+    body.innerHTML = head(full ? 'Grammaire · choisis la phrase correcte' : d.de.includes('___') ? 'Grammaire · complète' : 'Prononciation', '') +
+      (full ? '' : `<div class="gap-sent">${sent}</div>`) + `<p class="muted gap-fr">${esc(d.fr || '')}</p>`;
+    body.querySelector('.q-title').remove();
+    const fill = v => { const g = body.querySelector('#gapv'); if (g) { g.textContent = v || '\u00a0'; g.classList.toggle('on', !!v); } };
+    if (ex.typed) {
+      body.insertAdjacentHTML('beforeend', `<input class="type-in" id="tin" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Le mot manquant"><div class="umlauts">${['ä', 'ö', 'ü', 'ß'].map(c => `<button data-act="ins" data-c="${c}">${c}</button>`).join('')}</div>`);
+      const inp = body.querySelector('#tin');
+      inp.addEventListener('input', () => { fill(inp.value); refresh(); });
+      inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); const b = document.querySelector('[data-act="check"]'); if (b && !b.disabled) b.click(); else { const n = document.getElementById('nextBtn'); if (n) n.click(); } } });
+      setTimeout(() => inp.focus(), 50);
+      cur.ready = () => inp.value.trim().length > 0;
+      cur.check = () => { inp.disabled = true; const v = inp.value.trim(); const ok = v === d.answer || norm(v) === norm(d.answer); const near = ok && v !== d.answer; return {ok, near, ...gapOut(d), note: d.why}; };
+    } else {
+      mcOptions(body, shuffle(d.options), d.answer, v => fill(v), full ? 'sentences' : '');
+      cur.check = () => ({ok: cur.sel === d.answer, ...gapOut(d), note: d.why});
+    }
   },
   mcq(ex, body) {
     const q = ex.q, ans = q.options[q.answer];

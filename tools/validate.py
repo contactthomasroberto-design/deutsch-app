@@ -21,6 +21,7 @@ for u in idx['units']:
         if not 4 <= len(l.get('words', [])) <= 10: errs.append(f'{lid}: {len(l.get("words", []))} mots (attendu 4 à 10)')
         for w in l.get('words', []):
             if not w.get('de') or not w.get('fr'): errs.append(f'{lid}: mot incomplet {w}')
+            if not w.get('ex') or not w.get('exfr'): errs.append(f'{lid}: phrase d\'exemple manquante pour « {w.get("de")} »')
             if w.get('art') and w['art'] not in ('der', 'die', 'das'): errs.append(f'{lid}: article invalide {w}')
             key = (w.get('art', '') + ' ' + w.get('de', '')).strip()
             if key in seen_words: errs.append(f'{lid}: « {key} » existe déjà dans {seen_words[key]}')
@@ -28,6 +29,9 @@ for u in idx['units']:
             if re.match(r'^(der|die|das) ', w.get('de', '')): errs.append(f'{lid}: article dans "de" au lieu de "art" : {w["de"]}')
         for s in l.get('sentences', []):
             if not s.get('de') or not s.get('fr'): errs.append(f'{lid}: phrase incomplète {s}')
+        if len(l.get('drills', [])) < 3: errs.append(f'{lid}: au moins 3 exercices de grammaire (drills) attendus')
+        for dr in l.get('drills', []):
+            if dr.get('answer') not in dr.get('options', []): errs.append(f'{lid}: drill dont la réponse n\'est pas dans les options : {dr.get("de")}')
         if 'tip' in l:
             for tag in re.findall(r'</?([a-zA-Z0-9]+)', l['tip'].get('body', '')):
                 if tag.lower() not in ALLOWED_TAGS: errs.append(f'{lid}: balise non autorisée <{tag}>')

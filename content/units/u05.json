@@ -15,40 +15,56 @@
     {
      "de": "Kaffee",
      "art": "der",
-     "fr": "le café"
+     "fr": "le café",
+     "ex": "Der Kaffee ist heiß.",
+     "exfr": "Le café est chaud."
     },
     {
      "de": "Tee",
      "art": "der",
-     "fr": "le thé"
+     "fr": "le thé",
+     "ex": "Der Tee ist kalt.",
+     "exfr": "Le thé est froid."
     },
     {
      "de": "Wasser",
      "art": "das",
-     "fr": "l'eau"
+     "fr": "l'eau",
+     "ex": "Ein Glas Wasser, bitte.",
+     "exfr": "Un verre d'eau, s'il vous plaît."
     },
     {
      "de": "Milch",
      "art": "die",
-     "fr": "le lait"
+     "fr": "le lait",
+     "ex": "Kaffee mit Milch, bitte.",
+     "exfr": "Un café au lait, s'il vous plaît."
     },
     {
      "de": "Brot",
      "art": "das",
-     "fr": "le pain"
+     "fr": "le pain",
+     "ex": "Das Brot ist frisch.",
+     "exfr": "Le pain est frais."
     },
     {
      "de": "Gipfeli",
      "art": "das",
-     "fr": "le croissant (suisse)"
+     "fr": "le croissant (suisse)",
+     "ex": "Ein Gipfeli und einen Kaffee, bitte.",
+     "exfr": "Un croissant et un café, s'il vous plaît."
     },
     {
      "de": "ich möchte",
-     "fr": "je voudrais"
+     "fr": "je voudrais",
+     "ex": "Ich möchte bezahlen.",
+     "exfr": "Je voudrais payer."
     },
     {
      "de": "mit",
-     "fr": "avec"
+     "fr": "avec",
+     "ex": "Ich komme mit Lea.",
+     "exfr": "Je viens avec Lea."
     }
    ],
    "sentences": [
@@ -77,6 +93,52 @@
      ],
      "hint": "Voyelle courte (Bett) contre voyelle longue (Beet)."
     }
+   ],
+   "drills": [
+    {
+     "de": "Ich möchte ___ Kaffee.",
+     "answer": "einen",
+     "options": [
+      "einen",
+      "ein",
+      "eine"
+     ],
+     "fr": "Je voudrais un café.",
+     "why": "der Kaffee → einen (accusatif masculin)"
+    },
+    {
+     "de": "Ich möchte ___ Wasser.",
+     "answer": "ein",
+     "options": [
+      "ein",
+      "einen",
+      "eine"
+     ],
+     "fr": "Je voudrais une eau.",
+     "why": "das Wasser → ein (le neutre ne change pas)"
+    },
+    {
+     "de": "Ich möchte ___ Tasse Tee.",
+     "answer": "eine",
+     "options": [
+      "eine",
+      "einen",
+      "ein"
+     ],
+     "fr": "Je voudrais une tasse de thé.",
+     "why": "die Tasse → eine (le féminin ne change pas)"
+    },
+    {
+     "de": "___ Sie Milch?",
+     "answer": "Möchten",
+     "options": [
+      "Möchten",
+      "Möchte",
+      "Möchtest"
+     ],
+     "fr": "Voulez-vous du lait ?",
+     "why": "Sie → möchten"
+    }
    ]
   },
   {
@@ -89,40 +151,56 @@
    "words": [
     {
      "de": "essen",
-     "fr": "manger"
+     "fr": "manger",
+     "ex": "Wir essen um zwölf.",
+     "exfr": "Nous mangeons à midi."
     },
     {
      "de": "trinken",
-     "fr": "boire"
+     "fr": "boire",
+     "ex": "Was trinkst du?",
+     "exfr": "Que bois-tu ?"
     },
     {
      "de": "Apfel",
      "art": "der",
      "fr": "la pomme",
-     "pl": "die Äpfel"
+     "pl": "die Äpfel",
+     "ex": "Der Apfel ist rot.",
+     "exfr": "La pomme est rouge."
     },
     {
      "de": "Käse",
      "art": "der",
-     "fr": "le fromage"
+     "fr": "le fromage",
+     "ex": "Schweizer Käse ist berühmt.",
+     "exfr": "Le fromage suisse est célèbre."
     },
     {
      "de": "Suppe",
      "art": "die",
-     "fr": "la soupe"
+     "fr": "la soupe",
+     "ex": "Die Suppe ist heiß.",
+     "exfr": "La soupe est chaude."
     },
     {
      "de": "Salat",
      "art": "der",
-     "fr": "la salade"
+     "fr": "la salade",
+     "ex": "Ich nehme einen Salat.",
+     "exfr": "Je prends une salade."
     },
     {
      "de": "lecker",
-     "fr": "délicieux"
+     "fr": "délicieux",
+     "ex": "Das sieht lecker aus!",
+     "exfr": "Ça a l'air délicieux !"
     },
     {
      "de": "gern",
-     "fr": "volontiers (aimer faire)"
+     "fr": "volontiers (aimer faire)",
+     "ex": "Ich trinke gern Tee.",
+     "exfr": "J'aime boire du thé."
     }
    ],
    "sentences": [
@@ -142,6 +220,51 @@
      "de": "Isst du gern Salat?",
      "fr": "Aimes-tu la salade ?"
     }
+   ],
+   "drills": [
+    {
+     "de": "Du ___ einen Apfel.",
+     "answer": "isst",
+     "options": [
+      "isst",
+      "esst",
+      "essen"
+     ],
+     "fr": "Tu manges une pomme.",
+     "why": "essen : du isst"
+    },
+    {
+     "de": "Er ___ Suppe.",
+     "answer": "isst",
+     "options": [
+      "isst",
+      "esst",
+      "esse"
+     ],
+     "fr": "Il mange de la soupe.",
+     "why": "essen : er isst"
+    },
+    {
+     "de": "Wir ___ Wasser.",
+     "answer": "trinken",
+     "options": [
+      "trinken",
+      "trinkt",
+      "trinke"
+     ],
+     "fr": "Nous buvons de l'eau."
+    },
+    {
+     "de": "Ich esse ___ Käse.",
+     "answer": "gern",
+     "options": [
+      "gern",
+      "gut",
+      "sehr"
+     ],
+     "fr": "J'aime manger du fromage.",
+     "why": "gern après le verbe = aimer faire."
+    }
    ]
   },
   {
@@ -155,38 +278,54 @@
     {
      "de": "Speisekarte",
      "art": "die",
-     "fr": "la carte / le menu"
+     "fr": "la carte / le menu",
+     "ex": "Haben Sie eine Speisekarte auf Englisch?",
+     "exfr": "Avez-vous une carte en anglais ?"
     },
     {
      "de": "bestellen",
-     "fr": "commander"
+     "fr": "commander",
+     "ex": "Wir möchten bestellen.",
+     "exfr": "Nous voudrions commander."
     },
     {
      "de": "zusammen",
-     "fr": "ensemble"
+     "fr": "ensemble",
+     "ex": "Wir essen zusammen.",
+     "exfr": "Nous mangeons ensemble."
     },
     {
      "de": "getrennt",
-     "fr": "séparément"
+     "fr": "séparément",
+     "ex": "Wir zahlen getrennt.",
+     "exfr": "Nous payons séparément."
     },
     {
      "de": "Kellner",
      "art": "der",
-     "fr": "le serveur"
+     "fr": "le serveur",
+     "ex": "Der Kellner ist sehr nett.",
+     "exfr": "Le serveur est très gentil."
     },
     {
      "de": "Mittagessen",
      "art": "das",
-     "fr": "le déjeuner"
+     "fr": "le déjeuner",
+     "ex": "Das Mittagessen ist lecker.",
+     "exfr": "Le déjeuner est délicieux."
     },
     {
      "de": "Guten Appetit!",
-     "fr": "Bon appétit !"
+     "fr": "Bon appétit !",
+     "ex": "Das Essen ist da. Guten Appetit!",
+     "exfr": "Le repas est servi. Bon appétit !"
     },
     {
      "de": "Uhr",
      "art": "die",
-     "fr": "l'heure / la montre"
+     "fr": "l'heure / la montre",
+     "ex": "Die Uhr ist neu.",
+     "exfr": "La montre est neuve."
     }
    ],
    "sentences": [
@@ -205,6 +344,52 @@
     {
      "de": "Das Mittagessen ist um zwölf Uhr.",
      "fr": "Le déjeuner est à midi."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich möchte ___.",
+     "answer": "bestellen",
+     "options": [
+      "bestellen",
+      "bestelle",
+      "bestellt"
+     ],
+     "fr": "Je voudrais commander.",
+     "why": "möchten + infinitif à la fin."
+    },
+    {
+     "de": "Kann ich die Rechnung ___?",
+     "answer": "haben",
+     "options": [
+      "haben",
+      "habe",
+      "hat"
+     ],
+     "fr": "Puis-je avoir l'addition ?",
+     "why": "können + infinitif à la fin."
+    },
+    {
+     "de": "Das Mittagessen ist ___ zwölf Uhr.",
+     "answer": "um",
+     "options": [
+      "um",
+      "am",
+      "im"
+     ],
+     "fr": "Le déjeuner est à midi.",
+     "why": "Pour l'heure : um."
+    },
+    {
+     "de": "___",
+     "answer": "Ich möchte einen Salat bestellen.",
+     "options": [
+      "Ich möchte einen Salat bestellen.",
+      "Ich möchte bestellen einen Salat.",
+      "Ich bestellen möchte einen Salat."
+     ],
+     "fr": "Je voudrais commander une salade.",
+     "why": "L'infinitif va tout à la fin."
     }
    ]
   }

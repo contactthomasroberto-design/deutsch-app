@@ -21,11 +21,18 @@ Le contenu est en JSON, sans étape de build. L'app lit `content/index.json`, pu
       "title": "Qu'as-tu fait ?",
       "tip": {"title": "Le Perfekt", "body": "<p>HTML simple : p, b, i, br, table, tr, th, td, ul, li, span class=\"de\"</p>"},
       "words": [
-        {"de": "Wochenende", "art": "das", "fr": "le week-end", "pl": "die Wochenenden"},
-        {"de": "gemacht", "fr": "fait (participe)", "alt": ["gemacht"]}
+        {"de": "Wochenende", "art": "das", "fr": "le week-end", "pl": "die Wochenenden",
+         "ex": "Was machst du am Wochenende?", "exfr": "Que fais-tu le week-end ?"},
+        {"de": "gemacht", "fr": "fait (participe)", "ex": "Ich habe nichts gemacht.", "exfr": "Je n'ai rien fait."}
       ],
       "sentences": [
         {"de": "Was hast du am Wochenende gemacht?", "fr": "Qu'as-tu fait ce week-end ?", "alt": [], "altfr": []}
+      ],
+      "drills": [
+        {"de": "Ich ___ am Wochenende gearbeitet.", "answer": "habe", "options": ["habe", "bin", "hat"],
+         "fr": "J'ai travaillé ce week-end.", "why": "arbeiten forme son passé avec haben."},
+        {"de": "___", "answer": "Ich habe Tennis gespielt.", "options": ["Ich habe Tennis gespielt.", "Ich habe gespielt Tennis.", "Ich gespielt habe Tennis."],
+         "fr": "J'ai joué au tennis.", "why": "Le participe va à la fin."}
       ],
       "pairs": [{"words": ["schon", "schön"], "hint": "o contre ö"}]
     }
@@ -41,6 +48,8 @@ Le contenu est en JSON, sans étape de build. L'app lit `content/index.json`, pu
 ## Règles de qualité
 
 - **8 mots par leçon**, 4 à 5 phrases, 1 point de grammaire court (moins de 120 mots), en français.
+- **Chaque mot a une phrase d'exemple** (`ex`, `exfr`) : courte, naturelle, qui contient le mot sous la forme exacte de `de` quand c'est possible (l'app la réutilise en la masquant pour le rappel en contexte). Différente des `sentences` de la leçon.
+- **4 exercices de grammaire** (`drills`) par leçon, qui entraînent le point de grammaire du jour : `___` marque le trou ; `"de": "___"` = choisir la phrase correcte parmi les options. 3 options plausibles, une seule correcte, `why` explique la règle en une phrase.
 - Les noms ont toujours `art` (der/die/das). Les noms toujours au pluriel ont `"plonly": true`.
 - Un mot ne doit **jamais** déjà exister ailleurs dans le cours (le validateur le vérifie).
 - Priorité aux mots **fréquents** et utiles au travail en Suisse alémanique (bureau, finance, vie à Zurich).

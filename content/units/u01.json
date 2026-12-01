@@ -14,35 +14,51 @@
    "words": [
     {
      "de": "Hallo",
-     "fr": "Salut / Bonjour"
+     "fr": "Salut / Bonjour",
+     "ex": "Hallo, ich bin Lea.",
+     "exfr": "Salut, je suis Lea."
     },
     {
      "de": "Guten Morgen",
-     "fr": "Bonjour (le matin)"
+     "fr": "Bonjour (le matin)",
+     "ex": "Guten Morgen! Ein Kaffee?",
+     "exfr": "Bonjour ! Un café ?"
     },
     {
      "de": "Guten Tag",
-     "fr": "Bonjour (la journée)"
+     "fr": "Bonjour (la journée)",
+     "ex": "Guten Tag, Herr Weber.",
+     "exfr": "Bonjour, Monsieur Weber."
     },
     {
      "de": "Guten Abend",
-     "fr": "Bonsoir"
+     "fr": "Bonsoir",
+     "ex": "Guten Abend und willkommen!",
+     "exfr": "Bonsoir et bienvenue !"
     },
     {
      "de": "Tschüss",
-     "fr": "Salut / Au revoir (familier)"
+     "fr": "Salut / Au revoir (familier)",
+     "ex": "Tschüss, bis morgen!",
+     "exfr": "Salut, à demain !"
     },
     {
      "de": "Auf Wiedersehen",
-     "fr": "Au revoir"
+     "fr": "Au revoir",
+     "ex": "Auf Wiedersehen und danke!",
+     "exfr": "Au revoir et merci !"
     },
     {
      "de": "Danke",
-     "fr": "Merci"
+     "fr": "Merci",
+     "ex": "Danke für den Kaffee.",
+     "exfr": "Merci pour le café."
     },
     {
      "de": "Bitte",
-     "fr": "S'il te plaît / De rien"
+     "fr": "S'il te plaît / De rien",
+     "ex": "Ein Wasser, bitte.",
+     "exfr": "Une eau, s'il vous plaît."
     }
    ],
    "sentences": [
@@ -71,6 +87,52 @@
      ],
      "hint": "ö : dis « é » en arrondissant les lèvres comme pour « o »."
     }
+   ],
+   "drills": [
+    {
+     "de": "8 h du matin : « ___! »",
+     "answer": "Guten Morgen",
+     "options": [
+      "Guten Morgen",
+      "Guten Abend",
+      "Gute Nacht"
+     ],
+     "fr": "Tu arrives au bureau.",
+     "why": "Le matin : Guten Morgen."
+    },
+    {
+     "de": "20 h : « ___! »",
+     "answer": "Guten Abend",
+     "options": [
+      "Guten Abend",
+      "Guten Morgen",
+      "Guten Tag"
+     ],
+     "fr": "Tu arrives à un dîner.",
+     "why": "Le soir : Guten Abend."
+    },
+    {
+     "de": "Tu quittes ton chef : « ___! »",
+     "answer": "Auf Wiedersehen",
+     "options": [
+      "Auf Wiedersehen",
+      "Tschüss",
+      "Hallo"
+     ],
+     "fr": "Au revoir (formel).",
+     "why": "Tschüss est familier ; avec un supérieur, Auf Wiedersehen."
+    },
+    {
+     "de": "„Danke!“ – „___!“",
+     "answer": "Bitte",
+     "options": [
+      "Bitte",
+      "Danke",
+      "Hallo"
+     ],
+     "fr": "« Merci ! » – « De rien ! »",
+     "why": "Bitte sert aussi à répondre à Danke."
+    }
    ]
   },
   {
@@ -87,35 +149,51 @@
      "alt": [
       "Wie gehts?",
       "Wie geht es?"
-     ]
+     ],
+     "ex": "Hallo Marco, wie geht's?",
+     "exfr": "Salut Marco, ça va ?"
     },
     {
      "de": "gut",
-     "fr": "bien"
+     "fr": "bien",
+     "ex": "Das ist gut!",
+     "exfr": "C'est bien !"
     },
     {
      "de": "sehr gut",
-     "fr": "très bien"
+     "fr": "très bien",
+     "ex": "Dein Deutsch ist sehr gut.",
+     "exfr": "Ton allemand est très bon."
     },
     {
      "de": "nicht so gut",
-     "fr": "pas très bien"
+     "fr": "pas très bien",
+     "ex": "Heute geht es mir nicht so gut.",
+     "exfr": "Aujourd'hui, je ne vais pas très bien."
     },
     {
      "de": "Und dir?",
-     "fr": "Et toi ?"
+     "fr": "Et toi ?",
+     "ex": "Mir geht's gut. Und dir?",
+     "exfr": "Je vais bien. Et toi ?"
     },
     {
      "de": "Und Ihnen?",
-     "fr": "Et vous ?"
+     "fr": "Et vous ?",
+     "ex": "Danke, gut. Und Ihnen?",
+     "exfr": "Bien, merci. Et vous ?"
     },
     {
      "de": "ja",
-     "fr": "oui"
+     "fr": "oui",
+     "ex": "Ja, gern!",
+     "exfr": "Oui, volontiers !"
     },
     {
      "de": "nein",
-     "fr": "non"
+     "fr": "non",
+     "ex": "Nein, danke.",
+     "exfr": "Non, merci."
     }
    ],
    "sentences": [
@@ -135,6 +213,51 @@
      "de": "Nein, nicht so gut.",
      "fr": "Non, pas très bien."
     }
+   ],
+   "drills": [
+    {
+     "de": "Wie geht es ___?",
+     "answer": "Ihnen",
+     "options": [
+      "Ihnen",
+      "dir",
+      "du"
+     ],
+     "fr": "Comment allez-vous ? (à ton chef)",
+     "why": "Vouvoiement : Ihnen."
+    },
+    {
+     "de": "Gut, und ___?",
+     "answer": "dir",
+     "options": [
+      "dir",
+      "Ihnen",
+      "du"
+     ],
+     "fr": "Bien, et toi ? (à un ami)",
+     "why": "Tutoiement : dir."
+    },
+    {
+     "de": "Mir ___ es gut.",
+     "answer": "geht",
+     "options": [
+      "geht",
+      "bin",
+      "ist"
+     ],
+     "fr": "Je vais bien.",
+     "why": "Littéralement « ça me va bien » : es geht mir gut."
+    },
+    {
+     "de": "„Wie geht's?“ – „___ gut, danke.“",
+     "answer": "Sehr",
+     "options": [
+      "Sehr",
+      "Nein",
+      "Bitte"
+     ],
+     "fr": "« Ça va ? » – « Très bien, merci. »"
+    }
    ]
   },
   {
@@ -147,35 +270,51 @@
    "words": [
     {
      "de": "Entschuldigung",
-     "fr": "Excusez-moi / Pardon"
+     "fr": "Excusez-moi / Pardon",
+     "ex": "Entschuldigung, wo ist das Büro?",
+     "exfr": "Excusez-moi, où est le bureau ?"
     },
     {
      "de": "kein Problem",
-     "fr": "pas de problème"
+     "fr": "pas de problème",
+     "ex": "Das ist kein Problem.",
+     "exfr": "Ce n'est pas un problème."
     },
     {
      "de": "gern geschehen",
-     "fr": "avec plaisir / de rien"
+     "fr": "avec plaisir / de rien",
+     "ex": "„Danke!“ – „Gern geschehen!“",
+     "exfr": "« Merci ! » – « Avec plaisir ! »"
     },
     {
      "de": "Ich verstehe nicht.",
-     "fr": "Je ne comprends pas."
+     "fr": "Je ne comprends pas.",
+     "ex": "Ich verstehe nicht. Was ist das?",
+     "exfr": "Je ne comprends pas. Qu'est-ce que c'est ?"
     },
     {
      "de": "noch einmal",
-     "fr": "encore une fois"
+     "fr": "encore une fois",
+     "ex": "Bitte noch einmal langsam.",
+     "exfr": "Encore une fois lentement, s'il vous plaît."
     },
     {
      "de": "langsam",
-     "fr": "lentement"
+     "fr": "lentement",
+     "ex": "Sprechen Sie bitte langsam.",
+     "exfr": "Parlez lentement, s'il vous plaît."
     },
     {
      "de": "Sprechen Sie Englisch?",
-     "fr": "Parlez-vous anglais ?"
+     "fr": "Parlez-vous anglais ?",
+     "ex": "Entschuldigung, sprechen Sie Englisch?",
+     "exfr": "Excusez-moi, parlez-vous anglais ?"
     },
     {
      "de": "ein bisschen",
-     "fr": "un peu"
+     "fr": "un peu",
+     "ex": "Ich spreche ein bisschen Deutsch.",
+     "exfr": "Je parle un peu allemand."
     }
    ],
    "sentences": [
@@ -198,6 +337,51 @@
     {
      "de": "Bitte langsam!",
      "fr": "Lentement, s'il vous plaît !"
+    }
+   ],
+   "drills": [
+    {
+     "de": "___ Sie Französisch?",
+     "answer": "Sprechen",
+     "options": [
+      "Sprechen",
+      "Spricht",
+      "Sprichst"
+     ],
+     "fr": "Parlez-vous français ?",
+     "why": "Question oui/non : le verbe ouvre la phrase. Avec Sie : -en."
+    },
+    {
+     "de": "Ich ___ nicht.",
+     "answer": "verstehe",
+     "options": [
+      "verstehe",
+      "versteht",
+      "verstehen"
+     ],
+     "fr": "Je ne comprends pas.",
+     "why": "Avec ich, le verbe finit par -e."
+    },
+    {
+     "de": "Ich spreche ___ Deutsch.",
+     "answer": "ein bisschen",
+     "options": [
+      "ein bisschen",
+      "kein Problem",
+      "noch einmal"
+     ],
+     "fr": "Je parle un peu allemand."
+    },
+    {
+     "de": "___",
+     "answer": "Sprechen Sie Englisch?",
+     "options": [
+      "Sprechen Sie Englisch?",
+      "Sie sprechen Englisch?",
+      "Englisch Sie sprechen?"
+     ],
+     "fr": "Parlez-vous anglais ?",
+     "why": "Question fermée : verbe en 1re position."
     }
    ]
   }

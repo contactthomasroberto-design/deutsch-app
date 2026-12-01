@@ -14,35 +14,51 @@
    "words": [
     {
      "de": "null",
-     "fr": "zéro"
+     "fr": "zéro",
+     "ex": "Die Nummer beginnt mit null.",
+     "exfr": "Le numéro commence par zéro."
     },
     {
      "de": "eins",
-     "fr": "un"
+     "fr": "un",
+     "ex": "Eins plus eins ist zwei.",
+     "exfr": "Un plus un font deux."
     },
     {
      "de": "zwei",
-     "fr": "deux"
+     "fr": "deux",
+     "ex": "Zwei Kaffee, bitte.",
+     "exfr": "Deux cafés, s'il vous plaît."
     },
     {
      "de": "drei",
-     "fr": "trois"
+     "fr": "trois",
+     "ex": "Ich habe drei Kollegen.",
+     "exfr": "J'ai trois collègues."
     },
     {
      "de": "vier",
-     "fr": "quatre"
+     "fr": "quatre",
+     "ex": "Der Zug ist auf Gleis vier.",
+     "exfr": "Le train est sur la voie quatre."
     },
     {
      "de": "fünf",
-     "fr": "cinq"
+     "fr": "cinq",
+     "ex": "Das kostet fünf Franken.",
+     "exfr": "Ça coûte cinq francs."
     },
     {
      "de": "sechs",
-     "fr": "six"
+     "fr": "six",
+     "ex": "Es ist sechs Uhr.",
+     "exfr": "Il est six heures."
     },
     {
      "de": "sieben",
-     "fr": "sept"
+     "fr": "sept",
+     "ex": "Die Woche hat sieben Tage.",
+     "exfr": "La semaine a sept jours."
     }
    ],
    "sentences": [
@@ -62,6 +78,45 @@
      "de": "Die Nummer ist null drei sechs.",
      "fr": "Le numéro est zéro trois six."
     }
+   ],
+   "drills": [
+    {
+     "de": "zwei + drei = ___",
+     "answer": "fünf",
+     "options": [
+      "fünf",
+      "vier",
+      "sechs"
+     ]
+    },
+    {
+     "de": "sieben – vier = ___",
+     "answer": "drei",
+     "options": [
+      "drei",
+      "zwei",
+      "eins"
+     ]
+    },
+    {
+     "de": "sechs – sechs = ___",
+     "answer": "null",
+     "options": [
+      "null",
+      "eins",
+      "sechs"
+     ]
+    },
+    {
+     "de": "4 = ___",
+     "answer": "vier",
+     "options": [
+      "vier",
+      "für",
+      "fier"
+     ],
+     "why": "Le v se prononce « f », mais s'écrit v."
+    }
    ]
   },
   {
@@ -74,35 +129,51 @@
    "words": [
     {
      "de": "acht",
-     "fr": "huit"
+     "fr": "huit",
+     "ex": "Ich arbeite acht Stunden.",
+     "exfr": "Je travaille huit heures."
     },
     {
      "de": "neun",
-     "fr": "neuf"
+     "fr": "neuf",
+     "ex": "Die Besprechung ist um neun.",
+     "exfr": "La réunion est à neuf heures."
     },
     {
      "de": "zehn",
-     "fr": "dix"
+     "fr": "dix",
+     "ex": "Zehn Minuten, bitte.",
+     "exfr": "Dix minutes, s'il vous plaît."
     },
     {
      "de": "elf",
-     "fr": "onze"
+     "fr": "onze",
+     "ex": "Es ist elf Uhr.",
+     "exfr": "Il est onze heures."
     },
     {
      "de": "zwölf",
-     "fr": "douze"
+     "fr": "douze",
+     "ex": "Um zwölf Uhr essen wir.",
+     "exfr": "À midi, nous mangeons."
     },
     {
      "de": "zwanzig",
-     "fr": "vingt"
+     "fr": "vingt",
+     "ex": "Das kostet zwanzig Franken.",
+     "exfr": "Ça coûte vingt francs."
     },
     {
      "de": "dreißig",
-     "fr": "trente"
+     "fr": "trente",
+     "ex": "Die Firma hat dreißig Mitarbeiter.",
+     "exfr": "L'entreprise compte trente employés."
     },
     {
      "de": "hundert",
-     "fr": "cent"
+     "fr": "cent",
+     "ex": "Hundert Prozent!",
+     "exfr": "Cent pour cent !"
     }
    ],
    "sentences": [
@@ -131,6 +202,48 @@
      ],
      "hint": "ie = « i » long ; ü = « u » français."
     }
+   ],
+   "drills": [
+    {
+     "de": "21 = ___",
+     "answer": "einundzwanzig",
+     "options": [
+      "einundzwanzig",
+      "zwanzigeins",
+      "zweiundzwanzig"
+     ],
+     "why": "L'unité d'abord : ein-und-zwanzig."
+    },
+    {
+     "de": "35 = ___",
+     "answer": "fünfunddreißig",
+     "options": [
+      "fünfunddreißig",
+      "dreißigfünf",
+      "dreiundfünfzig"
+     ],
+     "why": "fünf-und-dreißig"
+    },
+    {
+     "de": "Ich ___ 23 Jahre alt.",
+     "answer": "bin",
+     "options": [
+      "bin",
+      "habe",
+      "heiße"
+     ],
+     "fr": "J'ai 23 ans.",
+     "why": "L'âge se dit avec sein, pas avec haben."
+    },
+    {
+     "de": "12 = ___",
+     "answer": "zwölf",
+     "options": [
+      "zwölf",
+      "zwanzig",
+      "elf"
+     ]
+    }
    ]
   },
   {
@@ -143,41 +256,57 @@
    "words": [
     {
      "de": "Wie viel kostet das?",
-     "fr": "Combien ça coûte ?"
+     "fr": "Combien ça coûte ?",
+     "ex": "Entschuldigung, wie viel kostet das?",
+     "exfr": "Excusez-moi, combien ça coûte ?"
     },
     {
      "de": "Franken",
      "art": "der",
      "fr": "le franc",
-     "pl": "die Franken"
+     "pl": "die Franken",
+     "ex": "Ein Kaffee kostet vier Franken.",
+     "exfr": "Un café coûte quatre francs."
     },
     {
      "de": "Rappen",
      "art": "der",
-     "fr": "le centime (suisse)"
+     "fr": "le centime (suisse)",
+     "ex": "Das kostet zwei Franken fünfzig Rappen.",
+     "exfr": "Ça coûte deux francs cinquante."
     },
     {
      "de": "Geld",
      "art": "das",
-     "fr": "l'argent"
+     "fr": "l'argent",
+     "ex": "Ich habe kein Geld dabei.",
+     "exfr": "Je n'ai pas d'argent sur moi."
     },
     {
      "de": "teuer",
-     "fr": "cher"
+     "fr": "cher",
+     "ex": "Zürich ist teuer.",
+     "exfr": "Zurich est chère."
     },
     {
      "de": "günstig",
-     "fr": "bon marché"
+     "fr": "bon marché",
+     "ex": "Das Menü ist günstig.",
+     "exfr": "Le menu est bon marché."
     },
     {
      "de": "Rechnung",
      "art": "die",
      "fr": "l'addition / la facture",
-     "pl": "die Rechnungen"
+     "pl": "die Rechnungen",
+     "ex": "Die Rechnung kommt per E-Mail.",
+     "exfr": "La facture arrive par e-mail."
     },
     {
      "de": "bezahlen",
-     "fr": "payer"
+     "fr": "payer",
+     "ex": "Ich bezahle mit Twint.",
+     "exfr": "Je paie avec Twint."
     }
    ],
    "sentences": [
@@ -196,6 +325,48 @@
     {
      "de": "Kann ich mit Karte bezahlen?",
      "fr": "Puis-je payer par carte ?"
+    }
+   ],
+   "drills": [
+    {
+     "de": "Kann ich mit Karte ___?",
+     "answer": "bezahlen",
+     "options": [
+      "bezahlen",
+      "bezahle",
+      "bezahlt"
+     ],
+     "fr": "Puis-je payer par carte ?",
+     "why": "Après können, l'infinitif va à la fin."
+    },
+    {
+     "de": "Wie viel ___ das?",
+     "answer": "kostet",
+     "options": [
+      "kostet",
+      "kosten",
+      "koste"
+     ],
+     "fr": "Combien ça coûte ?"
+    },
+    {
+     "de": "CHF 4.50 = vier Franken ___",
+     "answer": "fünfzig",
+     "options": [
+      "fünfzig",
+      "fünfzehn",
+      "fünf"
+     ]
+    },
+    {
+     "de": "Das ist nicht teuer, das ist ___.",
+     "answer": "günstig",
+     "options": [
+      "günstig",
+      "teuer",
+      "groß"
+     ],
+     "fr": "Ce n'est pas cher, c'est bon marché."
     }
    ]
   }

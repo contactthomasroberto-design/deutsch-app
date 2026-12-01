@@ -15,43 +15,59 @@
     {
      "de": "Chef",
      "art": "der",
-     "fr": "le chef"
+     "fr": "le chef",
+     "ex": "Der Chef ist heute nicht da.",
+     "exfr": "Le chef n'est pas là aujourd'hui."
     },
     {
      "de": "Chefin",
      "art": "die",
-     "fr": "la cheffe"
+     "fr": "la cheffe",
+     "ex": "Meine Chefin heißt Frau Huber.",
+     "exfr": "Ma cheffe s'appelle Madame Huber."
     },
     {
      "de": "Firma",
      "art": "die",
      "fr": "l'entreprise",
-     "pl": "die Firmen"
+     "pl": "die Firmen",
+     "ex": "Die Firma ist in Zürich.",
+     "exfr": "L'entreprise est à Zurich."
     },
     {
      "de": "Team",
      "art": "das",
-     "fr": "l'équipe"
+     "fr": "l'équipe",
+     "ex": "Wir sind ein gutes Team.",
+     "exfr": "Nous formons une bonne équipe."
     },
     {
      "de": "Besprechung",
      "art": "die",
-     "fr": "la réunion"
+     "fr": "la réunion",
+     "ex": "Ich bin in einer Besprechung.",
+     "exfr": "Je suis en réunion."
     },
     {
      "de": "E-Mail",
      "art": "die",
-     "fr": "l'e-mail"
+     "fr": "l'e-mail",
+     "ex": "Ich schicke Ihnen eine E-Mail.",
+     "exfr": "Je vous envoie un e-mail."
     },
     {
      "de": "Bericht",
      "art": "der",
-     "fr": "le rapport"
+     "fr": "le rapport",
+     "ex": "Der Bericht ist für Montag.",
+     "exfr": "Le rapport est pour lundi."
     },
     {
      "de": "Projekt",
      "art": "das",
-     "fr": "le projet"
+     "fr": "le projet",
+     "ex": "Das Projekt ist wichtig.",
+     "exfr": "Le projet est important."
     }
    ],
    "sentences": [
@@ -71,6 +87,52 @@
      "de": "Unser Team ist klein.",
      "fr": "Notre équipe est petite."
     }
+   ],
+   "drills": [
+    {
+     "de": "___ Besprechungsraum",
+     "answer": "der",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "fr": "la salle de réunion",
+     "why": "C'est le dernier mot qui compte : der Raum."
+    },
+    {
+     "de": "___ Firmenauto",
+     "answer": "das",
+     "options": [
+      "das",
+      "die",
+      "der"
+     ],
+     "fr": "la voiture de société",
+     "why": "das Auto"
+    },
+    {
+     "de": "___ Teamleiterin",
+     "answer": "die",
+     "options": [
+      "die",
+      "das",
+      "der"
+     ],
+     "fr": "la cheffe d'équipe",
+     "why": "die Leiterin"
+    },
+    {
+     "de": "___ Projektbericht",
+     "answer": "der",
+     "options": [
+      "der",
+      "das",
+      "die"
+     ],
+     "fr": "le rapport de projet",
+     "why": "der Bericht"
+    }
    ]
   },
   {
@@ -83,37 +145,53 @@
    "words": [
     {
      "de": "anrufen",
-     "fr": "appeler (au téléphone)"
+     "fr": "appeler (au téléphone)",
+     "ex": "Ich rufe dich heute an.",
+     "exfr": "Je t'appelle aujourd'hui."
     },
     {
      "de": "zurückrufen",
-     "fr": "rappeler"
+     "fr": "rappeler",
+     "ex": "Können Sie mich zurückrufen?",
+     "exfr": "Pouvez-vous me rappeler ?"
     },
     {
      "de": "Nachricht",
      "art": "die",
      "fr": "le message",
-     "pl": "die Nachrichten"
+     "pl": "die Nachrichten",
+     "ex": "Ich habe eine Nachricht für Sie.",
+     "exfr": "J'ai un message pour vous."
     },
     {
      "de": "Moment, bitte",
-     "fr": "Un instant, s'il vous plaît"
+     "fr": "Un instant, s'il vous plaît",
+     "ex": "Moment, bitte, ich suche die Datei.",
+     "exfr": "Un instant, je cherche le fichier."
     },
     {
      "de": "verbinden",
-     "fr": "mettre en relation"
+     "fr": "mettre en relation",
+     "ex": "Können Sie mich mit Herrn Weber verbinden?",
+     "exfr": "Pouvez-vous me passer Monsieur Weber ?"
     },
     {
      "de": "leider",
-     "fr": "malheureusement"
+     "fr": "malheureusement",
+     "ex": "Leider habe ich keine Zeit.",
+     "exfr": "Malheureusement, je n'ai pas le temps."
     },
     {
      "de": "erreichen",
-     "fr": "joindre"
+     "fr": "joindre",
+     "ex": "Ich kann ihn nicht erreichen.",
+     "exfr": "Je n'arrive pas à le joindre."
     },
     {
      "de": "morgen",
-     "fr": "demain"
+     "fr": "demain",
+     "ex": "Bis morgen!",
+     "exfr": "À demain !"
     }
    ],
    "sentences": [
@@ -133,6 +211,50 @@
      "de": "Ich rufe Sie morgen zurück.",
      "fr": "Je vous rappelle demain."
     }
+   ],
+   "drills": [
+    {
+     "de": "Ich rufe Sie morgen ___.",
+     "answer": "an",
+     "options": [
+      "an",
+      "zurück",
+      "auf"
+     ],
+     "fr": "Je vous appelle demain.",
+     "why": "anrufen : la particule an part à la fin."
+    },
+    {
+     "de": "Er ___ mich morgen zurück.",
+     "answer": "ruft",
+     "options": [
+      "ruft",
+      "rufe",
+      "rufen"
+     ],
+     "fr": "Il me rappelle demain."
+    },
+    {
+     "de": "Können Sie mich ___?",
+     "answer": "zurückrufen",
+     "options": [
+      "zurückrufen",
+      "rufen zurück",
+      "zurückrufe"
+     ],
+     "fr": "Pouvez-vous me rappeler ?",
+     "why": "Avec können, le verbe reste entier à la fin."
+    },
+    {
+     "de": "Sie ist ___ nicht da.",
+     "answer": "leider",
+     "options": [
+      "leider",
+      "gern",
+      "oft"
+     ],
+     "fr": "Elle n'est malheureusement pas là."
+    }
    ]
   },
   {
@@ -147,35 +269,51 @@
      "de": "Woche",
      "art": "die",
      "fr": "la semaine",
-     "pl": "die Wochen"
+     "pl": "die Wochen",
+     "ex": "Die Woche war lang.",
+     "exfr": "La semaine a été longue."
     },
     {
      "de": "nächste Woche",
-     "fr": "la semaine prochaine"
+     "fr": "la semaine prochaine",
+     "ex": "Nächste Woche bin ich in Zürich.",
+     "exfr": "La semaine prochaine, je suis à Zurich."
     },
     {
      "de": "passen",
-     "fr": "convenir"
+     "fr": "convenir",
+     "ex": "Das passt mir gut.",
+     "exfr": "Ça me convient bien."
     },
     {
      "de": "vereinbaren",
-     "fr": "fixer (un rendez-vous)"
+     "fr": "fixer (un rendez-vous)",
+     "ex": "Wir müssen einen Termin vereinbaren.",
+     "exfr": "Nous devons fixer un rendez-vous."
     },
     {
      "de": "absagen",
-     "fr": "annuler"
+     "fr": "annuler",
+     "ex": "Ich muss leider absagen.",
+     "exfr": "Je dois malheureusement annuler."
     },
     {
      "de": "verschieben",
-     "fr": "reporter"
+     "fr": "reporter",
+     "ex": "Wir verschieben das Meeting.",
+     "exfr": "Nous reportons la réunion."
     },
     {
      "de": "können",
-     "fr": "pouvoir"
+     "fr": "pouvoir",
+     "ex": "Ich kann morgen nicht.",
+     "exfr": "Demain, je ne peux pas."
     },
     {
      "de": "müssen",
-     "fr": "devoir"
+     "fr": "devoir",
+     "ex": "Ich muss jetzt gehen.",
+     "exfr": "Je dois y aller maintenant."
     }
    ],
    "sentences": [
@@ -194,6 +332,52 @@
     {
      "de": "Wir vereinbaren einen Termin für nächste Woche.",
      "fr": "Nous fixons un rendez-vous pour la semaine prochaine."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich ___ den Termin absagen.",
+     "answer": "muss",
+     "options": [
+      "muss",
+      "musst",
+      "müssen"
+     ],
+     "fr": "Je dois annuler le rendez-vous.",
+     "why": "ich muss (pas de -e)"
+    },
+    {
+     "de": "___ wir das verschieben?",
+     "answer": "Können",
+     "options": [
+      "Können",
+      "Kann",
+      "Könnt"
+     ],
+     "fr": "Pouvons-nous reporter ça ?",
+     "why": "wir → können"
+    },
+    {
+     "de": "Wir müssen einen Termin ___.",
+     "answer": "vereinbaren",
+     "options": [
+      "vereinbaren",
+      "vereinbart",
+      "vereinbare"
+     ],
+     "fr": "Nous devons fixer un rendez-vous.",
+     "why": "müssen + infinitif à la fin."
+    },
+    {
+     "de": "Du ___ morgen kommen.",
+     "answer": "kannst",
+     "options": [
+      "kannst",
+      "kann",
+      "könnt"
+     ],
+     "fr": "Tu peux venir demain.",
+     "why": "du kannst"
     }
    ]
   }

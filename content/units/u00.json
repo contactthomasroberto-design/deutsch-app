@@ -1,0 +1,453 @@
+{
+ "id": "u00",
+ "level": "A1",
+ "title": "Les sons de l'allemand",
+ "desc": "Prononcer et reconnaître les sons clés",
+ "lessons": [
+  {
+   "id": "u00l1",
+   "title": "Voyelles et trémas",
+   "tip": {
+    "title": "u, ü, ö, ä",
+    "body": "<p>L'allemand se lit presque comme il s'écrit. Quatre voyelles posent problème aux francophones :</p><table><tr><th>lettre</th><th>son</th><th>exemple</th></tr><tr><td>u</td><td>« ou »</td><td>Mund, gut</td></tr><tr><td>ü</td><td>« u » français</td><td>über, müde</td></tr><tr><td>ö</td><td>« eu »</td><td>schön, hören</td></tr><tr><td>ä</td><td>« è »</td><td>Mädchen, Käse</td></tr></table><p>Une voyelle est <b>longue</b> devant une seule consonne ou un h (<span class=\"de\">Fuß, Uhr</span>) et <b>courte</b> devant deux consonnes (<span class=\"de\">Mund, Bett</span>).</p>"
+   },
+   "words": [
+    {
+     "de": "Mund",
+     "art": "der",
+     "fr": "la bouche",
+     "ex": "Mach den Mund auf!",
+     "exfr": "Ouvre la bouche !"
+    },
+    {
+     "de": "Fuß",
+     "art": "der",
+     "fr": "le pied",
+     "ex": "Ich gehe zu Fuß.",
+     "exfr": "J'y vais à pied."
+    },
+    {
+     "de": "über",
+     "fr": "sur / au sujet de",
+     "ex": "Wir sprechen über das Projekt.",
+     "exfr": "Nous parlons du projet."
+    },
+    {
+     "de": "Übung",
+     "art": "die",
+     "fr": "l'exercice",
+     "ex": "Die Übung ist einfach.",
+     "exfr": "L'exercice est facile."
+    },
+    {
+     "de": "schön",
+     "fr": "beau",
+     "ex": "Das Wetter ist schön.",
+     "exfr": "Il fait beau."
+    },
+    {
+     "de": "hören",
+     "fr": "entendre / écouter",
+     "ex": "Ich höre dich nicht.",
+     "exfr": "Je ne t'entends pas."
+    },
+    {
+     "de": "Öl",
+     "art": "das",
+     "fr": "l'huile",
+     "ex": "Das Öl ist teuer.",
+     "exfr": "L'huile est chère."
+    },
+    {
+     "de": "Mädchen",
+     "art": "das",
+     "fr": "la fille",
+     "ex": "Das Mädchen liest ein Buch.",
+     "exfr": "La fille lit un livre.",
+     "note": "neutre, comme tous les mots en -chen"
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Das ist schön!",
+     "fr": "C'est beau !"
+    },
+    {
+     "de": "Das Mädchen hört Musik.",
+     "fr": "La fille écoute de la musique."
+    },
+    {
+     "de": "Wir sprechen über die Übung.",
+     "fr": "Nous parlons de l'exercice."
+    },
+    {
+     "de": "Ich gehe gern zu Fuß.",
+     "fr": "J'aime marcher."
+    }
+   ],
+   "pairs": [
+    {
+     "words": [
+      "Mutter",
+      "Mütter"
+     ],
+     "hint": "u (« ou ») contre ü (« u »)."
+    },
+    {
+     "words": [
+      "schon",
+      "schön"
+     ],
+     "hint": "o contre ö (« eu »)."
+    },
+    {
+     "words": [
+      "Bett",
+      "Beet"
+     ],
+     "hint": "e court contre e long."
+    }
+   ],
+   "drills": [
+    {
+     "de": "ü se prononce comme…",
+     "answer": "le « u » de « rue »",
+     "options": [
+      "le « u » de « rue »",
+      "le « ou » de « roue »",
+      "le « eu » de « feu »"
+     ]
+    },
+    {
+     "de": "ö se prononce comme…",
+     "answer": "le « eu » de « feu »",
+     "options": [
+      "le « eu » de « feu »",
+      "le « o » de « mot »",
+      "le « u » de « rue »"
+     ]
+    },
+    {
+     "de": "u se prononce comme…",
+     "answer": "le « ou » de « roue »",
+     "options": [
+      "le « ou » de « roue »",
+      "le « u » de « rue »",
+      "le « eu » de « feu »"
+     ]
+    },
+    {
+     "de": "Dans « Mund », le u est…",
+     "answer": "court",
+     "options": [
+      "court",
+      "long"
+     ],
+     "why": "Deux consonnes après la voyelle (n, d) → voyelle courte."
+    }
+   ]
+  },
+  {
+   "id": "u00l2",
+   "title": "ei, ie, eu, au",
+   "tip": {
+    "title": "Les combinaisons de voyelles",
+    "body": "<table><tr><th>écrit</th><th>son</th><th>exemple</th></tr><tr><td>ei</td><td>« aï »</td><td>Wein, drei</td></tr><tr><td>ie</td><td>« i » long</td><td>Liebe, Bier</td></tr><tr><td>eu / äu</td><td>« oï »</td><td>Leute, heute</td></tr><tr><td>au</td><td>« ao »</td><td>Haus, Frau</td></tr></table><p>Piège classique : <span class=\"de\">ei</span> et <span class=\"de\">ie</span> sont inversés par rapport à l'intuition. Retiens : on prononce <b>la 2e lettre</b> (ei → « i » de « aï », ie → « i »).</p><p>Autre règle utile : <span class=\"de\">-er</span> en fin de mot se dit presque « a » : <span class=\"de\">Vater</span> ≈ « fata ».</p>"
+   },
+   "words": [
+    {
+     "de": "Ei",
+     "art": "das",
+     "fr": "l'œuf",
+     "pl": "die Eier",
+     "ex": "Ich esse ein Ei zum Frühstück.",
+     "exfr": "Je mange un œuf au petit-déjeuner."
+    },
+    {
+     "de": "Wein",
+     "art": "der",
+     "fr": "le vin",
+     "ex": "Der Wein kommt aus dem Wallis.",
+     "exfr": "Le vin vient du Valais."
+    },
+    {
+     "de": "Liebe",
+     "art": "die",
+     "fr": "l'amour",
+     "ex": "Liebe ist wichtig.",
+     "exfr": "L'amour est important."
+    },
+    {
+     "de": "Bier",
+     "art": "das",
+     "fr": "la bière",
+     "ex": "Ein Bier, bitte!",
+     "exfr": "Une bière, s'il vous plaît !"
+    },
+    {
+     "de": "Haus",
+     "art": "das",
+     "fr": "la maison",
+     "pl": "die Häuser",
+     "ex": "Das Haus ist alt.",
+     "exfr": "La maison est vieille."
+    },
+    {
+     "de": "Frau",
+     "art": "die",
+     "fr": "la femme / Madame",
+     "ex": "Die Frau heißt Anna.",
+     "exfr": "La femme s'appelle Anna."
+    },
+    {
+     "de": "Leute",
+     "art": "die",
+     "fr": "les gens",
+     "plonly": true,
+     "note": "toujours au pluriel",
+     "ex": "Die Leute sind nett.",
+     "exfr": "Les gens sont sympas."
+    },
+    {
+     "de": "Euro",
+     "art": "der",
+     "fr": "l'euro",
+     "ex": "Das kostet zehn Euro.",
+     "exfr": "Ça coûte dix euros."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Die Leute trinken Wein und Bier.",
+     "fr": "Les gens boivent du vin et de la bière."
+    },
+    {
+     "de": "Das Haus ist neu.",
+     "fr": "La maison est neuve."
+    },
+    {
+     "de": "Ein Ei kostet einen Euro.",
+     "fr": "Un œuf coûte un euro."
+    },
+    {
+     "de": "Frau Meier wohnt hier.",
+     "fr": "Madame Meier habite ici."
+    }
+   ],
+   "pairs": [
+    {
+     "words": [
+      "Wien",
+      "Wein"
+     ],
+     "hint": "ie = « i » ; ei = « aï »."
+    },
+    {
+     "words": [
+      "Reise",
+      "Riese"
+     ],
+     "hint": "ei (« aï ») contre ie (« i »)."
+    },
+    {
+     "words": [
+      "Haus",
+      "heute"
+     ],
+     "hint": "au (« ao ») contre eu (« oï »)."
+    }
+   ],
+   "drills": [
+    {
+     "de": "« ei » se prononce…",
+     "answer": "« aï »",
+     "options": [
+      "« aï »",
+      "« i »",
+      "« è »"
+     ],
+     "why": "Wein = « vaïn »"
+    },
+    {
+     "de": "« ie » se prononce…",
+     "answer": "« i »",
+     "options": [
+      "« i »",
+      "« aï »",
+      "« ié »"
+     ],
+     "why": "Bier = « bir »"
+    },
+    {
+     "de": "« eu » se prononce…",
+     "answer": "« oï »",
+     "options": [
+      "« oï »",
+      "« eu »",
+      "« é-ou »"
+     ],
+     "why": "heute = « hoïte »"
+    },
+    {
+     "de": "Comment s'écrit le mot qui se dit « vaïn » (le vin) ?",
+     "answer": "Wein",
+     "options": [
+      "Wein",
+      "Wien",
+      "Vain"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u00l3",
+   "title": "ch, sch, z, w, v, st, sp",
+   "tip": {
+    "title": "Les consonnes qui changent",
+    "body": "<table><tr><th>écrit</th><th>son</th><th>exemple</th></tr><tr><td>ch (après a, o, u, au)</td><td>raclé au fond de la gorge</td><td>Nacht, Buch</td></tr><tr><td>ch (ailleurs)</td><td>souffle léger, langue haute</td><td>ich, Licht</td></tr><tr><td>sch</td><td>« ch » français</td><td>Schnee</td></tr><tr><td>z</td><td>« ts »</td><td>Zahl, zehn</td></tr><tr><td>w</td><td>« v »</td><td>Wagen, Wein</td></tr><tr><td>v</td><td>« f » (le plus souvent)</td><td>Vogel, vier</td></tr><tr><td>st / sp en début de mot</td><td>« cht » / « chp »</td><td>Stein, spannend</td></tr></table><p>Le <span class=\"de\">h</span> se prononce (expiré) en début de mot : <span class=\"de\">Haus</span>. Après une voyelle, il est muet et l'allonge : <span class=\"de\">Uhr</span>.</p>"
+   },
+   "words": [
+    {
+     "de": "Nacht",
+     "art": "die",
+     "fr": "la nuit",
+     "pl": "die Nächte",
+     "ex": "Gute Nacht!",
+     "exfr": "Bonne nuit !"
+    },
+    {
+     "de": "Licht",
+     "art": "das",
+     "fr": "la lumière",
+     "ex": "Mach bitte das Licht an.",
+     "exfr": "Allume la lumière, s'il te plaît."
+    },
+    {
+     "de": "Schnee",
+     "art": "der",
+     "fr": "la neige",
+     "ex": "Im Januar gibt es viel Schnee.",
+     "exfr": "En janvier, il y a beaucoup de neige."
+    },
+    {
+     "de": "Zahl",
+     "art": "die",
+     "fr": "le nombre / le chiffre",
+     "pl": "die Zahlen",
+     "ex": "Die Zahlen sind gut.",
+     "exfr": "Les chiffres sont bons."
+    },
+    {
+     "de": "Wagen",
+     "art": "der",
+     "fr": "la voiture / le wagon",
+     "ex": "Der Wagen ist neu.",
+     "exfr": "La voiture est neuve."
+    },
+    {
+     "de": "Vogel",
+     "art": "der",
+     "fr": "l'oiseau",
+     "pl": "die Vögel",
+     "ex": "Der Vogel singt.",
+     "exfr": "L'oiseau chante."
+    },
+    {
+     "de": "Stein",
+     "art": "der",
+     "fr": "la pierre",
+     "ex": "Das Haus ist aus Stein.",
+     "exfr": "La maison est en pierre."
+    },
+    {
+     "de": "spannend",
+     "fr": "passionnant",
+     "ex": "Das Buch ist spannend.",
+     "exfr": "Le livre est passionnant."
+    }
+   ],
+   "sentences": [
+    {
+     "de": "Gute Nacht!",
+     "fr": "Bonne nuit !"
+    },
+    {
+     "de": "Der Schnee ist weiß.",
+     "fr": "La neige est blanche."
+    },
+    {
+     "de": "Der Vogel ist klein.",
+     "fr": "L'oiseau est petit."
+    },
+    {
+     "de": "Die Zahlen sind spannend.",
+     "fr": "Les chiffres sont passionnants."
+    }
+   ],
+   "pairs": [
+    {
+     "words": [
+      "Kirche",
+      "Kirsche"
+     ],
+     "hint": "ch (souffle) contre sch (« ch » français)."
+    },
+    {
+     "words": [
+      "Buch",
+      "Bauch"
+     ],
+     "hint": "u contre au."
+    },
+    {
+     "words": [
+      "Wald",
+      "bald"
+     ],
+     "hint": "w = « v » ; b = « b »."
+    }
+   ],
+   "drills": [
+    {
+     "de": "« z » se prononce…",
+     "answer": "« ts »",
+     "options": [
+      "« ts »",
+      "« z »",
+      "« s »"
+     ],
+     "why": "zehn = « tséne »"
+    },
+    {
+     "de": "« w » se prononce…",
+     "answer": "« v »",
+     "options": [
+      "« v »",
+      "« w » anglais",
+      "« ou »"
+     ],
+     "why": "Wagen = « vaguen »"
+    },
+    {
+     "de": "« Stein » se prononce…",
+     "answer": "« chtaïn »",
+     "options": [
+      "« chtaïn »",
+      "« staïn »",
+      "« stine »"
+     ],
+     "why": "st en début de mot = « cht »."
+    },
+    {
+     "de": "« v » dans « Vogel » se prononce…",
+     "answer": "« f »",
+     "options": [
+      "« f »",
+      "« v »",
+      "« b »"
+     ]
+    }
+   ]
+  }
+ ]
+}

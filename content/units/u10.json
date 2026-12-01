@@ -16,40 +16,56 @@
      "de": "Zug",
      "art": "der",
      "fr": "le train",
-     "pl": "die Züge"
+     "pl": "die Züge",
+     "ex": "Der Zug hat Verspätung.",
+     "exfr": "Le train a du retard."
     },
     {
      "de": "Bahnhof",
      "art": "der",
      "fr": "la gare",
-     "pl": "die Bahnhöfe"
+     "pl": "die Bahnhöfe",
+     "ex": "Wir treffen uns am Bahnhof.",
+     "exfr": "On se retrouve à la gare."
     },
     {
      "de": "Gleis",
      "art": "das",
-     "fr": "la voie"
+     "fr": "la voie",
+     "ex": "Auf welchem Gleis fährt der Zug?",
+     "exfr": "De quelle voie part le train ?"
     },
     {
      "de": "Fahrkarte",
      "art": "die",
-     "fr": "le billet"
+     "fr": "le billet",
+     "ex": "Haben Sie eine Fahrkarte?",
+     "exfr": "Avez-vous un billet ?"
     },
     {
      "de": "Halbtax",
      "art": "das",
-     "fr": "l'abonnement demi-tarif"
+     "fr": "l'abonnement demi-tarif",
+     "ex": "Mit dem Halbtax ist es günstiger.",
+     "exfr": "Avec le demi-tarif, c'est moins cher."
     },
     {
      "de": "abfahren",
-     "fr": "partir"
+     "fr": "partir",
+     "ex": "Der Zug muss pünktlich abfahren.",
+     "exfr": "Le train doit partir à l'heure."
     },
     {
      "de": "ankommen",
-     "fr": "arriver"
+     "fr": "arriver",
+     "ex": "Wann möchten Sie ankommen?",
+     "exfr": "Quand souhaitez-vous arriver ?"
     },
     {
      "de": "umsteigen",
-     "fr": "changer (de train)"
+     "fr": "changer (de train)",
+     "ex": "Sie müssen in Olten umsteigen.",
+     "exfr": "Vous devez changer à Olten."
     }
    ],
    "sentences": [
@@ -69,6 +85,51 @@
      "de": "Wann kommt der Zug an?",
      "fr": "Quand le train arrive-t-il ?"
     }
+   ],
+   "drills": [
+    {
+     "de": "Der Zug fährt um neun Uhr ___.",
+     "answer": "ab",
+     "options": [
+      "ab",
+      "an",
+      "um"
+     ],
+     "fr": "Le train part à neuf heures.",
+     "why": "abfahren : ab à la fin."
+    },
+    {
+     "de": "Wir ___ in Bern um.",
+     "answer": "steigen",
+     "options": [
+      "steigen",
+      "steigt",
+      "umsteigen"
+     ],
+     "fr": "Nous changeons à Berne.",
+     "why": "umsteigen : wir steigen … um"
+    },
+    {
+     "de": "Ich fahre ___ Zürich.",
+     "answer": "nach",
+     "options": [
+      "nach",
+      "in",
+      "zu"
+     ],
+     "fr": "Je vais à Zurich.",
+     "why": "Ville : nach."
+    },
+    {
+     "de": "Wann ___ der Zug an?",
+     "answer": "kommt",
+     "options": [
+      "kommt",
+      "kommen",
+      "ankommt"
+     ],
+     "fr": "Quand le train arrive-t-il ?"
+    }
    ]
   },
   {
@@ -81,37 +142,53 @@
    "words": [
     {
      "de": "links",
-     "fr": "à gauche"
+     "fr": "à gauche",
+     "ex": "Die Bank ist links.",
+     "exfr": "La banque est à gauche."
     },
     {
      "de": "rechts",
-     "fr": "à droite"
+     "fr": "à droite",
+     "ex": "Das Büro ist rechts.",
+     "exfr": "Le bureau est à droite."
     },
     {
      "de": "geradeaus",
-     "fr": "tout droit"
+     "fr": "tout droit",
+     "ex": "Immer geradeaus!",
+     "exfr": "Toujours tout droit !"
     },
     {
      "de": "Straße",
      "art": "die",
-     "fr": "la rue"
+     "fr": "la rue",
+     "ex": "Die Straße ist lang.",
+     "exfr": "La rue est longue."
     },
     {
      "de": "Ecke",
      "art": "die",
-     "fr": "le coin"
+     "fr": "le coin",
+     "ex": "Das Café ist gleich um die Ecke.",
+     "exfr": "Le café est juste au coin de la rue."
     },
     {
      "de": "weit",
-     "fr": "loin"
+     "fr": "loin",
+     "ex": "Der Bahnhof ist nicht weit.",
+     "exfr": "La gare n'est pas loin."
     },
     {
      "de": "in der Nähe",
-     "fr": "à proximité"
+     "fr": "à proximité",
+     "ex": "Wohnst du in der Nähe?",
+     "exfr": "Tu habites près d'ici ?"
     },
     {
      "de": "wo",
-     "fr": "où"
+     "fr": "où",
+     "ex": "Wo ist die Toilette?",
+     "exfr": "Où sont les toilettes ?"
     }
    ],
    "sentences": [
@@ -131,6 +208,50 @@
      "de": "Die Bank ist an der Ecke.",
      "fr": "La banque est au coin."
     }
+   ],
+   "drills": [
+    {
+     "de": "___ Sie geradeaus!",
+     "answer": "Gehen",
+     "options": [
+      "Gehen",
+      "Geht",
+      "Gehst"
+     ],
+     "fr": "Allez tout droit !",
+     "why": "Impératif poli : verbe + Sie."
+    },
+    {
+     "de": "___ ist der Bahnhof?",
+     "answer": "Wo",
+     "options": [
+      "Wo",
+      "Woher",
+      "Wie"
+     ],
+     "fr": "Où est la gare ?"
+    },
+    {
+     "de": "Die Bank ist ___ der Ecke.",
+     "answer": "an",
+     "options": [
+      "an",
+      "in",
+      "um"
+     ],
+     "fr": "La banque est au coin."
+    },
+    {
+     "de": "___",
+     "answer": "Ist das weit?",
+     "options": [
+      "Ist das weit?",
+      "Das ist weit?",
+      "Weit ist das?"
+     ],
+     "fr": "Est-ce loin ?",
+     "why": "Question fermée : verbe en tête."
+    }
    ]
   },
   {
@@ -145,41 +266,57 @@
      "de": "Bank",
      "art": "die",
      "fr": "la banque",
-     "pl": "die Banken"
+     "pl": "die Banken",
+     "ex": "Die Bank ist bis 17 Uhr offen.",
+     "exfr": "La banque est ouverte jusqu'à 17 h."
     },
     {
      "de": "Post",
      "art": "die",
-     "fr": "la poste"
+     "fr": "la poste",
+     "ex": "Die Post ist neben dem Bahnhof.",
+     "exfr": "La poste est à côté de la gare."
     },
     {
      "de": "Supermarkt",
      "art": "der",
-     "fr": "le supermarché"
+     "fr": "le supermarché",
+     "ex": "Der Supermarkt ist am Sonntag zu.",
+     "exfr": "Le supermarché est fermé le dimanche."
     },
     {
      "de": "Apotheke",
      "art": "die",
-     "fr": "la pharmacie"
+     "fr": "la pharmacie",
+     "ex": "Die Apotheke ist gleich hier.",
+     "exfr": "La pharmacie est juste ici."
     },
     {
      "de": "Hotel",
      "art": "das",
-     "fr": "l'hôtel"
+     "fr": "l'hôtel",
+     "ex": "Das Hotel ist in der Nähe.",
+     "exfr": "L'hôtel est à proximité."
     },
     {
      "de": "Flughafen",
      "art": "der",
-     "fr": "l'aéroport"
+     "fr": "l'aéroport",
+     "ex": "Der Flughafen Zürich ist groß.",
+     "exfr": "L'aéroport de Zurich est grand."
     },
     {
      "de": "Haltestelle",
      "art": "die",
-     "fr": "l'arrêt (bus, tram)"
+     "fr": "l'arrêt (bus, tram)",
+     "ex": "Wo ist die nächste Haltestelle?",
+     "exfr": "Où est l'arrêt le plus proche ?"
     },
     {
      "de": "es gibt",
-     "fr": "il y a"
+     "fr": "il y a",
+     "ex": "Hier gibt es ein gutes Restaurant.",
+     "exfr": "Il y a un bon restaurant ici."
     }
    ],
    "sentences": [
@@ -198,6 +335,48 @@
     {
      "de": "Die Haltestelle ist in der Nähe.",
      "fr": "L'arrêt est à proximité."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich gehe ___ Post.",
+     "answer": "zur",
+     "options": [
+      "zur",
+      "zum"
+     ],
+     "fr": "Je vais à la poste.",
+     "why": "die Post → zur"
+    },
+    {
+     "de": "Der Bus fährt ___ Bahnhof.",
+     "answer": "zum",
+     "options": [
+      "zum",
+      "zur"
+     ],
+     "fr": "Le bus va à la gare.",
+     "why": "der Bahnhof → zum"
+    },
+    {
+     "de": "Ich gehe ___ Apotheke.",
+     "answer": "zur",
+     "options": [
+      "zur",
+      "zum"
+     ],
+     "fr": "Je vais à la pharmacie.",
+     "why": "die Apotheke → zur"
+    },
+    {
+     "de": "Wir fahren ___ Hotel.",
+     "answer": "zum",
+     "options": [
+      "zum",
+      "zur"
+     ],
+     "fr": "Nous allons à l'hôtel.",
+     "why": "das Hotel → zum"
     }
    ]
   }

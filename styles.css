@@ -224,3 +224,12 @@ textarea.code{width:100%;height:96px;font-family:ui-monospace,Menlo,monospace;fo
 @keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
 
 @media (min-width:600px){ .main{padding-top:28px} }
+
+/* grammaire et contexte */
+.gap-sent{font-size:23px;font-weight:600;line-height:1.5;letter-spacing:-.3px;margin:8px 0 6px}
+.gap{display:inline-block;min-width:70px;border-bottom:2px solid var(--ink);padding:0 4px;text-align:center;color:var(--ink2)}
+.gap.on{color:var(--der);border-color:var(--der)}
+.gap-fr{margin:0 0 22px;font-size:15px}
+.opts.sentences .opt{font-size:16px}
+.ctx{font-size:16px;color:var(--ink2);border-left:2px solid var(--line);padding:2px 0 2px 12px;margin:-8px 0 16px}
+button.exs{display:block;width:100%;background:none;border:0;border-left:2px solid var(--line);border-radius:0;margin-top:18px}

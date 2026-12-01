@@ -16,43 +16,59 @@
      "de": "Konto",
      "art": "das",
      "fr": "le compte",
-     "pl": "die Konten"
+     "pl": "die Konten",
+     "ex": "Mein Konto ist bei der UBS.",
+     "exfr": "Mon compte est à l'UBS."
     },
     {
      "de": "Karte",
      "art": "die",
      "fr": "la carte",
-     "pl": "die Karten"
+     "pl": "die Karten",
+     "ex": "Die Karte funktioniert nicht.",
+     "exfr": "La carte ne fonctionne pas."
     },
     {
      "de": "Kunde",
      "art": "der",
      "fr": "le client",
-     "pl": "die Kunden"
+     "pl": "die Kunden",
+     "ex": "Der Kunde ist zufrieden.",
+     "exfr": "Le client est satisfait."
     },
     {
      "de": "Kundin",
      "art": "die",
-     "fr": "la cliente"
+     "fr": "la cliente",
+     "ex": "Die Kundin hat eine Frage.",
+     "exfr": "La cliente a une question."
     },
     {
      "de": "überweisen",
-     "fr": "virer (de l'argent)"
+     "fr": "virer (de l'argent)",
+     "ex": "Ich muss die Miete überweisen.",
+     "exfr": "Je dois virer le loyer."
     },
     {
      "de": "sparen",
-     "fr": "épargner"
+     "fr": "épargner",
+     "ex": "Wir sparen für eine Wohnung.",
+     "exfr": "Nous épargnons pour un appartement."
     },
     {
      "de": "Zinsen",
      "art": "die",
      "fr": "les intérêts",
      "plonly": true,
-     "note": "toujours au pluriel"
+     "note": "toujours au pluriel",
+     "ex": "Die Zinsen steigen.",
+     "exfr": "Les taux d'intérêt montent."
     },
     {
      "de": "eröffnen",
-     "fr": "ouvrir (un compte)"
+     "fr": "ouvrir (un compte)",
+     "ex": "Wir möchten ein neues Büro eröffnen.",
+     "exfr": "Nous voulons ouvrir un nouveau bureau."
     }
    ],
    "sentences": [
@@ -72,6 +88,49 @@
      "de": "Ich spare jeden Monat.",
      "fr": "J'épargne chaque mois."
     }
+   ],
+   "drills": [
+    {
+     "de": "Ich möchte ein Konto ___.",
+     "answer": "eröffnen",
+     "options": [
+      "eröffnen",
+      "eröffne",
+      "eröffnet"
+     ],
+     "fr": "Je voudrais ouvrir un compte.",
+     "why": "möchten + infinitif à la fin."
+    },
+    {
+     "de": "Der Kunde ___ Geld.",
+     "answer": "überweist",
+     "options": [
+      "überweist",
+      "überweisen",
+      "überweise"
+     ],
+     "fr": "Le client vire de l'argent."
+    },
+    {
+     "de": "Wir ___ jeden Monat.",
+     "answer": "sparen",
+     "options": [
+      "sparen",
+      "spart",
+      "spare"
+     ],
+     "fr": "Nous épargnons chaque mois."
+    },
+    {
+     "de": "Die Kundin ___ eine Frage.",
+     "answer": "hat",
+     "options": [
+      "hat",
+      "habt",
+      "haben"
+     ],
+     "fr": "La cliente a une question."
+    }
    ]
   },
   {
@@ -86,43 +145,59 @@
      "de": "Aktie",
      "art": "die",
      "fr": "l'action",
-     "pl": "die Aktien"
+     "pl": "die Aktien",
+     "ex": "Die Aktie ist teuer.",
+     "exfr": "L'action est chère."
     },
     {
      "de": "Börse",
      "art": "die",
-     "fr": "la Bourse"
+     "fr": "la Bourse",
+     "ex": "Die Börse ist heute ruhig.",
+     "exfr": "La Bourse est calme aujourd'hui."
     },
     {
      "de": "Kurs",
      "art": "der",
      "fr": "le cours",
-     "pl": "die Kurse"
+     "pl": "die Kurse",
+     "ex": "Der Kurs ist stabil.",
+     "exfr": "Le cours est stable."
     },
     {
      "de": "steigen",
-     "fr": "monter"
+     "fr": "monter",
+     "ex": "Die Preise steigen.",
+     "exfr": "Les prix augmentent."
     },
     {
      "de": "fallen",
-     "fr": "baisser"
+     "fr": "baisser",
+     "ex": "Die Zinsen können fallen.",
+     "exfr": "Les taux peuvent baisser."
     },
     {
      "de": "Rendite",
      "art": "die",
-     "fr": "le rendement"
+     "fr": "le rendement",
+     "ex": "Die Rendite liegt bei fünf Prozent.",
+     "exfr": "Le rendement est de cinq pour cent."
     },
     {
      "de": "Risiko",
      "art": "das",
      "fr": "le risque",
-     "pl": "die Risiken"
+     "pl": "die Risiken",
+     "ex": "Jede Anlage hat ein Risiko.",
+     "exfr": "Tout placement comporte un risque."
     },
     {
      "de": "Markt",
      "art": "der",
      "fr": "le marché",
-     "pl": "die Märkte"
+     "pl": "die Märkte",
+     "ex": "Der Markt ist nervös.",
+     "exfr": "Le marché est nerveux."
     }
    ],
    "sentences": [
@@ -142,6 +217,51 @@
      "de": "Die Rendite ist gut.",
      "fr": "Le rendement est bon."
     }
+   ],
+   "drills": [
+    {
+     "de": "Der Kurs ___.",
+     "answer": "fällt",
+     "options": [
+      "fällt",
+      "fallt",
+      "fallen"
+     ],
+     "fr": "Le cours baisse.",
+     "why": "a → ä : er fällt"
+    },
+    {
+     "de": "Die Aktien ___.",
+     "answer": "steigen",
+     "options": [
+      "steigen",
+      "steigt",
+      "steige"
+     ],
+     "fr": "Les actions montent.",
+     "why": "Pluriel → -en"
+    },
+    {
+     "de": "Die Rendite ___ bei drei Prozent.",
+     "answer": "liegt",
+     "options": [
+      "liegt",
+      "liegen",
+      "lieg"
+     ],
+     "fr": "Le rendement est de trois pour cent.",
+     "why": "liegen bei = se situer à (chiffres)."
+    },
+    {
+     "de": "___ Börse",
+     "answer": "die",
+     "options": [
+      "die",
+      "der",
+      "das"
+     ],
+     "fr": "la Bourse"
+    }
    ]
   },
   {
@@ -155,41 +275,57 @@
     {
      "de": "Vermögensverwaltung",
      "art": "die",
-     "fr": "la gestion de fortune"
+     "fr": "la gestion de fortune",
+     "ex": "Er arbeitet in der Vermögensverwaltung.",
+     "exfr": "Il travaille dans la gestion de fortune."
     },
     {
      "de": "Vermögensverwalter",
      "art": "der",
-     "fr": "le gérant de fortune"
+     "fr": "le gérant de fortune",
+     "ex": "Der Vermögensverwalter berät die Kunden.",
+     "exfr": "Le gérant de fortune conseille les clients."
     },
     {
      "de": "Portfolio",
      "art": "das",
-     "fr": "le portefeuille"
+     "fr": "le portefeuille",
+     "ex": "Das Portfolio hat viele Aktien.",
+     "exfr": "Le portefeuille contient beaucoup d'actions."
     },
     {
      "de": "anlegen",
-     "fr": "investir / placer"
+     "fr": "investir / placer",
+     "ex": "Wie möchten Sie Ihr Geld anlegen?",
+     "exfr": "Comment souhaitez-vous placer votre argent ?"
     },
     {
      "de": "Anlage",
      "art": "die",
      "fr": "le placement",
-     "pl": "die Anlagen"
+     "pl": "die Anlagen",
+     "ex": "Das ist eine sichere Anlage.",
+     "exfr": "C'est un placement sûr."
     },
     {
      "de": "Fonds",
      "art": "der",
-     "fr": "le fonds"
+     "fr": "le fonds",
+     "ex": "Der Fonds investiert in Europa.",
+     "exfr": "Le fonds investit en Europe."
     },
     {
      "de": "Beratung",
      "art": "die",
-     "fr": "le conseil"
+     "fr": "le conseil",
+     "ex": "Die Beratung ist kostenlos.",
+     "exfr": "Le conseil est gratuit."
     },
     {
      "de": "unabhängig",
-     "fr": "indépendant"
+     "fr": "indépendant",
+     "ex": "Wir sind unabhängig von den Banken.",
+     "exfr": "Nous sommes indépendants des banques."
     }
    ],
    "sentences": [
@@ -208,6 +344,52 @@
     {
      "de": "Die Beratung ist persönlich.",
      "fr": "Le conseil est personnalisé."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Der Kunde legt sein Geld ___.",
+     "answer": "an",
+     "options": [
+      "an",
+      "ab",
+      "auf"
+     ],
+     "fr": "Le client place son argent.",
+     "why": "anlegen : an à la fin."
+    },
+    {
+     "de": "Wie möchten Sie Ihr Geld ___?",
+     "answer": "anlegen",
+     "options": [
+      "anlegen",
+      "legen an",
+      "anlegt"
+     ],
+     "fr": "Comment souhaitez-vous placer votre argent ?",
+     "why": "Avec möchten, le verbe reste entier à la fin."
+    },
+    {
+     "de": "___ Vermögensverwaltung",
+     "answer": "die",
+     "options": [
+      "die",
+      "der",
+      "das"
+     ],
+     "fr": "la gestion de fortune",
+     "why": "Le dernier mot compte : die Verwaltung."
+    },
+    {
+     "de": "___ Fondsmanager",
+     "answer": "der",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "fr": "le gérant de fonds",
+     "why": "der Manager"
     }
    ]
   }

@@ -10,6 +10,8 @@
 | Équilibrer les quatre volets | Input (dialogues), output (construire, écrire, parler), apprentissage ciblé (grammaire, genres), fluidité (sprint 60 s). | Les « quatre volets » de Paul Nation (2007) : un cours équilibré donne du temps à chacun. |
 | Mots fréquents d'abord | Vocabulaire de base, puis vocabulaire du bureau et de la finance suisse. | Nation : un petit nombre de mots fréquents couvre une grande partie des textes ; on y ajoute le vocabulaire spécialisé utile. |
 | Entraîner l'oreille avec plusieurs voix | L'écoute alterne les voix allemandes de l'appareil ; exercices de paires minimales (ü/u, ö/o, ch/sch, voyelles longues/courtes). | Entraînement phonétique à haute variabilité (HVPT) : plusieurs locuteurs, retour immédiat ; méta-analyse d'Uchihara et al. (2025, 79 études). |
+| Apprendre les mots en contexte | Chaque mot a une phrase d'exemple, que l'app reprend en masquant le mot quand tu dois l'écrire. | La connaissance d'un mot ne se limite pas à sa traduction : forme, usage, collocations (Nation). |
+| Pratiquer la grammaire, pas seulement la lire | Chaque point de grammaire est suivi d'exercices à trous : QCM la première fois, à écrire quand tu refais la leçon ; ils reviennent ensuite dans les révisions. | Apprentissage centré sur la forme + récupération espacée : la règle est retrouvée, pas relue. |
 | Retour immédiat et expliqué | Correction après chaque réponse, avec la raison (article, majuscule, accent). | Les tests d'entraînement sont plus efficaces avec un retour sur l'erreur (Dunlosky et al.). |
 
 Références principales :

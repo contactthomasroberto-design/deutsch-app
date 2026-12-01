@@ -16,42 +16,58 @@
      "de": "Hemd",
      "art": "das",
      "fr": "la chemise",
-     "pl": "die Hemden"
+     "pl": "die Hemden",
+     "ex": "Das Hemd ist neu.",
+     "exfr": "La chemise est neuve."
     },
     {
      "de": "Hose",
      "art": "die",
-     "fr": "le pantalon"
+     "fr": "le pantalon",
+     "ex": "Die Hose passt gut.",
+     "exfr": "Le pantalon va bien."
     },
     {
      "de": "Anzug",
      "art": "der",
      "fr": "le costume",
-     "pl": "die Anzüge"
+     "pl": "die Anzüge",
+     "ex": "Für das Interview brauche ich einen Anzug.",
+     "exfr": "Pour l'entretien, j'ai besoin d'un costume."
     },
     {
      "de": "Schuhe",
      "art": "die",
      "fr": "les chaussures",
      "plonly": true,
-     "note": "toujours au pluriel"
+     "note": "toujours au pluriel",
+     "ex": "Die Schuhe sind bequem.",
+     "exfr": "Les chaussures sont confortables."
     },
     {
      "de": "Größe",
      "art": "die",
-     "fr": "la taille"
+     "fr": "la taille",
+     "ex": "Haben Sie das in Größe 40?",
+     "exfr": "Vous l'avez en taille 40 ?"
     },
     {
      "de": "anprobieren",
-     "fr": "essayer (un vêtement)"
+     "fr": "essayer (un vêtement)",
+     "ex": "Kann ich das anprobieren?",
+     "exfr": "Puis-je essayer ça ?"
     },
     {
      "de": "zu",
-     "fr": "trop"
+     "fr": "trop",
+     "ex": "Das ist zu teuer.",
+     "exfr": "C'est trop cher."
     },
     {
      "de": "suchen",
-     "fr": "chercher"
+     "fr": "chercher",
+     "ex": "Ich suche den Bahnhof.",
+     "exfr": "Je cherche la gare."
     }
    ],
    "sentences": [
@@ -71,6 +87,52 @@
      "de": "Welche Größe haben Sie?",
      "fr": "Quelle taille faites-vous ?"
     }
+   ],
+   "drills": [
+    {
+     "de": "Ich suche ___ Anzug.",
+     "answer": "einen",
+     "options": [
+      "einen",
+      "ein",
+      "eine"
+     ],
+     "fr": "Je cherche un costume.",
+     "why": "der Anzug → einen (accusatif)"
+    },
+    {
+     "de": "Ich kaufe ___ Hose.",
+     "answer": "die",
+     "options": [
+      "die",
+      "den",
+      "das"
+     ],
+     "fr": "J'achète le pantalon.",
+     "why": "Le féminin ne change pas."
+    },
+    {
+     "de": "Ich nehme ___ Hemd.",
+     "answer": "das",
+     "options": [
+      "das",
+      "den",
+      "die"
+     ],
+     "fr": "Je prends la chemise.",
+     "why": "Le neutre ne change pas."
+    },
+    {
+     "de": "Ich probiere ___ Anzug an.",
+     "answer": "den",
+     "options": [
+      "den",
+      "der",
+      "dem"
+     ],
+     "fr": "J'essaie le costume.",
+     "why": "der → den à l'accusatif."
+    }
    ]
   },
   {
@@ -83,37 +145,53 @@
    "words": [
     {
      "de": "schwarz",
-     "fr": "noir"
+     "fr": "noir",
+     "ex": "Der Kaffee ist schwarz.",
+     "exfr": "Le café est noir."
     },
     {
      "de": "weiß",
-     "fr": "blanc"
+     "fr": "blanc",
+     "ex": "Der Schnee ist weiß.",
+     "exfr": "La neige est blanche."
     },
     {
      "de": "blau",
-     "fr": "bleu"
+     "fr": "bleu",
+     "ex": "Der See ist blau.",
+     "exfr": "Le lac est bleu."
     },
     {
      "de": "rot",
-     "fr": "rouge"
+     "fr": "rouge",
+     "ex": "Die Ampel ist rot.",
+     "exfr": "Le feu est rouge."
     },
     {
      "de": "grün",
-     "fr": "vert"
+     "fr": "vert",
+     "ex": "Der Park ist grün.",
+     "exfr": "Le parc est vert."
     },
     {
      "de": "gelb",
-     "fr": "jaune"
+     "fr": "jaune",
+     "ex": "Die Postautos sind gelb.",
+     "exfr": "Les cars postaux sont jaunes."
     },
     {
      "de": "grau",
-     "fr": "gris"
+     "fr": "gris",
+     "ex": "Der Himmel ist grau.",
+     "exfr": "Le ciel est gris."
     },
     {
      "de": "Farbe",
      "art": "die",
      "fr": "la couleur",
-     "pl": "die Farben"
+     "pl": "die Farben",
+     "ex": "Blau ist meine Lieblingsfarbe.",
+     "exfr": "Le bleu est ma couleur préférée."
     }
    ],
    "sentences": [
@@ -133,6 +211,49 @@
      "de": "Welche Farbe magst du?",
      "fr": "Quelle couleur aimes-tu ?"
     }
+   ],
+   "drills": [
+    {
+     "de": "Der Schnee ist ___.",
+     "answer": "weiß",
+     "options": [
+      "weiß",
+      "schwarz",
+      "grün"
+     ],
+     "fr": "La neige est blanche."
+    },
+    {
+     "de": "Die Schweizer Fahne ist rot und ___.",
+     "answer": "weiß",
+     "options": [
+      "weiß",
+      "blau",
+      "gelb"
+     ],
+     "fr": "Le drapeau suisse est rouge et blanc."
+    },
+    {
+     "de": "Welche ___ hat das Auto?",
+     "answer": "Farbe",
+     "options": [
+      "Farbe",
+      "Größe",
+      "Zeit"
+     ],
+     "fr": "De quelle couleur est la voiture ?"
+    },
+    {
+     "de": "Das Hemd ist ___.",
+     "answer": "blau",
+     "options": [
+      "blau",
+      "blaue",
+      "blauen"
+     ],
+     "fr": "La chemise est bleue.",
+     "why": "Après sein : invariable."
+    }
    ]
   },
   {
@@ -145,35 +266,51 @@
    "words": [
     {
      "de": "mich",
-     "fr": "me / moi"
+     "fr": "me / moi",
+     "ex": "Kannst du mich hören?",
+     "exfr": "Tu m'entends ?"
     },
     {
      "de": "dich",
-     "fr": "te / toi"
+     "fr": "te / toi",
+     "ex": "Ich verstehe dich.",
+     "exfr": "Je te comprends."
     },
     {
      "de": "ihn",
-     "fr": "le (masc.)"
+     "fr": "le (masc.)",
+     "ex": "Kennst du ihn?",
+     "exfr": "Tu le connais ?"
     },
     {
      "de": "uns",
-     "fr": "nous"
+     "fr": "nous",
+     "ex": "Besuch uns mal!",
+     "exfr": "Viens nous voir !"
     },
     {
      "de": "euch",
-     "fr": "vous (pluriel familier)"
+     "fr": "vous (pluriel familier)",
+     "ex": "Ich rufe euch an.",
+     "exfr": "Je vous appelle."
     },
     {
      "de": "kennen",
-     "fr": "connaître"
+     "fr": "connaître",
+     "ex": "Ich kenne Zürich gut.",
+     "exfr": "Je connais bien Zurich."
     },
     {
      "de": "finden",
-     "fr": "trouver"
+     "fr": "trouver",
+     "ex": "Ich finde den Schlüssel nicht.",
+     "exfr": "Je ne trouve pas la clé."
     },
     {
      "de": "fragen",
-     "fr": "demander"
+     "fr": "demander",
+     "ex": "Darf ich etwas fragen?",
+     "exfr": "Puis-je poser une question ?"
     }
    ],
    "sentences": [
@@ -192,6 +329,52 @@
     {
      "de": "Kennst du sie?",
      "fr": "Tu la connais ?"
+    }
+   ],
+   "drills": [
+    {
+     "de": "Der Chef? Ich kenne ___ gut.",
+     "answer": "ihn",
+     "options": [
+      "ihn",
+      "er",
+      "ihm"
+     ],
+     "fr": "Le chef ? Je le connais bien.",
+     "why": "er → ihn à l'accusatif."
+    },
+    {
+     "de": "Lea? Ich finde ___ nett.",
+     "answer": "sie",
+     "options": [
+      "sie",
+      "ihn",
+      "ihr"
+     ],
+     "fr": "Lea ? Je la trouve sympa.",
+     "why": "sie ne change pas."
+    },
+    {
+     "de": "Rufst du ___ morgen an?",
+     "answer": "mich",
+     "options": [
+      "mich",
+      "mir",
+      "ich"
+     ],
+     "fr": "Tu m'appelles demain ?",
+     "why": "ich → mich"
+    },
+    {
+     "de": "Ich sehe ___ morgen.",
+     "answer": "dich",
+     "options": [
+      "dich",
+      "du",
+      "dir"
+     ],
+     "fr": "Je te vois demain.",
+     "why": "du → dich"
     }
    ]
   }

@@ -15,47 +15,63 @@
     {
      "de": "Familie",
      "art": "die",
-     "fr": "la famille"
+     "fr": "la famille",
+     "ex": "Meine Familie wohnt in Frankreich.",
+     "exfr": "Ma famille habite en France."
     },
     {
      "de": "Mutter",
      "art": "die",
      "fr": "la mère",
-     "pl": "die Mütter"
+     "pl": "die Mütter",
+     "ex": "Meine Mutter ist Lehrerin.",
+     "exfr": "Ma mère est enseignante."
     },
     {
      "de": "Vater",
      "art": "der",
      "fr": "le père",
-     "pl": "die Väter"
+     "pl": "die Väter",
+     "ex": "Mein Vater kocht gern.",
+     "exfr": "Mon père aime cuisiner."
     },
     {
      "de": "Bruder",
      "art": "der",
      "fr": "le frère",
-     "pl": "die Brüder"
+     "pl": "die Brüder",
+     "ex": "Mein Bruder ist jünger.",
+     "exfr": "Mon frère est plus jeune."
     },
     {
      "de": "Schwester",
      "art": "die",
-     "fr": "la sœur"
+     "fr": "la sœur",
+     "ex": "Hast du eine Schwester?",
+     "exfr": "As-tu une sœur ?"
     },
     {
      "de": "Eltern",
      "art": "die",
      "fr": "les parents",
      "plonly": true,
-     "note": "toujours au pluriel"
+     "note": "toujours au pluriel",
+     "ex": "Meine Eltern kommen am Samstag.",
+     "exfr": "Mes parents viennent samedi."
     },
     {
      "de": "Freundin",
      "art": "die",
-     "fr": "la copine / l'amie"
+     "fr": "la copine / l'amie",
+     "ex": "Seine Freundin wohnt in Bern.",
+     "exfr": "Sa copine habite à Berne."
     },
     {
      "de": "Freund",
      "art": "der",
-     "fr": "le copain / l'ami"
+     "fr": "le copain / l'ami",
+     "ex": "Er ist ein guter Freund.",
+     "exfr": "C'est un bon ami."
     }
    ],
    "sentences": [
@@ -84,6 +100,48 @@
      ],
      "hint": "u (« ou ») contre ü (« u ») : singulier et pluriel."
     }
+   ],
+   "drills": [
+    {
+     "de": "Das ist ___ Bruder.",
+     "answer": "mein",
+     "options": [
+      "mein",
+      "meine"
+     ],
+     "fr": "C'est mon frère.",
+     "why": "der Bruder → mein"
+    },
+    {
+     "de": "___ Schwester heißt Julia.",
+     "answer": "Meine",
+     "options": [
+      "Meine",
+      "Mein"
+     ],
+     "fr": "Ma sœur s'appelle Julia.",
+     "why": "die Schwester → meine"
+    },
+    {
+     "de": "Wo wohnen ___ Eltern?",
+     "answer": "deine",
+     "options": [
+      "deine",
+      "dein"
+     ],
+     "fr": "Où habitent tes parents ?",
+     "why": "Pluriel → deine"
+    },
+    {
+     "de": "Ist das ___ Vater?",
+     "answer": "dein",
+     "options": [
+      "dein",
+      "deine"
+     ],
+     "fr": "C'est ton père ?",
+     "why": "der Vater → dein"
+    }
    ]
   },
   {
@@ -96,35 +154,51 @@
    "words": [
     {
      "de": "alt",
-     "fr": "vieux / âgé"
+     "fr": "vieux / âgé",
+     "ex": "Das Haus ist sehr alt.",
+     "exfr": "La maison est très vieille."
     },
     {
      "de": "jung",
-     "fr": "jeune"
+     "fr": "jeune",
+     "ex": "Das Team ist jung.",
+     "exfr": "L'équipe est jeune."
     },
     {
      "de": "nett",
-     "fr": "gentil / sympa"
+     "fr": "gentil / sympa",
+     "ex": "Die Nachbarn sind nett.",
+     "exfr": "Les voisins sont sympas."
     },
     {
      "de": "lustig",
-     "fr": "drôle"
+     "fr": "drôle",
+     "ex": "Der Film ist lustig.",
+     "exfr": "Le film est drôle."
     },
     {
      "de": "ruhig",
-     "fr": "calme"
+     "fr": "calme",
+     "ex": "Hier ist es ruhig.",
+     "exfr": "C'est calme ici."
     },
     {
      "de": "fleißig",
-     "fr": "travailleur"
+     "fr": "travailleur",
+     "ex": "Sie ist sehr fleißig.",
+     "exfr": "Elle est très travailleuse."
     },
     {
      "de": "müde",
-     "fr": "fatigué"
+     "fr": "fatigué",
+     "ex": "Ich bin heute müde.",
+     "exfr": "Je suis fatigué aujourd'hui."
     },
     {
      "de": "glücklich",
-     "fr": "heureux"
+     "fr": "heureux",
+     "ex": "Wir sind sehr glücklich.",
+     "exfr": "Nous sommes très heureux."
     }
    ],
    "sentences": [
@@ -144,6 +218,51 @@
      "de": "Wie alt bist du?",
      "fr": "Quel âge as-tu ?"
     }
+   ],
+   "drills": [
+    {
+     "de": "Meine Mutter ist ___.",
+     "answer": "nett",
+     "options": [
+      "nett",
+      "nette",
+      "netter"
+     ],
+     "fr": "Ma mère est gentille.",
+     "why": "Après sein, l'adjectif ne s'accorde pas."
+    },
+    {
+     "de": "Die Kollegen sind ___.",
+     "answer": "lustig",
+     "options": [
+      "lustig",
+      "lustige",
+      "lustigen"
+     ],
+     "fr": "Les collègues sont drôles.",
+     "why": "Invariable après sein, même au pluriel."
+    },
+    {
+     "de": "Wie ___ bist du?",
+     "answer": "alt",
+     "options": [
+      "alt",
+      "jung",
+      "groß"
+     ],
+     "fr": "Quel âge as-tu ?",
+     "why": "Littéralement : « combien vieux es-tu ? »"
+    },
+    {
+     "de": "Ich bin ___. Ich gehe schlafen.",
+     "answer": "müde",
+     "options": [
+      "müde",
+      "glücklich",
+      "fleißig"
+     ],
+     "fr": "Je suis fatigué. Je vais dormir."
+    }
    ]
   },
   {
@@ -157,39 +276,55 @@
     {
      "de": "Hobby",
      "art": "das",
-     "fr": "le loisir"
+     "fr": "le loisir",
+     "ex": "Mein Hobby ist Kochen.",
+     "exfr": "Mon loisir, c'est la cuisine."
     },
     {
      "de": "Sport",
      "art": "der",
-     "fr": "le sport"
+     "fr": "le sport",
+     "ex": "Sport ist gesund.",
+     "exfr": "Le sport, c'est bon pour la santé."
     },
     {
      "de": "Fußball",
      "art": "der",
-     "fr": "le football"
+     "fr": "le football",
+     "ex": "Fußball ist in der Schweiz beliebt.",
+     "exfr": "Le football est populaire en Suisse."
     },
     {
      "de": "schwimmen",
-     "fr": "nager"
+     "fr": "nager",
+     "ex": "Im Sommer schwimme ich im See.",
+     "exfr": "En été, je nage dans le lac."
     },
     {
      "de": "kochen",
-     "fr": "cuisiner"
+     "fr": "cuisiner",
+     "ex": "Wer kocht heute?",
+     "exfr": "Qui cuisine aujourd'hui ?"
     },
     {
      "de": "reisen",
-     "fr": "voyager"
+     "fr": "voyager",
+     "ex": "Ich reise gern nach Italien.",
+     "exfr": "J'aime voyager en Italie."
     },
     {
      "de": "Wochenende",
      "art": "das",
-     "fr": "le week-end"
+     "fr": "le week-end",
+     "ex": "Schönes Wochenende!",
+     "exfr": "Bon week-end !"
     },
     {
      "de": "Musik",
      "art": "die",
-     "fr": "la musique"
+     "fr": "la musique",
+     "ex": "Ich höre gern Musik.",
+     "exfr": "J'aime écouter de la musique."
     }
    ],
    "sentences": [
@@ -208,6 +343,50 @@
     {
      "de": "Was machst du am Wochenende?",
      "fr": "Que fais-tu le week-end ?"
+    }
+   ],
+   "drills": [
+    {
+     "de": "___",
+     "answer": "Am Samstag spiele ich Fußball.",
+     "options": [
+      "Am Samstag spiele ich Fußball.",
+      "Am Samstag ich spiele Fußball.",
+      "Am Samstag Fußball ich spiele."
+     ],
+     "fr": "Le samedi, je joue au foot.",
+     "why": "Le verbe reste en 2e position, le sujet passe derrière."
+    },
+    {
+     "de": "Heute ___ ich nicht.",
+     "answer": "arbeite",
+     "options": [
+      "arbeite",
+      "arbeitet",
+      "arbeiten"
+     ],
+     "fr": "Aujourd'hui, je ne travaille pas."
+    },
+    {
+     "de": "Im Sommer ___ wir oft.",
+     "answer": "schwimmen",
+     "options": [
+      "schwimmen",
+      "schwimmt",
+      "schwimme"
+     ],
+     "fr": "En été, nous nageons souvent."
+    },
+    {
+     "de": "___",
+     "answer": "Am Abend koche ich gern.",
+     "options": [
+      "Am Abend koche ich gern.",
+      "Am Abend ich koche gern.",
+      "Ich am Abend koche gern."
+     ],
+     "fr": "Le soir, j'aime cuisiner.",
+     "why": "Verbe en 2e position."
     }
    ]
   }

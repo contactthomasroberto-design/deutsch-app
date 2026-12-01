@@ -14,35 +14,51 @@
    "words": [
     {
      "de": "arbeiten",
-     "fr": "travailler"
+     "fr": "travailler",
+     "ex": "Ich arbeite in Genf.",
+     "exfr": "Je travaille à Genève."
     },
     {
      "de": "lernen",
-     "fr": "apprendre"
+     "fr": "apprendre",
+     "ex": "Wir lernen zusammen.",
+     "exfr": "Nous apprenons ensemble."
     },
     {
      "de": "machen",
-     "fr": "faire"
+     "fr": "faire",
+     "ex": "Was machst du?",
+     "exfr": "Que fais-tu ?"
     },
     {
      "de": "spielen",
-     "fr": "jouer"
+     "fr": "jouer",
+     "ex": "Spielst du Tennis?",
+     "exfr": "Tu joues au tennis ?"
     },
     {
      "de": "kaufen",
-     "fr": "acheter"
+     "fr": "acheter",
+     "ex": "Ich kaufe ein Brot.",
+     "exfr": "J'achète un pain."
     },
     {
      "de": "brauchen",
-     "fr": "avoir besoin de"
+     "fr": "avoir besoin de",
+     "ex": "Brauchst du Hilfe?",
+     "exfr": "As-tu besoin d'aide ?"
     },
     {
      "de": "Deutsch",
-     "fr": "l'allemand (langue)"
+     "fr": "l'allemand (langue)",
+     "ex": "Deutsch ist nicht so schwer.",
+     "exfr": "L'allemand n'est pas si difficile."
     },
     {
      "de": "heute",
-     "fr": "aujourd'hui"
+     "fr": "aujourd'hui",
+     "ex": "Heute arbeite ich zu Hause.",
+     "exfr": "Aujourd'hui, je travaille à la maison."
     }
    ],
    "sentences": [
@@ -62,6 +78,52 @@
      "de": "Wir brauchen einen Computer.",
      "fr": "Nous avons besoin d'un ordinateur."
     }
+   ],
+   "drills": [
+    {
+     "de": "Du ___ Deutsch.",
+     "answer": "lernst",
+     "options": [
+      "lernst",
+      "lernt",
+      "lerne"
+     ],
+     "fr": "Tu apprends l'allemand.",
+     "why": "du → -st"
+    },
+    {
+     "de": "Sie ___ in Zürich.",
+     "answer": "arbeitet",
+     "options": [
+      "arbeitet",
+      "arbeitt",
+      "arbeiten"
+     ],
+     "fr": "Elle travaille à Zurich.",
+     "why": "Radical en -t : on ajoute un e → arbeitet."
+    },
+    {
+     "de": "Wir ___ einen Drucker.",
+     "answer": "brauchen",
+     "options": [
+      "brauchen",
+      "braucht",
+      "brauche"
+     ],
+     "fr": "Nous avons besoin d'une imprimante.",
+     "why": "wir → -en"
+    },
+    {
+     "de": "Was ___ ihr heute?",
+     "answer": "macht",
+     "options": [
+      "macht",
+      "machen",
+      "machst"
+     ],
+     "fr": "Que faites-vous aujourd'hui ?",
+     "why": "ihr → -t"
+    }
    ]
   },
   {
@@ -74,41 +136,57 @@
    "words": [
     {
      "de": "haben",
-     "fr": "avoir"
+     "fr": "avoir",
+     "ex": "Wir haben ein Problem.",
+     "exfr": "Nous avons un problème."
     },
     {
      "de": "ich habe",
-     "fr": "j'ai"
+     "fr": "j'ai",
+     "ex": "Ich habe heute frei.",
+     "exfr": "Je suis libre aujourd'hui."
     },
     {
      "de": "du hast",
-     "fr": "tu as"
+     "fr": "tu as",
+     "ex": "Du hast recht.",
+     "exfr": "Tu as raison."
     },
     {
      "de": "er hat",
-     "fr": "il a"
+     "fr": "il a",
+     "ex": "Er hat zwei Kinder.",
+     "exfr": "Il a deux enfants."
     },
     {
      "de": "Zeit",
      "art": "die",
-     "fr": "le temps"
+     "fr": "le temps",
+     "ex": "Die Zeit vergeht schnell.",
+     "exfr": "Le temps passe vite."
     },
     {
      "de": "Frage",
      "art": "die",
      "fr": "la question",
-     "pl": "die Fragen"
+     "pl": "die Fragen",
+     "ex": "Gute Frage!",
+     "exfr": "Bonne question !"
     },
     {
      "de": "Termin",
      "art": "der",
      "fr": "le rendez-vous",
-     "pl": "die Termine"
+     "pl": "die Termine",
+     "ex": "Ich habe einen Termin beim Arzt.",
+     "exfr": "J'ai rendez-vous chez le médecin."
     },
     {
      "de": "Idee",
      "art": "die",
-     "fr": "l'idée"
+     "fr": "l'idée",
+     "ex": "Hast du eine Idee?",
+     "exfr": "As-tu une idée ?"
     }
    ],
    "sentences": [
@@ -128,6 +206,50 @@
      "de": "Das ist eine gute Idee!",
      "fr": "C'est une bonne idée !"
     }
+   ],
+   "drills": [
+    {
+     "de": "Ich ___ eine Frage.",
+     "answer": "habe",
+     "options": [
+      "habe",
+      "hast",
+      "hat"
+     ],
+     "fr": "J'ai une question."
+    },
+    {
+     "de": "Du ___ recht.",
+     "answer": "hast",
+     "options": [
+      "hast",
+      "habst",
+      "hat"
+     ],
+     "fr": "Tu as raison.",
+     "why": "haben est irrégulier : du hast."
+    },
+    {
+     "de": "Er ___ einen Termin.",
+     "answer": "hat",
+     "options": [
+      "hat",
+      "habt",
+      "hast"
+     ],
+     "fr": "Il a un rendez-vous.",
+     "why": "haben est irrégulier : er hat."
+    },
+    {
+     "de": "Ihr ___ Zeit.",
+     "answer": "habt",
+     "options": [
+      "habt",
+      "haben",
+      "hast"
+     ],
+     "fr": "Vous avez le temps. (vous pluriel)"
+    }
    ]
   },
   {
@@ -140,36 +262,52 @@
    "words": [
     {
      "de": "sprechen",
-     "fr": "parler"
+     "fr": "parler",
+     "ex": "Wir sprechen Französisch.",
+     "exfr": "Nous parlons français."
     },
     {
      "de": "sehen",
-     "fr": "voir"
+     "fr": "voir",
+     "ex": "Siehst du das?",
+     "exfr": "Tu vois ça ?"
     },
     {
      "de": "lesen",
-     "fr": "lire"
+     "fr": "lire",
+     "ex": "Ich lese gern.",
+     "exfr": "J'aime lire."
     },
     {
      "de": "fahren",
-     "fr": "aller (en véhicule)"
+     "fr": "aller (en véhicule)",
+     "ex": "Wir fahren mit dem Zug.",
+     "exfr": "Nous y allons en train."
     },
     {
      "de": "nehmen",
-     "fr": "prendre"
+     "fr": "prendre",
+     "ex": "Ich nehme den Bus.",
+     "exfr": "Je prends le bus."
     },
     {
      "de": "schlafen",
-     "fr": "dormir"
+     "fr": "dormir",
+     "ex": "Das Baby schläft.",
+     "exfr": "Le bébé dort."
     },
     {
      "de": "oft",
-     "fr": "souvent"
+     "fr": "souvent",
+     "ex": "Ich bin oft in Zürich.",
+     "exfr": "Je suis souvent à Zurich."
     },
     {
      "de": "Zeitung",
      "art": "die",
-     "fr": "le journal"
+     "fr": "le journal",
+     "ex": "Die Zeitung liegt auf dem Tisch.",
+     "exfr": "Le journal est sur la table."
     }
    ],
    "sentences": [
@@ -197,6 +335,63 @@
       "Staat"
      ],
      "hint": "a court (Stadt, la ville) contre a long (Staat, l'État)."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Er ___ Deutsch.",
+     "answer": "spricht",
+     "options": [
+      "spricht",
+      "sprecht",
+      "sprechst"
+     ],
+     "fr": "Il parle allemand.",
+     "why": "e → i : er spricht"
+    },
+    {
+     "de": "Du ___ den Zug.",
+     "answer": "nimmst",
+     "options": [
+      "nimmst",
+      "nehmst",
+      "nimmt"
+     ],
+     "fr": "Tu prends le train.",
+     "why": "nehmen : du nimmst"
+    },
+    {
+     "de": "Sie ___ die Zeitung.",
+     "answer": "liest",
+     "options": [
+      "liest",
+      "lest",
+      "lese"
+     ],
+     "fr": "Elle lit le journal.",
+     "why": "e → ie : sie liest"
+    },
+    {
+     "de": "Er ___ nach Bern.",
+     "answer": "fährt",
+     "options": [
+      "fährt",
+      "fahrt",
+      "fahre"
+     ],
+     "fr": "Il va à Berne (en train/voiture).",
+     "why": "a → ä : er fährt"
+    },
+    {
+     "de": "Wir ___ oft nach Basel.",
+     "answer": "fahren",
+     "options": [
+      "fahren",
+      "fährt",
+      "fährst"
+     ],
+     "fr": "Nous allons souvent à Bâle.",
+     "why": "Pas de changement à wir."
     }
    ]
   }

@@ -14,37 +14,53 @@
    "words": [
     {
      "de": "ich",
-     "fr": "je"
+     "fr": "je",
+     "ex": "Ich bin Thomas.",
+     "exfr": "Je suis Thomas."
     },
     {
      "de": "du",
-     "fr": "tu"
+     "fr": "tu",
+     "ex": "Bist du Lea?",
+     "exfr": "Tu es Lea ?"
     },
     {
      "de": "Sie",
-     "fr": "vous (politesse)"
+     "fr": "vous (politesse)",
+     "ex": "Sind Sie Frau Keller?",
+     "exfr": "Êtes-vous Madame Keller ?"
     },
     {
      "de": "heißen",
-     "fr": "s'appeler"
+     "fr": "s'appeler",
+     "ex": "Die Kollegin heißt Lea.",
+     "exfr": "La collègue s'appelle Lea."
     },
     {
      "de": "Ich heiße",
-     "fr": "Je m'appelle"
+     "fr": "Je m'appelle",
+     "ex": "Ich heiße Anna, und du?",
+     "exfr": "Je m'appelle Anna, et toi ?"
     },
     {
      "de": "Wie heißt du?",
-     "fr": "Comment tu t'appelles ?"
+     "fr": "Comment tu t'appelles ?",
+     "ex": "Hallo! Wie heißt du?",
+     "exfr": "Salut ! Comment tu t'appelles ?"
     },
     {
      "de": "Name",
      "art": "der",
      "fr": "le nom",
-     "pl": "die Namen"
+     "pl": "die Namen",
+     "ex": "Wie ist Ihr Name?",
+     "exfr": "Quel est votre nom ?"
     },
     {
      "de": "Freut mich!",
-     "fr": "Enchanté !"
+     "fr": "Enchanté !",
+     "ex": "Ich bin Marco. – Freut mich!",
+     "exfr": "Je suis Marco. – Enchanté !"
     }
    ],
    "sentences": [
@@ -73,6 +89,52 @@
      ],
      "hint": "ch (après i, e) : souffle léger comme un chat qui crache ; sch = « ch » français."
     }
+   ],
+   "drills": [
+    {
+     "de": "Ich ___ Thomas.",
+     "answer": "heiße",
+     "options": [
+      "heiße",
+      "heißt",
+      "heißen"
+     ],
+     "fr": "Je m'appelle Thomas.",
+     "why": "ich → -e"
+    },
+    {
+     "de": "Wie ___ du?",
+     "answer": "heißt",
+     "options": [
+      "heißt",
+      "heiße",
+      "heißen"
+     ],
+     "fr": "Comment tu t'appelles ?",
+     "why": "du → -st, mais heiß- finit déjà par ß : heißt."
+    },
+    {
+     "de": "Wie ___ Sie?",
+     "answer": "heißen",
+     "options": [
+      "heißen",
+      "heißt",
+      "heiße"
+     ],
+     "fr": "Comment vous appelez-vous ?",
+     "why": "Sie → -en"
+    },
+    {
+     "de": "Mein Kollege ___ Marco.",
+     "answer": "heißt",
+     "options": [
+      "heißt",
+      "heiße",
+      "heißen"
+     ],
+     "fr": "Mon collègue s'appelle Marco.",
+     "why": "er/sie → -t"
+    }
    ]
   },
   {
@@ -85,38 +147,54 @@
    "words": [
     {
      "de": "kommen",
-     "fr": "venir"
+     "fr": "venir",
+     "ex": "Ich komme aus Lyon.",
+     "exfr": "Je viens de Lyon."
     },
     {
      "de": "aus",
-     "fr": "de (provenance)"
+     "fr": "de (provenance)",
+     "ex": "Lea kommt aus Bern.",
+     "exfr": "Lea vient de Berne."
     },
     {
      "de": "Frankreich",
-     "fr": "la France"
+     "fr": "la France",
+     "ex": "Frankreich ist schön.",
+     "exfr": "La France est belle."
     },
     {
      "de": "Schweiz",
      "art": "die",
-     "fr": "la Suisse"
+     "fr": "la Suisse",
+     "ex": "Ich arbeite in der Schweiz.",
+     "exfr": "Je travaille en Suisse."
     },
     {
      "de": "Deutschland",
-     "fr": "l'Allemagne"
+     "fr": "l'Allemagne",
+     "ex": "Mein Chef kommt aus Deutschland.",
+     "exfr": "Mon chef vient d'Allemagne."
     },
     {
      "de": "wohnen",
-     "fr": "habiter"
+     "fr": "habiter",
+     "ex": "Wo wohnst du?",
+     "exfr": "Où habites-tu ?"
     },
     {
      "de": "woher",
-     "fr": "d'où"
+     "fr": "d'où",
+     "ex": "Woher kommst du?",
+     "exfr": "D'où viens-tu ?"
     },
     {
      "de": "Stadt",
      "art": "die",
      "fr": "la ville",
-     "pl": "die Städte"
+     "pl": "die Städte",
+     "ex": "Genf ist eine Stadt in der Schweiz.",
+     "exfr": "Genève est une ville de Suisse."
     }
    ],
    "sentences": [
@@ -140,6 +218,52 @@
      "de": "Zürich ist eine schöne Stadt.",
      "fr": "Zurich est une belle ville."
     }
+   ],
+   "drills": [
+    {
+     "de": "Ich wohne ___ der Schweiz.",
+     "answer": "in",
+     "options": [
+      "in",
+      "aus",
+      "nach"
+     ],
+     "fr": "J'habite en Suisse.",
+     "why": "in = où l'on est."
+    },
+    {
+     "de": "Ich komme ___ Frankreich.",
+     "answer": "aus",
+     "options": [
+      "aus",
+      "in",
+      "nach"
+     ],
+     "fr": "Je viens de France.",
+     "why": "aus = provenance."
+    },
+    {
+     "de": "Woher ___ du?",
+     "answer": "kommst",
+     "options": [
+      "kommst",
+      "kommt",
+      "komme"
+     ],
+     "fr": "D'où viens-tu ?",
+     "why": "du → -st"
+    },
+    {
+     "de": "Er kommt aus ___ Schweiz.",
+     "answer": "der",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "fr": "Il vient de Suisse.",
+     "why": "die Schweiz devient der Schweiz après aus et in (le datif, vu en A2)."
+    }
    ]
   },
   {
@@ -152,41 +276,57 @@
    "words": [
     {
      "de": "sein",
-     "fr": "être"
+     "fr": "être",
+     "ex": "Es ist acht Uhr.",
+     "exfr": "Il est huit heures."
     },
     {
      "de": "ich bin",
-     "fr": "je suis"
+     "fr": "je suis",
+     "ex": "Ich bin aus Lausanne.",
+     "exfr": "Je suis de Lausanne."
     },
     {
      "de": "du bist",
-     "fr": "tu es"
+     "fr": "tu es",
+     "ex": "Du bist Student, oder?",
+     "exfr": "Tu es étudiant, non ?"
     },
     {
      "de": "er ist",
-     "fr": "il est"
+     "fr": "il est",
+     "ex": "Er ist mein Kollege.",
+     "exfr": "C'est mon collègue."
     },
     {
      "de": "wir sind",
-     "fr": "nous sommes"
+     "fr": "nous sommes",
+     "ex": "Wir sind ein Team.",
+     "exfr": "Nous sommes une équipe."
     },
     {
      "de": "Praktikant",
      "art": "der",
      "fr": "le stagiaire",
-     "pl": "die Praktikanten"
+     "pl": "die Praktikanten",
+     "ex": "Der Praktikant heißt Thomas.",
+     "exfr": "Le stagiaire s'appelle Thomas."
     },
     {
      "de": "Student",
      "art": "der",
      "fr": "l'étudiant",
-     "pl": "die Studenten"
+     "pl": "die Studenten",
+     "ex": "Der Student lernt Deutsch.",
+     "exfr": "L'étudiant apprend l'allemand."
     },
     {
      "de": "Kollege",
      "art": "der",
      "fr": "le collègue",
-     "pl": "die Kollegen"
+     "pl": "die Kollegen",
+     "ex": "Mein Kollege kommt aus Basel.",
+     "exfr": "Mon collègue vient de Bâle."
     }
    ],
    "sentences": [
@@ -205,6 +345,49 @@
     {
      "de": "Wir sind Kollegen.",
      "fr": "Nous sommes collègues."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich ___ Praktikant.",
+     "answer": "bin",
+     "options": [
+      "bin",
+      "bist",
+      "ist"
+     ],
+     "fr": "Je suis stagiaire."
+    },
+    {
+     "de": "Du ___ Student.",
+     "answer": "bist",
+     "options": [
+      "bist",
+      "bin",
+      "sind"
+     ],
+     "fr": "Tu es étudiant."
+    },
+    {
+     "de": "Wir ___ Kollegen.",
+     "answer": "sind",
+     "options": [
+      "sind",
+      "seid",
+      "ist"
+     ],
+     "fr": "Nous sommes collègues."
+    },
+    {
+     "de": "Ihr ___ in Zürich.",
+     "answer": "seid",
+     "options": [
+      "seid",
+      "sind",
+      "ist"
+     ],
+     "fr": "Vous êtes à Zurich. (vous pluriel)",
+     "why": "ihr → seid"
     }
    ]
   }

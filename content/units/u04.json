@@ -16,44 +16,60 @@
      "de": "Tisch",
      "art": "der",
      "fr": "la table",
-     "pl": "die Tische"
+     "pl": "die Tische",
+     "ex": "Der Laptop ist auf dem Tisch.",
+     "exfr": "L'ordinateur portable est sur la table."
     },
     {
      "de": "Stuhl",
      "art": "der",
      "fr": "la chaise",
-     "pl": "die Stühle"
+     "pl": "die Stühle",
+     "ex": "Der Stuhl ist bequem.",
+     "exfr": "La chaise est confortable."
     },
     {
      "de": "Computer",
      "art": "der",
-     "fr": "l'ordinateur"
+     "fr": "l'ordinateur",
+     "ex": "Mein Computer ist langsam.",
+     "exfr": "Mon ordinateur est lent."
     },
     {
      "de": "Lampe",
      "art": "die",
-     "fr": "la lampe"
+     "fr": "la lampe",
+     "ex": "Die Lampe ist kaputt.",
+     "exfr": "La lampe est cassée."
     },
     {
      "de": "Tasse",
      "art": "die",
-     "fr": "la tasse"
+     "fr": "la tasse",
+     "ex": "Eine Tasse Kaffee, bitte.",
+     "exfr": "Une tasse de café, s'il vous plaît."
     },
     {
      "de": "Buch",
      "art": "das",
      "fr": "le livre",
-     "pl": "die Bücher"
+     "pl": "die Bücher",
+     "ex": "Das Buch ist auf Deutsch.",
+     "exfr": "Le livre est en allemand."
     },
     {
      "de": "Handy",
      "art": "das",
-     "fr": "le portable"
+     "fr": "le portable",
+     "ex": "Mein Handy ist weg!",
+     "exfr": "Mon portable a disparu !"
     },
     {
      "de": "Büro",
      "art": "das",
-     "fr": "le bureau (pièce)"
+     "fr": "le bureau (pièce)",
+     "ex": "Das Büro ist im dritten Stock.",
+     "exfr": "Le bureau est au troisième étage."
     }
    ],
    "sentences": [
@@ -73,6 +89,52 @@
      "de": "Der Stuhl ist neu.",
      "fr": "La chaise est neuve."
     }
+   ],
+   "drills": [
+    {
+     "de": "___ Computer ist neu.",
+     "answer": "Der",
+     "options": [
+      "Der",
+      "Die",
+      "Das"
+     ],
+     "fr": "L'ordinateur est neuf.",
+     "why": "der Computer"
+    },
+    {
+     "de": "___ Tasse ist hier.",
+     "answer": "Die",
+     "options": [
+      "Die",
+      "Der",
+      "Das"
+     ],
+     "fr": "La tasse est ici.",
+     "why": "die Tasse"
+    },
+    {
+     "de": "___ Handy ist weg.",
+     "answer": "Das",
+     "options": [
+      "Das",
+      "Der",
+      "Die"
+     ],
+     "fr": "Le portable a disparu.",
+     "why": "das Handy"
+    },
+    {
+     "de": "___ Stuhl ist bequem.",
+     "answer": "Der",
+     "options": [
+      "Der",
+      "Die",
+      "Das"
+     ],
+     "fr": "La chaise est confortable.",
+     "why": "der Stuhl : masculin, alors que « chaise » est féminin en français."
+    }
    ]
   },
   {
@@ -85,42 +147,58 @@
    "words": [
     {
      "de": "ein",
-     "fr": "un (masc./neutre)"
+     "fr": "un (masc./neutre)",
+     "ex": "Das ist ein Problem.",
+     "exfr": "C'est un problème."
     },
     {
      "de": "eine",
-     "fr": "une (fém.)"
+     "fr": "une (fém.)",
+     "ex": "Ich habe eine Idee.",
+     "exfr": "J'ai une idée."
     },
     {
      "de": "Schlüssel",
      "art": "der",
-     "fr": "la clé"
+     "fr": "la clé",
+     "ex": "Der Schlüssel ist weg.",
+     "exfr": "La clé a disparu."
     },
     {
      "de": "Tür",
      "art": "die",
      "fr": "la porte",
-     "pl": "die Türen"
+     "pl": "die Türen",
+     "ex": "Die Tür ist zu.",
+     "exfr": "La porte est fermée."
     },
     {
      "de": "Fenster",
      "art": "das",
-     "fr": "la fenêtre"
+     "fr": "la fenêtre",
+     "ex": "Mach bitte das Fenster zu.",
+     "exfr": "Ferme la fenêtre, s'il te plaît."
     },
     {
      "de": "Drucker",
      "art": "der",
-     "fr": "l'imprimante"
+     "fr": "l'imprimante",
+     "ex": "Der Drucker funktioniert nicht.",
+     "exfr": "L'imprimante ne marche pas."
     },
     {
      "de": "Kollegin",
      "art": "die",
      "fr": "la collègue",
-     "pl": "die Kolleginnen"
+     "pl": "die Kolleginnen",
+     "ex": "Die Kollegin kommt aus Basel.",
+     "exfr": "La collègue vient de Bâle."
     },
     {
      "de": "offen",
-     "fr": "ouvert"
+     "fr": "ouvert",
+     "ex": "Ist das Büro am Samstag offen?",
+     "exfr": "Le bureau est-il ouvert le samedi ?"
     }
    ],
    "sentences": [
@@ -149,6 +227,48 @@
      ],
      "hint": "ü (lèvres arrondies) contre ie (lèvres étirées)."
     }
+   ],
+   "drills": [
+    {
+     "de": "Das ist ___ Drucker.",
+     "answer": "ein",
+     "options": [
+      "ein",
+      "eine"
+     ],
+     "fr": "C'est une imprimante.",
+     "why": "der Drucker → ein"
+    },
+    {
+     "de": "Das ist ___ Tür.",
+     "answer": "eine",
+     "options": [
+      "eine",
+      "ein"
+     ],
+     "fr": "C'est une porte.",
+     "why": "die Tür → eine"
+    },
+    {
+     "de": "Das ist ___ Fenster.",
+     "answer": "ein",
+     "options": [
+      "ein",
+      "eine"
+     ],
+     "fr": "C'est une fenêtre.",
+     "why": "das Fenster → ein"
+    },
+    {
+     "de": "Ich habe ___ Kollegin aus Basel.",
+     "answer": "eine",
+     "options": [
+      "eine",
+      "ein"
+     ],
+     "fr": "J'ai une collègue de Bâle.",
+     "why": "die Kollegin → eine"
+    }
    ]
   },
   {
@@ -161,35 +281,51 @@
    "words": [
     {
      "de": "kein",
-     "fr": "pas de (masc./neutre)"
+     "fr": "pas de (masc./neutre)",
+     "ex": "Ich habe kein Auto.",
+     "exfr": "Je n'ai pas de voiture."
     },
     {
      "de": "keine",
-     "fr": "pas de (fém./pluriel)"
+     "fr": "pas de (fém./pluriel)",
+     "ex": "Ich habe keine Fragen.",
+     "exfr": "Je n'ai pas de questions."
     },
     {
      "de": "nicht",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "ex": "Ich komme heute nicht.",
+     "exfr": "Je ne viens pas aujourd'hui."
     },
     {
      "de": "hier",
-     "fr": "ici"
+     "fr": "ici",
+     "ex": "Ich bin hier!",
+     "exfr": "Je suis ici !"
     },
     {
      "de": "da",
-     "fr": "là"
+     "fr": "là",
+     "ex": "Ist Lea da?",
+     "exfr": "Lea est là ?"
     },
     {
      "de": "groß",
-     "fr": "grand"
+     "fr": "grand",
+     "ex": "Zürich ist groß.",
+     "exfr": "Zurich est grande."
     },
     {
      "de": "klein",
-     "fr": "petit"
+     "fr": "petit",
+     "ex": "Die Firma ist klein.",
+     "exfr": "L'entreprise est petite."
     },
     {
      "de": "neu",
-     "fr": "neuf / nouveau"
+     "fr": "neuf / nouveau",
+     "ex": "Ich bin neu hier.",
+     "exfr": "Je suis nouveau ici."
     }
    ],
    "sentences": [
@@ -208,6 +344,52 @@
     {
      "de": "Der Computer ist da.",
      "fr": "L'ordinateur est là."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich habe ___ Zeit.",
+     "answer": "keine",
+     "options": [
+      "keine",
+      "kein",
+      "nicht"
+     ],
+     "fr": "Je n'ai pas le temps.",
+     "why": "die Zeit → keine"
+    },
+    {
+     "de": "Das ist ___ Problem.",
+     "answer": "kein",
+     "options": [
+      "kein",
+      "keine",
+      "nicht"
+     ],
+     "fr": "Ce n'est pas un problème.",
+     "why": "das Problem → kein"
+    },
+    {
+     "de": "Das Büro ist ___ groß.",
+     "answer": "nicht",
+     "options": [
+      "nicht",
+      "kein",
+      "keine"
+     ],
+     "fr": "Le bureau n'est pas grand.",
+     "why": "Devant un adjectif : nicht."
+    },
+    {
+     "de": "Ich verstehe ___.",
+     "answer": "nicht",
+     "options": [
+      "nicht",
+      "kein",
+      "keine"
+     ],
+     "fr": "Je ne comprends pas.",
+     "why": "Pour nier un verbe : nicht."
     }
    ]
   }

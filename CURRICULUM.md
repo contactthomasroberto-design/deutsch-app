@@ -7,6 +7,7 @@ Statut : `[x]` publié dans l'app, `[ ]` à écrire. La tâche quotidienne publi
 
 ## A1 — Bases (publié)
 
+- [x] 00 Les sons de l'allemand — voyelles, trémas, diphtongues, consonnes
 - [x] 01 Premiers mots — saluer, remercier, s'excuser
 - [x] 02 Se présenter — heißen, sein, origine
 - [x] 03 Les nombres — compter, l'âge, payer

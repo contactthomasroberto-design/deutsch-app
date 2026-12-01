@@ -15,43 +15,59 @@
     {
      "de": "Montag",
      "art": "der",
-     "fr": "lundi"
+     "fr": "lundi",
+     "ex": "Montag ist ein langer Tag.",
+     "exfr": "Le lundi est une longue journée."
     },
     {
      "de": "Dienstag",
      "art": "der",
-     "fr": "mardi"
+     "fr": "mardi",
+     "ex": "Am Dienstag habe ich Deutsch.",
+     "exfr": "Le mardi, j'ai cours d'allemand."
     },
     {
      "de": "Mittwoch",
      "art": "der",
-     "fr": "mercredi"
+     "fr": "mercredi",
+     "ex": "Bis Mittwoch!",
+     "exfr": "À mercredi !"
     },
     {
      "de": "Donnerstag",
      "art": "der",
-     "fr": "jeudi"
+     "fr": "jeudi",
+     "ex": "Am Donnerstag gehen wir essen.",
+     "exfr": "Jeudi, nous allons au restaurant."
     },
     {
      "de": "Freitag",
      "art": "der",
-     "fr": "vendredi"
+     "fr": "vendredi",
+     "ex": "Am Freitag arbeite ich zu Hause.",
+     "exfr": "Le vendredi, je travaille à la maison."
     },
     {
      "de": "Samstag",
      "art": "der",
-     "fr": "samedi"
+     "fr": "samedi",
+     "ex": "Am Samstag kaufe ich ein.",
+     "exfr": "Le samedi, je fais les courses."
     },
     {
      "de": "Sonntag",
      "art": "der",
-     "fr": "dimanche"
+     "fr": "dimanche",
+     "ex": "Am Sonntag ist alles zu.",
+     "exfr": "Le dimanche, tout est fermé."
     },
     {
      "de": "Tag",
      "art": "der",
      "fr": "le jour",
-     "pl": "die Tage"
+     "pl": "die Tage",
+     "ex": "Schönen Tag noch!",
+     "exfr": "Bonne fin de journée !"
     }
    ],
    "sentences": [
@@ -71,6 +87,50 @@
      "de": "Der Termin ist am Mittwoch.",
      "fr": "Le rendez-vous est mercredi."
     }
+   ],
+   "drills": [
+    {
+     "de": "Der Termin ist ___ Montag.",
+     "answer": "am",
+     "options": [
+      "am",
+      "um",
+      "im"
+     ],
+     "fr": "Le rendez-vous est lundi.",
+     "why": "Jour : am. Heure : um."
+    },
+    {
+     "de": "Nach Montag kommt ___.",
+     "answer": "Dienstag",
+     "options": [
+      "Dienstag",
+      "Mittwoch",
+      "Sonntag"
+     ],
+     "fr": "Après lundi vient…"
+    },
+    {
+     "de": "Vor Samstag kommt ___.",
+     "answer": "Freitag",
+     "options": [
+      "Freitag",
+      "Donnerstag",
+      "Sonntag"
+     ],
+     "fr": "Avant samedi vient…"
+    },
+    {
+     "de": "Am Montag ___ ich im Büro.",
+     "answer": "arbeite",
+     "options": [
+      "arbeite",
+      "arbeitet",
+      "arbeiten"
+     ],
+     "fr": "Le lundi, je travaille au bureau.",
+     "why": "Verbe en 2e position, puis le sujet."
+    }
    ]
   },
   {
@@ -83,39 +143,55 @@
    "words": [
     {
      "de": "Wie spät ist es?",
-     "fr": "Quelle heure est-il ?"
+     "fr": "Quelle heure est-il ?",
+     "ex": "Entschuldigung, wie spät ist es?",
+     "exfr": "Excusez-moi, quelle heure est-il ?"
     },
     {
      "de": "Stunde",
      "art": "die",
      "fr": "l'heure (durée)",
-     "pl": "die Stunden"
+     "pl": "die Stunden",
+     "ex": "Die Besprechung dauert eine Stunde.",
+     "exfr": "La réunion dure une heure."
     },
     {
      "de": "Minute",
      "art": "die",
      "fr": "la minute",
-     "pl": "die Minuten"
+     "pl": "die Minuten",
+     "ex": "Ich komme in fünf Minuten.",
+     "exfr": "J'arrive dans cinq minutes."
     },
     {
      "de": "halb",
-     "fr": "demi"
+     "fr": "demi",
+     "ex": "Es ist halb acht.",
+     "exfr": "Il est sept heures et demie."
     },
     {
      "de": "Viertel nach",
-     "fr": "et quart"
+     "fr": "et quart",
+     "ex": "Es ist Viertel nach zehn.",
+     "exfr": "Il est dix heures et quart."
     },
     {
      "de": "Viertel vor",
-     "fr": "moins le quart"
+     "fr": "moins le quart",
+     "ex": "Es ist Viertel vor zwölf.",
+     "exfr": "Il est midi moins le quart."
     },
     {
      "de": "früh",
-     "fr": "tôt"
+     "fr": "tôt",
+     "ex": "Ich stehe früh auf.",
+     "exfr": "Je me lève tôt."
     },
     {
      "de": "spät",
-     "fr": "tard"
+     "fr": "tard",
+     "ex": "Es ist schon spät.",
+     "exfr": "Il est déjà tard."
     }
    ],
    "sentences": [
@@ -144,6 +220,48 @@
      ],
      "hint": "o long (Ofen, le four) contre o court (offen, ouvert)."
     }
+   ],
+   "drills": [
+    {
+     "de": "7 h 30 = halb ___",
+     "answer": "acht",
+     "options": [
+      "acht",
+      "sieben",
+      "neun"
+     ],
+     "why": "halb acht = la moitié vers huit heures."
+    },
+    {
+     "de": "10 h 15 = ___ nach zehn",
+     "answer": "Viertel",
+     "options": [
+      "Viertel",
+      "halb",
+      "zehn"
+     ]
+    },
+    {
+     "de": "11 h 45 = Viertel vor ___",
+     "answer": "zwölf",
+     "options": [
+      "zwölf",
+      "elf",
+      "zehn"
+     ],
+     "why": "Un quart avant midi."
+    },
+    {
+     "de": "Der Zug fährt ___ acht Uhr.",
+     "answer": "um",
+     "options": [
+      "um",
+      "am",
+      "im"
+     ],
+     "fr": "Le train part à huit heures.",
+     "why": "Pour l'heure : um."
+    }
    ]
   },
   {
@@ -156,38 +274,54 @@
    "words": [
     {
      "de": "aufstehen",
-     "fr": "se lever"
+     "fr": "se lever",
+     "ex": "Ich muss früh aufstehen.",
+     "exfr": "Je dois me lever tôt."
     },
     {
      "de": "frühstücken",
-     "fr": "prendre le petit-déjeuner"
+     "fr": "prendre le petit-déjeuner",
+     "ex": "Ich frühstücke im Zug.",
+     "exfr": "Je prends mon petit-déjeuner dans le train."
     },
     {
      "de": "anfangen",
-     "fr": "commencer"
+     "fr": "commencer",
+     "ex": "Wann können wir anfangen?",
+     "exfr": "Quand pouvons-nous commencer ?"
     },
     {
      "de": "Feierabend",
      "art": "der",
-     "fr": "la fin de la journée de travail"
+     "fr": "la fin de la journée de travail",
+     "ex": "Schönen Feierabend!",
+     "exfr": "Bonne soirée ! (en quittant le travail)"
     },
     {
      "de": "nach Hause gehen",
-     "fr": "rentrer à la maison"
+     "fr": "rentrer à la maison",
+     "ex": "Ich möchte nach Hause gehen.",
+     "exfr": "Je voudrais rentrer à la maison."
     },
     {
      "de": "duschen",
-     "fr": "se doucher"
+     "fr": "se doucher",
+     "ex": "Ich dusche am Morgen.",
+     "exfr": "Je me douche le matin."
     },
     {
      "de": "Morgen",
      "art": "der",
-     "fr": "le matin"
+     "fr": "le matin",
+     "ex": "Am Morgen trinke ich Kaffee.",
+     "exfr": "Le matin, je bois du café."
     },
     {
      "de": "Abend",
      "art": "der",
-     "fr": "le soir"
+     "fr": "le soir",
+     "ex": "Am Abend lese ich.",
+     "exfr": "Le soir, je lis."
     }
    ],
    "sentences": [
@@ -206,6 +340,50 @@
     {
      "de": "Am Abend koche ich.",
      "fr": "Le soir, je cuisine."
+    }
+   ],
+   "drills": [
+    {
+     "de": "Ich stehe um sechs Uhr ___.",
+     "answer": "auf",
+     "options": [
+      "auf",
+      "an",
+      "zu"
+     ],
+     "fr": "Je me lève à six heures.",
+     "why": "aufstehen : auf part à la fin."
+    },
+    {
+     "de": "Die Besprechung ___ um neun Uhr an.",
+     "answer": "fängt",
+     "options": [
+      "fängt",
+      "fangt",
+      "anfängt"
+     ],
+     "fr": "La réunion commence à neuf heures.",
+     "why": "anfangen : er fängt … an"
+    },
+    {
+     "de": "Wann ___ du auf?",
+     "answer": "stehst",
+     "options": [
+      "stehst",
+      "steht",
+      "aufstehst"
+     ],
+     "fr": "Quand te lèves-tu ?"
+    },
+    {
+     "de": "Um 18 Uhr mache ich ___.",
+     "answer": "Feierabend",
+     "options": [
+      "Feierabend",
+      "Abend",
+      "Morgen"
+     ],
+     "fr": "À 18 h, je finis ma journée."
     }
    ]
   }
