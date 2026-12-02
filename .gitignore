@@ -1,3 +1,5 @@
 node_modules/
 .DS_Store
 content/audio/*.wav
+__pycache__/
+tools/qa_report.json
