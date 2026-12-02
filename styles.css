@@ -247,3 +247,32 @@ button.exs{display:block;width:100%;background:none;border:0;border-left:2px sol
 button,.opt,.tile{touch-action:manipulation}
 /* le pied de page (Valider / Continuer) reste visible, même avec le clavier */
 .foot{position:sticky;bottom:0;z-index:4}
+
+/* page Progrès */
+.insight{border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--r);padding:12px 14px;margin-bottom:18px;background:var(--card);display:flex;flex-direction:column;gap:2px}
+.insight b{font-size:12px;text-transform:uppercase;letter-spacing:.7px;color:var(--accent)}
+.insight span{font-size:15px}
+.kpis span{line-height:1.3}
+.heat{display:flex;gap:3px;justify-content:space-between}
+.hcol{display:flex;flex-direction:column;gap:3px;flex:1}
+.hcol i,.heat-leg i{display:block;aspect-ratio:1;border-radius:3px;background:var(--soft)}
+.heat-leg{display:flex;align-items:center;gap:4px;justify-content:flex-end;margin-top:8px}
+.heat-leg i{width:11px}
+.h-1{background:transparent!important}
+.h1{background:#d9d7d0!important}.h2{background:#a9a69e!important}.h3{background:#5f5d58!important}.h4{background:var(--ink)!important}
+.hcol i.now{outline:2px solid var(--accent);outline-offset:1px}
+.stack{display:flex;height:12px;border-radius:6px;overflow:hidden;background:var(--soft);gap:2px}
+.stack i{display:block;min-width:0}
+.m3{background:var(--ink)}.m2{background:#8c8a84}.m1{background:#d3d1ca}.m0{background:var(--soft)}
+.legend{display:flex;gap:14px;margin:8px 0 2px;flex-wrap:wrap;color:var(--ink2)}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px}
+.row-stat{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.row-stat span{flex:1}
+.skill{display:grid;grid-template-columns:minmax(0,118px) 1fr 42px auto;align-items:center;gap:10px;padding:7px 0}
+.skill>span{font-size:15px;overflow:hidden;text-overflow:ellipsis}
+.skill .bar{margin:0}
+.skill b{font-size:14px;text-align:right}
+.skill.weak span{color:var(--accent);font-weight:600}
+.skill.weak .bar>i{background:var(--accent)}
+.week em{font-style:normal;font-size:11px;color:var(--ink2);min-height:14px}
+.chip small{font-size:11px}

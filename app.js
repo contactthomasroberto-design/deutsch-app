@@ -11,7 +11,7 @@
 
 const app = document.getElementById('app');
 const KEY = 'deutsch-v1';
-const APP_VERSION = '1.3.1';
+const APP_VERSION = '1.4.0';
 
 /* ---------- utilitaires ---------- */
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -44,11 +44,12 @@ const tokensOf = s => String(s).replace(/[.,!?;:«»"„“…]/g, ' ').split(/\
 const DEFAULTS = {
   xp: 0, xpDay: {}, streak: {n: 0, last: null}, done: {}, cards: {},
   settings: {goal: 30, rate: 0.95, voice: '', vary: true, sounds: true, speak: true, engine: 'neural', gender: 'mix'},
-  sprintBest: 0, speakPause: 0, started: null
+  sprintBest: 0, speakPause: 0, started: null,
+  stats: {days: {}, gram: {}, bestStreak: 0}
 };
 let S = load();
 function load() {
-  try { const raw = JSON.parse(localStorage.getItem(KEY)); if (raw) return {...DEFAULTS, ...raw, settings: {...DEFAULTS.settings, ...(raw.settings || {})}, streak: {...DEFAULTS.streak, ...(raw.streak || {})}}; } catch (e) {}
+  try { const raw = JSON.parse(localStorage.getItem(KEY)); if (raw) return {...DEFAULTS, ...raw, settings: {...DEFAULTS.settings, ...(raw.settings || {})}, streak: {...DEFAULTS.streak, ...(raw.streak || {})}, stats: {days: {}, gram: {}, bestStreak: 0, ...(raw.stats || {})}}; } catch (e) {}
   return JSON.parse(JSON.stringify(DEFAULTS));
 }
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
@@ -60,9 +61,39 @@ function addXP(n) {
   S.xp += n; S.xpDay[t] = (S.xpDay[t] || 0) + n;
   if (S.streak.last !== t) { S.streak.n = (S.streak.last && daysBetween(S.streak.last, t) === 1) ? S.streak.n + 1 : 1; S.streak.last = t; }
   if (!S.started) S.started = t;
+  S.stats.bestStreak = Math.max(S.stats.bestStreak || 0, S.streak.n);
   save();
 }
 const xpToday = () => S.xpDay[today()] || 0;
+
+/* ---------- statistiques d'apprentissage ---------- */
+const SKILLS = {e: 'Écoute', c: 'Compréhension', w: 'Écriture', g: 'Grammaire', o: 'Oral'};
+const SKILL_OF = {listen: 'e', pair: 'e', build_listen: 'e', mc_de_fr: 'c', mcq: 'c', build_fr: 'c', match: 'c', mc_fr_de: 'w', type: 'w', build_de: 'w', gap: 'g', article: 'g', speak: 'o'};
+function dayStats(d = today()) {
+  const D = S.stats.days;
+  return D[d] = D[d] || {sec: 0, n: 0, ok: 0, sk: {}, rv: [0, 0]};
+}
+function trackTime() {
+  if (!sess) return;
+  const now = Date.now(), dt = Math.min(90, (now - (sess.lastT || sess.start)) / 1000);
+  sess.lastT = now; dayStats().sec += Math.max(0, dt);
+}
+function track(ex, ok) {
+  const d = dayStats(); d.n++; if (ok) d.ok++;
+  const k = SKILL_OF[ex.t];
+  if (k) { d.sk[k] = d.sk[k] || [0, 0]; d.sk[k][1]++; if (ok) d.sk[k][0]++; }
+  if (ex.t === 'gap' && ex.lid && !ex.requeued) { const g = S.stats.gram[ex.lid] = S.stats.gram[ex.lid] || [0, 0]; g[1]++; if (ok) g[0]++; }
+}
+// cumuls sur les n derniers jours
+function sumDays(n) {
+  const out = {sec: 0, n: 0, ok: 0, sk: {}, rv: [0, 0], days: 0};
+  for (let i = 0; i < n; i++) {
+    const d = S.stats.days[addDays(today(), -i)]; if (!d) continue;
+    out.days++; out.sec += d.sec; out.n += d.n; out.ok += d.ok; out.rv[0] += d.rv[0]; out.rv[1] += d.rv[1];
+    for (const [k, v] of Object.entries(d.sk)) { out.sk[k] = out.sk[k] || [0, 0]; out.sk[k][0] += v[0]; out.sk[k][1] += v[1]; }
+  }
+  return out;
+}
 
 /* ---------- FSRS (v4.5, paramètres par défaut) ---------- */
 const W = [0.4872, 1.4003, 3.7145, 13.8206, 5.1618, 1.2298, 0.8975, 0.031, 1.6474, 0.1367, 1.0461, 2.1072, 0.0793, 0.3246, 1.587, 0.2272, 2.8755];
@@ -353,28 +384,9 @@ function ctxHTML(w) {
 function artHTML(w) { return w.art ? `<span class="a-${w.art}">${w.art}</span> ${esc(w.de)}` : esc(w.de); }
 
 function profileHTML() {
-  const learned = learnedWords().length, done = LESSONS.filter(isDone).length;
-  const days = [...Array(7)].map((_, i) => addDays(today(), i - 6));
-  const max = Math.max(S.settings.goal, ...days.map(d => S.xpDay[d] || 0));
-  const dn = ['di', 'lu', 'ma', 'me', 'je', 've', 'sa'];
   const QL = ['compacte', '', 'standard', 'en ligne', 'améliorée', 'premium'];
   const voices = deVoices.map(v => `<option value="${esc(v.name)}" ${v.name === (mainVoice() || {}).name ? 'selected' : ''}>${esc(v.name)}${QL[voiceRank(v)] ? ' · ' + QL[voiceRank(v)] : ''}</option>`).join('');
-  const levels = {};
-  LESSONS.forEach(l => { const lv = COURSE.units[l.unit].level || 'A1'; levels[lv] = levels[lv] || {t: 0, d: 0}; levels[lv].t++; if (isDone(l)) levels[lv].d++; });
-  return `
-  <div class="kpis">
-    <div><b>${streakNow()}</b><span>jours de série</span></div>
-    <div><b>${S.xp}</b><span>xp au total</span></div>
-    <div><b>${learned}</b><span>mots appris</span></div>
-    <div><b>${done}/${LESSONS.length}</b><span>leçons</span></div>
-  </div>
-  <section class="block"><h2 class="h">7 derniers jours</h2>
-    <div class="week">${days.map(d => `<div class="${d === today() ? 'today' : ''}"><i style="height:${Math.round((S.xpDay[d] || 0) / max * 100)}%"></i><span>${dn[new Date(d + 'T12:00').getDay()]}</span></div>`).join('')}</div>
-  </section>
-  <section class="block"><h2 class="h">Niveau</h2>
-    ${Object.entries(levels).map(([lv, o]) => `<div class="lvl"><span>${lv}</span><div class="bar"><i style="width:${Math.round(o.d / o.t * 100)}%"></i></div><span class="muted small">${o.d}/${o.t}</span></div>`).join('')}
-    <p class="muted small">Objectif : B1/B2, le niveau demandé pour travailler à Zurich.</p>
-  </section>
+  return progressHTML() + `
   <section class="block"><h2 class="h">Réglages</h2>
     <div class="set"><label>Objectif quotidien</label><div class="seg">${[20, 30, 50, 80].map(g => `<button data-act="goal" data-v="${g}" class="${S.settings.goal === g ? 'on' : ''}">${g}</button>`).join('')}</div></div>
     <div class="set"><label>Vitesse de la voix</label><div class="seg">${[[0.8, 'Lente'], [0.95, 'Normale'], [1.05, 'Rapide']].map(([v, l]) => `<button data-act="rate" data-v="${v}" class="${S.settings.rate === v ? 'on' : ''}">${l}</button>`).join('')}</div></div>
@@ -400,6 +412,115 @@ function profileHTML() {
     </ul>
   </section>
   <p class="muted small center">Version ${APP_VERSION}</p>`;
+}
+
+
+/* ---------- page Progrès ---------- */
+const fmtMin = sec => { const m = Math.round(sec / 60); return m < 60 ? m + ' min' : Math.floor(m / 60) + ' h ' + String(m % 60).padStart(2, '0'); };
+const pct = (a, b) => b ? Math.round(a / b * 100) : null;
+function progressHTML() {
+  const learnedK = learnedWords(), cards = learnedK.map(k => S.cards[k]);
+  const mastered = cards.filter(c => c.s >= 21).length, learning = cards.filter(c => c.s >= 3 && c.s < 21).length, fresh = cards.length - mastered - learning;
+  const done = LESSONS.filter(isDone).length;
+  const all = Object.values(S.stats.days).reduce((t, d) => t + d.sec, 0);
+  const m30 = sumDays(30), m7 = sumDays(7);
+  const ret = pct(m30.rv[0], m30.rv[1]);
+  const due = dueKeys().length;
+
+  // compétences (30 jours)
+  const skills = Object.entries(SKILLS).map(([k, label]) => { const v = m30.sk[k] || [0, 0]; return {k, label, ok: v[0], n: v[1], p: pct(v[0], v[1])}; });
+  const rated = skills.filter(x => x.n >= 8 && x.k !== 'o');
+  const weakest = rated.length ? rated.reduce((a, b) => a.p <= b.p ? a : b) : null;
+
+  // grammaire à retravailler
+  const gram = Object.entries(S.stats.gram).map(([lid, v]) => ({l: LESSONS.find(x => x.id === lid), ok: v[0], n: v[1], p: pct(v[0], v[1])}))
+    .filter(x => x.l && x.n >= 4 && x.p < 85).sort((a, b) => a.p - b.p).slice(0, 4);
+  // mots difficiles
+  const hard = learnedK.filter(k => (S.cards[k].lapses || 0) >= 1).sort((a, b) => S.cards[b].lapses - S.cards[a].lapses || cardR(S.cards[a]) - cardR(S.cards[b])).slice(0, 8);
+
+  // conseil
+  let tip;
+  if (!learnedK.length) tip = 'Commence par l\'unité 0 sur les sons, puis une leçon par jour.';
+  else if (due >= 30) tip = `${due} mots attendent une révision : fais-la avant une nouvelle leçon, sinon ils vont s'oublier.`;
+  else if (ret !== null && m30.rv[1] >= 20 && ret < 80) tip = `Tu retrouves ${ret} % des mots en révision (objectif 90 %). Révise chaque jour et ralentis un peu sur les nouvelles leçons.`;
+  else if (weakest && weakest.p < 75) tip = `Ton point le plus faible ce mois-ci : ${weakest.label.toLowerCase()} (${weakest.p} %). Un entraînement ciblé de 5 minutes aide beaucoup.`;
+  else if (gram.length) tip = `Point de grammaire à revoir : « ${gram[0].l.tip ? gram[0].l.tip.title : gram[0].l.title} ».`;
+  else if (m7.days < 4) tip = 'La régularité compte plus que la durée : 10 minutes chaque jour valent mieux qu\'une heure le dimanche.';
+  else tip = 'Bon rythme. Continue : une leçon et la révision du jour.';
+
+  // calendrier : 12 semaines (lundi → dimanche)
+  const dow = (new Date().getDay() + 6) % 7, start = addDays(today(), -(7 * 11 + dow));
+  const lvl = sec => sec <= 0 ? 0 : sec < 300 ? 1 : sec < 900 ? 2 : sec < 1800 ? 3 : 4;
+  let cal = '';
+  for (let w = 0; w < 12; w++) {
+    cal += '<div class="hcol">';
+    for (let d = 0; d < 7; d++) {
+      const day = addDays(start, w * 7 + d), st = S.stats.days[day], fut = day > today();
+      const sec = st ? st.sec : 0, xp = S.xpDay[day] || 0;
+      const l = fut ? -1 : (st ? lvl(sec) : (xp ? 1 : 0));
+      cal += `<i class="h${l}${day === today() ? ' now' : ''}" title="${day} · ${fmtMin(sec)}"></i>`;
+    }
+    cal += '</div>';
+  }
+
+  // révisions à venir
+  const fc = [...Array(7)].map((_, i) => { const d = addDays(today(), i); return {d, n: learnedK.filter(k => i === 0 ? S.cards[k].due <= d : S.cards[k].due === d).length}; });
+  const fmax = Math.max(1, ...fc.map(x => x.n));
+  const dn = ['di', 'lu', 'ma', 'me', 'je', 've', 'sa'];
+
+  // niveaux + projection
+  const levels = {};
+  LESSONS.forEach(l => { const lv = COURSE.units[l.unit].level || 'A1'; levels[lv] = levels[lv] || {t: 0, d: 0}; levels[lv].t++; if (isDone(l)) levels[lv].d++; });
+  const recent = Object.values(S.done).filter(x => x.last && daysBetween(x.last, today()) < 28).length;
+  const perWeek = recent / 4;
+  const eta = lv => { const left = LESSONS.filter(l => !isDone(l) && ['A1', 'A2', 'B1', 'B2'].indexOf(COURSE.units[l.unit].level) <= ['A1', 'A2', 'B1', 'B2'].indexOf(lv)).length;
+    if (!left) return 'terminé'; if (perWeek < 0.5) return ''; const d = new Date(); d.setDate(d.getDate() + Math.ceil(left / perWeek * 7)); return d.toLocaleDateString('fr-CH', {month: 'short', year: 'numeric'}); };
+
+  return `
+  <div class="insight"><b>Conseil</b><span>${esc(tip)}</span></div>
+  <div class="kpis">
+    <div><b>${streakNow()}</b><span>jours de série · record ${Math.max(S.stats.bestStreak || 0, streakNow())}</span></div>
+    <div><b>${fmtMin(all)}</b><span>de pratique · ${fmtMin(m7.sec)} cette semaine</span></div>
+    <div><b>${mastered}</b><span>mots maîtrisés sur ${learnedK.length}</span></div>
+    <div><b>${done}/${LESSONS.length}</b><span>leçons terminées</span></div>
+  </div>
+
+  <section class="block"><h2 class="h">Régularité · 12 semaines</h2>
+    <div class="heat">${cal}</div>
+    <div class="heat-leg muted small"><span>moins</span><i class="h0"></i><i class="h1"></i><i class="h2"></i><i class="h3"></i><i class="h4"></i><span>plus</span></div>
+  </section>
+
+  <section class="block"><h2 class="h">Mémoire</h2>
+    <div class="stack">${cards.length ? `<i class="m3" style="flex:${mastered}"></i><i class="m2" style="flex:${learning}"></i><i class="m1" style="flex:${fresh}"></i>` : '<i class="m0" style="flex:1"></i>'}</div>
+    <div class="legend small"><span><i class="m3"></i>Maîtrisés ${mastered}</span><span><i class="m2"></i>En cours ${learning}</span><span><i class="m1"></i>Nouveaux ${fresh}</span></div>
+    <p class="muted small">Maîtrisé = mot qui tient au moins 3 semaines en mémoire selon l'algorithme.</p>
+    <div class="row-stat"><span>Taux de rappel en révision (30 j)</span><b>${ret === null ? '—' : ret + ' %'}</b></div>
+    <p class="muted small">Objectif : environ 90 %. Nettement en dessous, tu avances trop vite ; à 100 %, tu peux ajouter des leçons.</p>
+  </section>
+
+  <section class="block"><h2 class="h">Compétences · 30 jours</h2>
+    ${skills.map(x => `<div class="skill ${weakest && weakest.k === x.k ? 'weak' : ''}"><span>${x.label}</span><div class="bar"><i style="width:${x.p || 0}%"></i></div><b>${x.p === null ? '—' : x.p + ' %'}</b><button class="ghost-sm" data-act="trainSkill" data-k="${x.k}">S'entraîner</button></div>`).join('')}
+    <p class="muted small">Pourcentage de bonnes réponses du premier coup. ${weakest ? `À travailler en priorité : <b>${weakest.label.toLowerCase()}</b>.` : 'Les chiffres apparaissent après quelques séances.'}</p>
+  </section>
+
+  ${gram.length ? `<section class="block"><h2 class="h">Grammaire à revoir</h2>
+    ${gram.map(x => `<div class="row-stat"><span>${esc(x.l.tip ? x.l.tip.title : x.l.title)}<small class="muted"> · ${x.p} % (${x.n} essais)</small></span><button class="ghost-sm" data-act="trainGram" data-id="${x.l.id}">Revoir</button></div>`).join('')}
+  </section>` : ''}
+
+  ${hard.length ? `<section class="block"><h2 class="h">Mots difficiles</h2>
+    <div class="chips">${hard.map(k => `<span class="chip" data-say="${esc(k)}">${artHTML(WORDS[k])}<small class="muted"> ×${S.cards[k].lapses}</small></span>`).join('')}</div>
+    <button class="btn" data-act="startExtra">Entraîner ces mots</button>
+  </section>` : ''}
+
+  <section class="block"><h2 class="h">Révisions à venir</h2>
+    <div class="week">${fc.map((x, i) => `<div class="${i === 0 ? 'today' : ''}"><em>${x.n || ''}</em><i style="height:${Math.round(x.n / fmax * 100)}%"></i><span>${i === 0 ? 'auj.' : dn[new Date(x.d + 'T12:00').getDay()]}</span></div>`).join('')}</div>
+  </section>
+
+  <section class="block"><h2 class="h">Niveau</h2>
+    ${Object.entries(levels).map(([lv, o]) => `<div class="lvl"><span>${lv}</span><div class="bar"><i style="width:${Math.round(o.d / o.t * 100)}%"></i></div><span class="muted small">${o.d}/${o.t}${eta(lv) ? ' · ' + eta(lv) : ''}</span></div>`).join('')}
+    <p class="muted small">${perWeek >= 0.5 ? `À ton rythme actuel (${perWeek.toFixed(1).replace('.', ',')} leçons par semaine), la date indique quand tu auras fini chaque niveau.` : 'Fais quelques leçons pour voir une estimation de fin pour chaque niveau.'} Objectif : B1/B2 pour travailler à Zurich.</p>
+  </section>
+`;
 }
 
 /* ---------- feuilles ---------- */
@@ -480,7 +601,7 @@ function buildLesson(l) {
   // rappel actif : écrire chaque mot (le format le plus exigeant, donc le plus efficace)
   shuffle(words).forEach(w => q.push({t: 'type', w, key: wkey(w)}));
   // grammaire : exercices à trous (QCM la 1re fois, à écrire ensuite)
-  shuffle(l.drills || []).forEach(d => q.push({t: 'gap', d, typed: isDone(l) && canType(d)}));
+  shuffle(l.drills || []).forEach(d => q.push({t: 'gap', d, lid: l.id, typed: isDone(l) && canType(d)}));
   // entrelacement : 3 anciens mots
   const lessonKeys = words.map(wkey);
   const old = dueKeys().filter(k => !lessonKeys.includes(k)).slice(0, 3);
@@ -499,18 +620,36 @@ function reviewExercise(k) {
   return {t: Math.random() < 0.8 ? 'type' : 'mc_fr_de', w, key: k};
 }
 
-function startSession(kind, lesson) {
+function startSession(kind, lesson, opt) {
   let queue;
   if (kind === 'lesson') queue = buildLesson(lesson);
   else if (kind === 'review') { queue = dueKeys().slice(0, 20).map(reviewExercise); const ss = SENTS.filter(s => isDone(LESSONS.find(l => l.id === s.lid) || {})); sample(ss, Math.min(2, Math.floor(queue.length / 6))).forEach(s => queue.push({t: 'build_de', s}));
-    const dr = LESSONS.filter(l => isDone(l) && l.drills).flatMap(l => l.drills);
-    sample(dr, Math.min(3, dr.length)).forEach(d => queue.splice(Math.floor(Math.random() * (queue.length + 1)), 0, {t: 'gap', d, typed: canType(d) && Math.random() < 0.5})); }
-  else if (kind === 'extra') queue = learnedWords().sort((a, b) => cardR(S.cards[a]) - cardR(S.cards[b])).slice(0, 12).map(k => ({...reviewExercise(k), practice: true}));
+    const dr = LESSONS.filter(l => isDone(l) && l.drills).flatMap(l => l.drills.map(d => ({d, lid: l.id})));
+    sample(dr, Math.min(3, dr.length)).forEach(x => queue.splice(Math.floor(Math.random() * (queue.length + 1)), 0, {t: 'gap', d: x.d, lid: x.lid, typed: canType(x.d) && Math.random() < 0.5})); }
+  else if (kind === 'extra') queue = hardWords(12).map(k => ({...reviewExercise(k), practice: true}));
+  else if (kind === 'skill') queue = skillQueue(opt);
+  else if (kind === 'grammar') { const l = lesson; queue = (l.tip ? [{t: 'tip', tip: l.tip}] : []).concat(shuffle(l.drills || []).map(d => ({t: 'gap', d, lid: l.id, typed: canType(d)})), shuffle(l.drills || []).map(d => ({t: 'gap', d, lid: l.id, typed: false})), sample(l.sentences || [], 2).map(s => ({t: 'build_de', s}))); lesson = null; }
   else if (kind === 'sprint') queue = [];
+  if (!queue || !queue.length) { toast('Pas encore assez de contenu pour cet entraînement'); return; }
   sess = {kind, lesson, queue, i: 0, mistakes: 0, err: {}, graded: {}, correct: 0, total: 0, start: Date.now()};
   if (kind !== 'sprint') { clearSess(); saveSess(); }
   if (kind === 'sprint') { sess.deadline = Date.now() + 60000; sess.queue = [sprintEx()]; }
   view = 'session'; sheet = null; render();
+}
+// mots difficiles : les plus souvent oubliés, puis les plus fragiles
+function hardWords(n) {
+  return learnedWords().map(k => ({k, c: S.cards[k]})).sort((a, b) => (b.c.lapses || 0) - (a.c.lapses || 0) || cardR(a.c) - cardR(b.c)).slice(0, n).map(x => x.k);
+}
+const doneLessons = () => LESSONS.filter(l => isDone(l) && l.kind !== 'story');
+function skillQueue(k) {
+  const words = learnedWords().map(x => WORDS[x]), sents = doneLessons().flatMap(l => l.sentences || []);
+  const pick12 = (arr, n = 12) => shuffle(arr).slice(0, n);
+  if (k === 'e') return pick12([...pick12(words, 7).map(w => ({t: 'listen', w, key: wkey(w)})), ...pick12(sents, 3).map(s => ({t: 'build_listen', s})), ...pick12(doneLessons().flatMap(l => l.pairs || []), 2).map(p => ({t: 'pair', p}))]);
+  if (k === 'c') return pick12([...pick12(words, 8).map(w => ({t: 'mc_de_fr', w, key: wkey(w)})), ...pick12(sents, 4).map(s => ({t: 'build_fr', s}))]);
+  if (k === 'w') return pick12([...pick12(words, 8).map(w => ({t: 'type', w, key: wkey(w)})), ...pick12(sents, 4).map(s => ({t: 'build_de', s}))]);
+  if (k === 'g') return pick12([...pick12(doneLessons().flatMap(l => (l.drills || []).map(d => ({t: 'gap', d, lid: l.id, typed: canType(d) && Math.random() < 0.6}))), 9), ...pick12(words.filter(w => w.art && !w.plonly), 3).map(w => ({t: 'article', w, key: wkey(w)}))]);
+  if (k === 'o') return canSpeak() ? pick12(sents, 8).map(s => ({t: 'speak', s})) : [];
+  return [];
 }
 function sprintEx() { const k = pick(learnedWords()); const w = WORDS[k]; return {t: Math.random() < 0.5 ? 'mc_de_fr' : 'mc_fr_de', w, key: k, sprint: true}; }
 
@@ -765,7 +904,9 @@ function answer(r) {
   const ex = cur.ex;
   if (cur.mark) cur.mark(r.ok);
   beep(r.ok);
+  trackTime();
   if (!cur.info) {
+    if (sess.kind !== 'sprint') track(ex, r.ok);
     sess.total++;
     if (r.ok) sess.correct++;
     else {
@@ -774,7 +915,7 @@ function answer(r) {
       if (!ex.requeued && sess.kind !== 'sprint') sess.queue.push({...ex, requeued: true});
     }
     // notation FSRS à la première tentative (révisions, anciens mots, sprint exclu)
-    if (ex.key && !sess.graded[ex.key] && (sess.kind === 'review' || ex.old)) { sess.graded[ex.key] = 1; grade(ex.key, r.ok ? 3 : 1); }
+    if (ex.key && !sess.graded[ex.key] && (sess.kind === 'review' || ex.old)) { sess.graded[ex.key] = 1; grade(ex.key, r.ok ? 3 : 1); const rv = dayStats().rv; rv[1]++; if (r.ok) rv[0]++; save(); }
   }
   if (sess.kind === 'sprint') { renderFoot(); next(); return; }
   if (cur.info) { next(); return; }
@@ -800,6 +941,7 @@ function tickSprint() {
 
 function finish() {
   clearSess();
+  trackTime();
   clearInterval(sprintTimer);
   const k = sess.kind, mins = Math.max(1, Math.round((Date.now() - sess.start) / 60000));
   let xp = 0, title = '', sub = '';
@@ -813,6 +955,7 @@ function finish() {
     xp = (first ? 15 : 8) + (sess.mistakes === 0 ? 5 : 0);
     title = sess.mistakes === 0 ? 'Leçon parfaite' : 'Leçon terminée';
     sub = esc(l.title);
+  } else if (k === 'skill' || k === 'grammar') { xp = Math.min(20, 5 + sess.total); title = 'Entraînement terminé'; sub = `${sess.correct} bonnes réponses sur ${sess.total}`;
   } else if (k === 'review' || k === 'extra') { xp = Math.min(20, 5 + sess.total); title = 'Révision terminée'; sub = `${Object.keys(sess.graded).length || sess.total} mots revus`; }
   else if (k === 'sprint') { xp = Math.round(sess.correct / 2); title = sess.correct > S.sprintBest ? 'Nouveau record !' : 'Sprint terminé'; sub = `${sess.correct} bonnes réponses en 60 s`; if (sess.correct > S.sprintBest) S.sprintBest = sess.correct; }
   addXP(xp);
@@ -861,6 +1004,8 @@ document.addEventListener('click', e => {
       else { saveSess(); toast('Progression gardée : tu reprendras ici'); }
       clearInterval(sprintTimer); sess = null; if ('speechSynthesis' in window) speechSynthesis.cancel(); if (audioEl) audioEl.pause(); go('home'); return;
     case 'resume': return resumeSess();
+    case 'trainSkill': return startSession('skill', null, el.dataset.k);
+    case 'trainGram': return startSession('grammar', LESSONS.find(x => x.id === el.dataset.id));
     case 'home': return go('home');
     case 'ins': { const inp = document.getElementById('tin'); if (inp && !inp.disabled) { const p = inp.selectionStart ?? inp.value.length; inp.value = inp.value.slice(0, p) + el.dataset.c + inp.value.slice(p); inp.focus(); inp.setSelectionRange(p + 1, p + 1); refresh(); } return; }
     case 'playAll': return playDialogue(cur.ex.st.lines);
