@@ -11,7 +11,7 @@
 
 const app = document.getElementById('app');
 const KEY = 'deutsch-v1';
-const APP_VERSION = '1.3.0';
+const APP_VERSION = '1.3.1';
 
 /* ---------- utilitaires ---------- */
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -279,6 +279,7 @@ function homeHTML() {
   if (!LESSONS.length) return '<p class="muted center">Chargement du cours impossible. Vérifie ta connexion puis recharge.</p>';
   const due = dueKeys().length, nl = nextLesson();
   let h = goalHTML();
+  const sv = savedSess(); if (sv) h += resumeLabel(sv);
   if (due) h += `<button class="cta-review" data-act="startReview"><div><b>Révision du jour</b><span>${due} mot${due > 1 ? 's' : ''} à revoir avant de les oublier</span></div><span class="arrow">→</span></button>`;
   if (nl) h += `<button class="btn primary next" data-act="open" data-id="${nl.id}">${isDone(LESSONS[0]) ? 'Continuer' : 'Commencer'} · ${esc(nl.title)}</button>`;
   COURSE.units.forEach((u, ui) => {
@@ -410,7 +411,7 @@ function openLesson(id) {
   sheet = `<small class="muted">${esc(u.level || 'A1')} · ${esc(u.title)}</small>
     <h2>${esc(l.title)}</h2>
     ${l.kind === 'story' ? '<p class="muted">Écoute un dialogue de la vie réelle, puis réponds aux questions de compréhension.</p>' : `<div class="chips">${words}</div>`}
-    <button class="btn primary" data-act="start" data-id="${l.id}">${isDone(l) ? 'Refaire' : 'Commencer'}</button>
+    ${(() => { const sv = savedSess(); return sv && sv.lessonId === l.id ? `<button class="btn primary" data-act="resume">Reprendre · exercice ${sv.i + 1}/${sv.queue.length}</button><button class="btn" data-act="start" data-id="${l.id}">Recommencer</button>` : `<button class="btn primary" data-act="start" data-id="${l.id}">${isDone(l) ? 'Refaire' : 'Commencer'}</button>`; })()}
     ${l.tip ? `<button class="btn" data-act="tip" data-id="${l.id}">Lire le point de grammaire</button>` : ''}`;
   render();
 }
@@ -420,6 +421,32 @@ function openGuide(ui) {
     u.lessons.filter(l => l.tip).map(l => `<div class="tip"><h3>${esc(l.tip.title)}</h3>${l.tip.body}</div>`).join('') +
     `<button class="btn" data-act="closeSheet">Fermer</button>`;
   render();
+}
+
+/* ---------- sauvegarde de la leçon en cours ---------- */
+const SESS_KEY = 'deutsch-session';
+function saveSess() {
+  if (!sess || sess.kind === 'sprint') return;
+  try { localStorage.setItem(SESS_KEY, JSON.stringify({...sess, lessonId: sess.lesson ? sess.lesson.id : null, lesson: undefined, savedAt: Date.now()})); } catch (e) {}
+}
+function clearSess() { try { localStorage.removeItem(SESS_KEY); } catch (e) {} }
+function savedSess() {
+  try {
+    const d = JSON.parse(localStorage.getItem(SESS_KEY));
+    if (!d || Date.now() - d.savedAt > 7 * 864e5 || d.i >= d.queue.length) return null;
+    if (d.kind === 'lesson' && !LESSONS.find(l => l.id === d.lessonId)) return null;
+    return d;
+  } catch (e) { return null; }
+}
+function resumeSess() {
+  const d = savedSess(); if (!d) return go('home');
+  sess = {...d, lesson: d.lessonId ? LESSONS.find(l => l.id === d.lessonId) : null, start: Date.now() - Math.min(d.savedAt - d.start, 3600e3)};
+  // on reprend sur l'exercice en cours, sans la carte d'astuce ni les mots déjà présentés
+  view = 'session'; sheet = null; render();
+}
+function resumeLabel(d) {
+  const name = d.kind === 'lesson' ? (LESSONS.find(l => l.id === d.lessonId) || {}).title : d.kind === 'review' ? 'Révision' : 'Entraînement';
+  return `<button class="cta-review resume" data-act="resume"><div><b>Reprendre : ${esc(name || '')}</b><span>Exercice ${d.i + 1} sur ${d.queue.length}</span></div><span class="arrow">→</span></button>`;
 }
 
 /* ---------- construction des sessions ---------- */
@@ -481,6 +508,7 @@ function startSession(kind, lesson) {
   else if (kind === 'extra') queue = learnedWords().sort((a, b) => cardR(S.cards[a]) - cardR(S.cards[b])).slice(0, 12).map(k => ({...reviewExercise(k), practice: true}));
   else if (kind === 'sprint') queue = [];
   sess = {kind, lesson, queue, i: 0, mistakes: 0, err: {}, graded: {}, correct: 0, total: 0, start: Date.now()};
+  if (kind !== 'sprint') { clearSess(); saveSess(); }
   if (kind === 'sprint') { sess.deadline = Date.now() + 60000; sess.queue = [sprintEx()]; }
   view = 'session'; sheet = null; render();
 }
@@ -754,6 +782,7 @@ function answer(r) {
 }
 function next() {
   sess.i++;
+  saveSess();
   if (sess.kind === 'sprint') { if (Date.now() < sess.deadline) { sess.queue.push(sprintEx()); return renderSession(); } return finish(); }
   if (sess.i >= sess.queue.length) return finish();
   renderSession();
@@ -770,6 +799,7 @@ function tickSprint() {
 }
 
 function finish() {
+  clearSess();
   clearInterval(sprintTimer);
   const k = sess.kind, mins = Math.max(1, Math.round((Date.now() - sess.start) / 60000));
   let xp = 0, title = '', sub = '';
@@ -826,7 +856,11 @@ document.addEventListener('click', e => {
     case 'check': if (cur && !cur.answered) { if (cur.info) answer({ok: true}); else if (cur.check) answer(cur.check()); } return;
     case 'next': return next();
     case 'skipSpeak': S.speakPause = Date.now() + 3600e3; save(); sess.queue = sess.queue.filter((x, i) => i <= sess.i || x.t !== 'speak'); return next();
-    case 'quit': if (confirm('Quitter ? La progression de cette leçon sera perdue.')) { clearInterval(sprintTimer); sess = null; speechSynthesis && speechSynthesis.cancel(); go('home'); } return;
+    case 'quit':
+      if (sess && sess.kind === 'sprint') { if (!confirm('Quitter le sprint ?')) return; }
+      else { saveSess(); toast('Progression gardée : tu reprendras ici'); }
+      clearInterval(sprintTimer); sess = null; if ('speechSynthesis' in window) speechSynthesis.cancel(); if (audioEl) audioEl.pause(); go('home'); return;
+    case 'resume': return resumeSess();
     case 'home': return go('home');
     case 'ins': { const inp = document.getElementById('tin'); if (inp && !inp.disabled) { const p = inp.selectionStart ?? inp.value.length; inp.value = inp.value.slice(0, p) + el.dataset.c + inp.value.slice(p); inp.focus(); inp.setSelectionRange(p + 1, p + 1); refresh(); } return; }
     case 'playAll': return playDialogue(cur.ex.st.lines);
