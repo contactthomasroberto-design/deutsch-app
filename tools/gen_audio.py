@@ -15,6 +15,19 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 CONTENT = os.path.join(ROOT, 'content')
 AUDIO = os.path.join(CONTENT, 'audio')
 VOICES = {'m': 'de_DE-thorsten-high.onnx', 'f': 'de_DE-kerstin-medium.onnx'}
+PARAMS_VERSION = 'v2'
+SPOKEN = {k: v for k, v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'pronunciation.json'))).items() if not k.startswith('_')}
+
+
+def spoken(text):
+    import re
+    out = text
+    for k in sorted(SPOKEN, key=len, reverse=True):
+        out = re.sub(r'(?<![\wäöüÄÖÜß-])' + re.escape(k) + r'(?![\wäöüÄÖÜß-])', SPOKEN[k], out)
+    return out
+
+
+def is_short(text): return len(text.split()) <= 3 and not text.rstrip().endswith(('.', '?', '!'))
 
 
 def wkey(w): return (w['art'] + ' ' if w.get('art') else '') + w['de']
@@ -41,22 +54,29 @@ def collect():
     return sorted(t.strip() for t in texts if t and t.strip())
 
 
-def fname(g, text): return f"{g}_{hashlib.sha1(text.encode()).hexdigest()[:12]}.mp3"
+def fname(g, text): return f"{g}_{hashlib.sha1((PARAMS_VERSION + text).encode()).hexdigest()[:12]}.mp3"
 
 
 def work(args):
     g, model_dir, items = args
-    from piper import PiperVoice
+    from piper import PiperVoice, SynthesisConfig
     voice = PiperVoice.load(os.path.join(model_dir, VOICES[g]))
+    # mots isolés : un peu plus lents et avec un point final pour une intonation naturelle
+    cfg_short = SynthesisConfig(length_scale=1.25 if g == 'm' else 1.15, noise_scale=0.5, noise_w_scale=0.6)
+    cfg_long = SynthesisConfig(length_scale=1.0, noise_scale=0.55, noise_w_scale=0.7)
     done = 0
     for text in items:
         out = os.path.join(AUDIO, fname(g, text))
         if os.path.exists(out): continue
         with tempfile.NamedTemporaryFile(suffix='.wav') as tmp:
+            short = is_short(text)
+            say = spoken(text) + ('.' if short and not text.endswith(('.', '?', '!')) else '')
             with wave.open(tmp.name, 'wb') as wf:
-                voice.synthesize_wav(text, wf)
-            subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', tmp.name, '-af', 'silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse,apad=pad_dur=0.12',
-                            '-ac', '1', '-ar', '22050', '-codec:a', 'libmp3lame', '-b:a', '40k', out], check=True)
+                voice.synthesize_wav(say, wf, syn_config=cfg_short if short else cfg_long)
+            # on garde un court silence au début : sur iPhone, la lecture coupe sinon la première consonne
+            subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', tmp.name, '-af',
+                            'silenceremove=start_periods=1:start_threshold=-60dB,areverse,silenceremove=start_periods=1:start_threshold=-60dB,areverse,adelay=180,apad=pad_dur=0.15',
+                            '-ac', '1', '-ar', '22050', '-codec:a', 'libmp3lame', '-b:a', '48k', out], check=True)
         done += 1
         if done % 200 == 0: print(g, done, flush=True)
     return g, done
