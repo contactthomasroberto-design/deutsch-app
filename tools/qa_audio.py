@@ -44,17 +44,23 @@ def main():
     idx_path = os.path.join(AUDIO, 'index.json')
     idx = json.load(open(idx_path))
     model = WhisperModel('small', device='cpu', compute_type='int8', cpu_threads=os.cpu_count() or 2)
-    report, t0, n = {}, time.time(), 0
+    rep_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'qa_report.json')
+    report = json.load(open(rep_path)) if os.path.exists(rep_path) else {}
+    t0, n = time.time(), 0
     for text, files in idx.items():
         if not is_short(text): continue
-        res = {f: score(model, os.path.join(AUDIO, f), text) for f in files}
-        report[text] = {f: [round(s, 2), h] for f, (s, h) in res.items()}
+        if text in report and all(f in report[text] for f in files):
+            res = {f: tuple(report[text][f]) for f in files}
+        else:
+            res = {f: score(model, os.path.join(AUDIO, f), text) for f in files}
+            report[text] = {f: [round(s, 2), h] for f, (s, h) in res.items()}
+            if len(report) % 50 == 0: json.dump(report, open(rep_path, 'w'), ensure_ascii=False, indent=0)
         good = [f for f, (s, _) in res.items() if s >= thr]
         if good and len(good) < len(files): idx[text] = good          # on retire la voix ratée
         n += 1
         if n % 100 == 0: print(n, round(time.time() - t0), flush=True)
     json.dump(idx, open(idx_path, 'w'), ensure_ascii=False, separators=(',', ':'))
-    json.dump(report, open(os.path.join(os.path.dirname(AUDIO), '..', 'tools', 'qa_report.json'), 'w'), ensure_ascii=False, indent=0)
+    json.dump(report, open(rep_path, 'w'), ensure_ascii=False, indent=0)
     bad_both = [t for t, r in report.items() if all(v[0] < thr for v in r.values())]
     print('mots contrôlés :', len(report), '; une voix retirée :', sum(1 for t, r in report.items() if 0 < sum(v[0] >= thr for v in r.values()) < len(r)),
           '; aucune voix validée :', len(bad_both))
